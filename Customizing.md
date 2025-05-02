@@ -124,7 +124,7 @@ option2 = value
             <td>margin_top</td>
             <td>int</td>
             <td>0 ≤ i ≤ N</td>
-            <td>########################</td>
+            <td>####################</td>
         </tr>
         <tr>
             <td rowspan="5">[LockScreen.Date]</td>
@@ -155,7 +155,7 @@ option2 = value
             <td>margin_top</td>
             <td>int</td>
             <td>0 ≤ i ≤ N</td>
-            <td>########################</td>
+            <td>####################</td>
         </tr>
         <tr>
             <td rowspan="5">[LockScreen.PressAnyKey]</td>
@@ -186,7 +186,7 @@ option2 = value
             <td>margin_bottom</td>
             <td>int</td>
             <td>0 ≤ i ≤ N</td>
-            <td>########################</td>
+            <td>####################</td>
         </tr>
         <tr>
             <td rowspan="2">[LoginScreen]</td>
@@ -212,7 +212,7 @@ option2 = value
             <td>margin_top</td>
             <td>int</td>
             <td>0 ≤ i ≤ N</td>
-            <td>########################</td>
+            <td>####################</td>
         </tr>
         <tr>
             <td rowspan="8">[LoginScreen.LoginArea.Avatar]</td>
