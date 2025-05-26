@@ -23,7 +23,7 @@ sudoedit /etc/passwd
 ```
 Thanks to [tpecar](https://github.com/sddm/sddm/issues/751#issuecomment-847347450) for figuring this out.
 
-5. Add the following line to `/etc/pam.d/sddm`:
+5. Add the following line to `/etc/pam.d/sddm` (make sure not to duplicate lines):
 ```bash
 sudoedit /etc/pam.d/sddm
 
