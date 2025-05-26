@@ -27,8 +27,10 @@ Thanks to [tpecar](https://github.com/sddm/sddm/issues/751#issuecomment-84734745
 ```bash
 sudoedit /etc/pam.d/sddm
 
-    # Add this second line after "#%PAM-1.0":
+    # Add this to the beginning of the file:
+    #%PAM-1.0
     auth        sufficient  pam_succeed_if.so user ingroup nopasswdlogin
+    auth        include     system-login
 ```
 
 The theme should now hide the password input if you select the user. You can test this by running `./test`.
