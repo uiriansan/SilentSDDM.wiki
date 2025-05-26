@@ -1,5 +1,5 @@
 # Enable passwordless login
-1. Create the `nopasswdlogin`:
+1. Create a new group called `nopasswdlogin`:
 ```bash
 sudo groupadd -r nopasswdlogin
 ```
