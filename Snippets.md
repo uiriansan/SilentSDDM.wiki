@@ -1,1 +1,34 @@
 # Enable passwordless login
+1. Create the `nopasswdlogin`:
+```bash
+sudo groupadd -r nopasswdlogin
+```
+2. Add the user to the group:
+```bash
+sudo gpasswd -a <username> nopasswdlogin
+```
+3. Remove the password from the user:
+```bash
+sudo passwd -d <username>
+```
+4. Edit `/etc/passwd`, remove 'x' in password field for the user in question (so that it's actually empty):
+```bash
+sudoedit /etc/passwd
+
+    # From this:
+    <username>::1003:1003:x:/home/<username>:/usr/bin/bash
+
+    # ...to this:
+    <username>:x:1003:1003:x:/home/<username>:/usr/bin/bash
+```
+Thanks to [tpecar](https://github.com/sddm/sddm/issues/751#issuecomment-847347450) for figuring this out.
+
+5. Add the following line to `/etc/pam.d/sddm`:
+```bash
+sudoedit /etc/pam.d/sddm
+
+    # Add this second line after "#%PAM-1.0":
+    auth        sufficient  pam_succeed_if.so user ingroup nopasswdlogin
+```
+
+The theme should now hide the password input if you select the user. You can test this by running `./test`.
