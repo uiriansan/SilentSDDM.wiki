@@ -16,10 +16,11 @@ sudo passwd -d <username>
 sudoedit /etc/passwd
 
     # From this:
-    <username>::1003:1003:x:/home/<username>:/usr/bin/bash
+    <username>:x:1003:1003:x:/home/<username>:/usr/bin/bash
+               ^
 
     # ...to this:
-    <username>:x:1003:1003:x:/home/<username>:/usr/bin/bash
+    <username>::1003:1003:x:/home/<username>:/usr/bin/bash
 ```
 Thanks to [tpecar](https://github.com/sddm/sddm/issues/751#issuecomment-847347450) for figuring this out.
 
