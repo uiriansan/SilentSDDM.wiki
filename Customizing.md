@@ -265,3 +265,5 @@ option2 = value
         </tr>
     </tbody>
 </table>
+
+### LoginScreen > LoginArea > Avatar > shape
