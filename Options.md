@@ -1,4 +1,4 @@
-<table><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="2" align="right">
+<table><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="2" align="right">
                     <a href="#category-general">[General]</a>
                 </td>
                 <td align="left">
@@ -13,8 +13,8 @@
                 </td>
                 <td align="center">string</td>
                 <td align="center"></td>
-                <td align="center"></td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="10" align="right">
+                <td align="center">File in `backgrounds/`</td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="10" align="right">
                     <a href="#category-lockscreen">[LockScreen]</a>
                 </td>
                 <td align="left">
@@ -57,7 +57,7 @@
                 </td>
                 <td align="center">string</td>
                 <td align="center">default.jpg</td>
-                <td align="center"></td>
+                <td align="center">File in `backgrounds/`</td>
             </tr><tr>
                 <td align="left">
                     <a href="#lockScreenUseBackgroundColor">use-background-color</a>
@@ -71,7 +71,7 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#000000</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#lockScreenBlur">blur</a>
@@ -86,7 +86,7 @@
                 <td align="center">real</td>
                 <td align="center">0.0</td>
                 <td align="center"></td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="8" align="right">
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="8" align="right">
                     <a href="#category-lockscreen-clock">[LockScreen.Clock]</a>
                 </td>
                 <td align="left">
@@ -115,7 +115,7 @@
                 </td>
                 <td align="center">string</td>
                 <td align="center">hh:mm</td>
-                <td align="center">QTime</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qtime.html#toString">QTime format string</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#clockFontFamily">font-family</a>
@@ -143,8 +143,8 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="7" align="right">
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="7" align="right">
                     <a href="#category-lockscreen-date">[LockScreen.Date]</a>
                 </td>
                 <td align="left">
@@ -159,7 +159,7 @@
                 </td>
                 <td align="center">string</td>
                 <td align="center">dddd, MMMM dd, yyyy</td>
-                <td align="center">QDate</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qdate.html#toString">QDate format string</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#dateFontFamily">font-family</a>
@@ -187,7 +187,7 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#dateMarginTop">margin-top</a>
@@ -195,7 +195,7 @@
                 <td align="center">int</td>
                 <td align="center">0</td>
                 <td align="center"></td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="11" align="right">
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="11" align="right">
                     <a href="#category-lockscreen-message">[LockScreen.Message]</a>
                 </td>
                 <td align="left">
@@ -252,7 +252,7 @@
                 </td>
                 <td align="center">string</td>
                 <td align="center">enter.svg</td>
-                <td align="center"></td>
+                <td align="center">File in `icons/`</td>
             </tr><tr>
                 <td align="left">
                     <a href="#lockMessageIconSize">icon-size</a>
@@ -266,7 +266,7 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#lockMessageSpacing">spacing</a>
@@ -274,7 +274,7 @@
                 <td align="center">int</td>
                 <td align="center">0</td>
                 <td align="center"></td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="9" align="right">
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="9" align="right">
                     <a href="#category-loginscreen">[LoginScreen]</a>
                 </td>
                 <td align="left">
@@ -310,7 +310,7 @@
                 </td>
                 <td align="center">string</td>
                 <td align="center">default.jpg</td>
-                <td align="center"></td>
+                <td align="center">File in `backgrounds/`</td>
             </tr><tr>
                 <td align="left">
                     <a href="#loginScreenUseBackgroundColor">use-background-color</a>
@@ -324,7 +324,7 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#000000</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#loginScreenBlur">blur</a>
@@ -339,7 +339,7 @@
                 <td align="center">real</td>
                 <td align="center">0.0</td>
                 <td align="center"></td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="2" align="right">
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="2" align="right">
                     <a href="#category-loginscreen-loginarea">[LoginScreen.LoginArea]</a>
                 </td>
                 <td align="left">
@@ -355,7 +355,7 @@
                 <td align="center">string</td>
                 <td align="center">center</td>
                 <td align="center"></td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="9" align="right">
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="9" align="right">
                     <a href="#category-loginscreen-loginarea-avatar">[LoginScreen.LoginArea.Avatar]</a>
                 </td>
                 <td align="left">
@@ -412,15 +412,15 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#avatarInactiveBorderColor">inactive-border-color</a>
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="5" align="right">
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="5" align="right">
                     <a href="#category-loginscreen-loginarea-username">[LoginScreen.LoginArea.Username]</a>
                 </td>
                 <td align="left">
@@ -449,7 +449,7 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#usernameMarginTop">margin-top</a>
@@ -457,7 +457,7 @@
                 <td align="center">int</td>
                 <td align="center">0</td>
                 <td align="center"></td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="15" align="right">
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="15" align="right">
                     <a href="#category-loginscreen-loginarea-passwordinput">[LoginScreen.LoginArea.PasswordInput]</a>
                 </td>
                 <td align="left">
@@ -500,7 +500,7 @@
                 </td>
                 <td align="center">string</td>
                 <td align="center">password.svg</td>
-                <td align="center"></td>
+                <td align="center">File in `icons/`</td>
             </tr><tr>
                 <td align="left">
                     <a href="#passwordInputIconSize">icon-size</a>
@@ -514,14 +514,14 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#passwordInputBackgroundColor">background-color</a>
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#passwordInputBackgroundOpacity">background-opacity</a>
@@ -542,7 +542,7 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#passwordInputBorderRadiusLeft">border-radius-left</a>
@@ -564,7 +564,7 @@
                 <td align="center">int</td>
                 <td align="center">0</td>
                 <td align="center"></td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="18" align="right">
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="18" align="right">
                     <a href="#category-loginscreen-loginarea-loginbutton">[LoginScreen.LoginArea.LoginButton]</a>
                 </td>
                 <td align="left">
@@ -572,7 +572,7 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#loginButtonBackgroundOpacity">background-opacity</a>
@@ -586,7 +586,7 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#loginButtonActiveBackgroundOpacity">active-background-opacity</a>
@@ -600,7 +600,7 @@
                 </td>
                 <td align="center">string</td>
                 <td align="center">arrow-right.svg</td>
-                <td align="center"></td>
+                <td align="center">File in `icons/`</td>
             </tr><tr>
                 <td align="left">
                     <a href="#loginButtonIconSize">icon-size</a>
@@ -614,14 +614,14 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#loginButtonActiveContentColor">active-content-color</a>
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#loginButtonBorderSize">border-size</a>
@@ -635,7 +635,7 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#loginButtonBorderRadiusLeft">border-radius-left</a>
@@ -692,7 +692,7 @@
                 <td align="center">int</td>
                 <td align="center">600</td>
                 <td align="center"></td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="3" align="right">
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="3" align="right">
                     <a href="#category-loginscreen-loginarea-spinner">[LoginScreen.LoginArea.Spinner]</a>
                 </td>
                 <td align="left">
@@ -707,15 +707,15 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#spinnerIcon">icon</a>
                 </td>
                 <td align="center">string</td>
                 <td align="center">spinner.svg</td>
-                <td align="center"></td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="7" align="right">
+                <td align="center">File in `icons/`</td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="7" align="right">
                     <a href="#category-loginscreen-loginarea-warningmessage">[LoginScreen.LoginArea.WarningMessage]</a>
                 </td>
                 <td align="left">
@@ -744,21 +744,21 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#warningMessageWarningColor">warning-color</a>
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#warningMessageErrorColor">error-color</a>
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#warningMessageMarginTop">margin-top</a>
@@ -766,7 +766,7 @@
                 <td align="center">int</td>
                 <td align="center">0</td>
                 <td align="center"></td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="4" align="right">
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="4" align="right">
                     <a href="#category-loginscreen-menuarea-buttons">[LoginScreen.MenuArea.Buttons]</a>
                 </td>
                 <td align="left">
@@ -796,7 +796,7 @@
                 <td align="center">string</td>
                 <td align="center">RedHatDisplay</td>
                 <td align="center"></td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="14" align="right">
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="14" align="right">
                     <a href="#category-loginscreen-menuarea-popups">[LoginScreen.MenuArea.Popups]</a>
                 </td>
                 <td align="left">
@@ -839,7 +839,7 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#menuAreaPopupsBackgroundOpacity">background-opacity</a>
@@ -853,7 +853,7 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#menuAreaPopupsActiveOptionBackgroundOpacity">active-option-background-opacity</a>
@@ -867,14 +867,14 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#menuAreaPopupsActiveContentColor">active-content-color</a>
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#menuAreaPopupsFontFamily">font-family</a>
@@ -896,7 +896,7 @@
                 <td align="center">int</td>
                 <td align="center">16</td>
                 <td align="center"></td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="11" align="right">
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="11" align="right">
                     <a href="#category-loginscreen-menuarea-session">[LoginScreen.MenuArea.Session]</a>
                 </td>
                 <td align="left">
@@ -925,7 +925,7 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#sessionBackgroundOpacity">background-opacity</a>
@@ -946,14 +946,14 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#sessionActiveContentColor">active-content-color</a>
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#sessionBorderSize">border-size</a>
@@ -975,7 +975,7 @@
                 <td align="center">int</td>
                 <td align="center">16</td>
                 <td align="center"></td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="12" align="right">
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="12" align="right">
                     <a href="#category-loginscreen-menuarea-layout">[LoginScreen.MenuArea.Layout]</a>
                 </td>
                 <td align="left">
@@ -1004,7 +1004,7 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#layoutBackgroundOpacity">background-opacity</a>
@@ -1025,14 +1025,14 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#layoutActiveContentColor">active-content-color</a>
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#layoutBorderSize">border-size</a>
@@ -1053,7 +1053,7 @@
                 </td>
                 <td align="center">string</td>
                 <td align="center">language.svg</td>
-                <td align="center"></td>
+                <td align="center">File in `icons/`</td>
             </tr><tr>
                 <td align="left">
                     <a href="#layoutIconSize">icon-size</a>
@@ -1061,7 +1061,7 @@
                 <td align="center">int</td>
                 <td align="center">16</td>
                 <td align="center"></td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="8" align="right">
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="8" align="right">
                     <a href="#category-loginscreen-menuarea-keyboard">[LoginScreen.MenuArea.Keyboard]</a>
                 </td>
                 <td align="left">
@@ -1069,7 +1069,7 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#keyboardBackgroundOpacity">background-opacity</a>
@@ -1090,14 +1090,14 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#keyboardActiveContentColor">active-content-color</a>
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#keyboardBorderSize">border-size</a>
@@ -1111,7 +1111,7 @@
                 </td>
                 <td align="center">string</td>
                 <td align="center">keyboard.svg</td>
-                <td align="center"></td>
+                <td align="center">File in `icons/`</td>
             </tr><tr>
                 <td align="left">
                     <a href="#keyboardIconSize">icon-size</a>
@@ -1119,7 +1119,7 @@
                 <td align="center">int</td>
                 <td align="center">16</td>
                 <td align="center"></td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="10" align="right">
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="10" align="right">
                     <a href="#category-loginscreen-menuarea-power">[LoginScreen.MenuArea.Power]</a>
                 </td>
                 <td align="left">
@@ -1141,7 +1141,7 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#powerBackgroundOpacity">background-opacity</a>
@@ -1162,14 +1162,14 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#powerActiveContentColor">active-content-color</a>
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#powerBorderSize">border-size</a>
@@ -1183,7 +1183,7 @@
                 </td>
                 <td align="center">string</td>
                 <td align="center">power.svg</td>
-                <td align="center"></td>
+                <td align="center">File in `icons/`</td>
             </tr><tr>
                 <td align="left">
                     <a href="#powerIconSize">icon-size</a>
@@ -1191,7 +1191,7 @@
                 <td align="center">int</td>
                 <td align="center">16</td>
                 <td align="center"></td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="14" align="right">
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="14" align="right">
                     <a href="#category-loginscreen-virtualkeyboard">[LoginScreen.VirtualKeyboard]</a>
                 </td>
                 <td align="left">
@@ -1220,7 +1220,7 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#virtualKeyboardBackgroundOpacity">background-opacity</a>
@@ -1234,14 +1234,14 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#virtualKeyboardKeyColor">key-color</a>
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#virtualKeyboardKeyOpacity">key-opacity</a>
@@ -1255,7 +1255,7 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#virtualKeyboardKeyActiveOpacity">key-active-opacity</a>
@@ -1269,29 +1269,29 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#CCCCCC</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#virtualKeyboardSelectionContentColor">selection-content-color</a>
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#virtualKeyboardPrimaryColor">primary-color</a>
                 </td>
                 <td align="center">color</td>
                 <td align="center">#000000</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#virtualKeyboardAccentColor">accent-color</a>
                 </td>
                 <td align="center">color</td>
                 <td align="center">#000000</td>
-                <td align="center">QColor</td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="9" align="right">
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="9" align="right">
                     <a href="#category-tooltips">[Tooltips]</a>
                 </td>
                 <td align="left">
@@ -1320,14 +1320,14 @@
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#tooltipsBackgroundColor">background-color</a>
                 </td>
                 <td align="center">color</td>
                 <td align="center">#FFFFFF</td>
-                <td align="center">QColor</td>
+                <td align="center"><a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a></td>
             </tr><tr>
                 <td align="left">
                     <a href="#tooltipsBackgroundOpacity">background-opacity</a>
