@@ -1,5 +1,3 @@
-# Customizing
-
 The preset configs are located in `./configs/`. To change the active config, edit the `./metadata.desktop` file and replace the value of `ConfigFile=`:
 
 ```bash
