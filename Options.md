@@ -1,2150 +1,1359 @@
-<table>
-    <tr>
-        <th>Category</th>
-        <th>Option</th>
-        <th>Type</th>
-        <th>Default value</th>
-        <th>Possible values</th>
-    </tr>
-    <tr>
-        <td rowspan="10"><a href="#category-lockscreen">LockScreen</a></td>
-        <td><a href="#lockscreen-display">display</a></td>
-        <td>bool</td>
-        <td>true</td>
-        <td>'true' | 'false'</td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-padding-top">padding-top</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-padding-right">padding-right</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-padding-bottom">padding-bottom</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-padding-left">padding-left</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-background">background</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-use-background-color">use-background-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-background-color">background-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-blur">blur</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-brightness">brightness</a></td>
-        <td></td>
-        <td></td>
-        <td>-1.0 ≤ R ≤ 1.0</td>
-    </tr>
-    <tr>
-        <td colspan="5">&nbsp;</td>
-    </tr>
-    <tr>
-        <td rowspan="7"><a href="#category-lockscreen-clock">LockScreen.Clock</a></td>
-        <td><a href="#lockscreen-clock-display">display</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-clock-position">position</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-clock-align">align</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-clock-format">format</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-clock-font-family">font-family</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-clock-font-size">font-size</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-clock-font-weight">font-weight</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td colspan="5">&nbsp;</td>
-    </tr>
-    <tr>
-        <td rowspan="6"><a href="#category-lockscreen-date">LockScreen.Date</a></td>
-        <td><a href="#lockscreen-date-display">display</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-date-format">format</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-date-font-family">font-family</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-date-font-size">font-size</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-date-font-weight">font-weight</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-date-color">color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td colspan="5">&nbsp;</td>
-    </tr>
-    <tr>
-        <td rowspan="10"><a href="#category-lockscreen-message">LockScreen.Message</a></td>
-        <td><a href="#lockscreen-message-display">display</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-message-position">position</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-message-align">align</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-message-text">text</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-message-font-family">font-family</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-message-font-size">font-size</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-message-font-weight">font-weight</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-message-icon">icon</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-message-icon-size">icon-size</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#lockscreen-message-color">color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td colspan="5">&nbsp;</td>
-    </tr>
-    <tr>
-        <td rowspan="8"><a href="#category-loginscreen">LoginScreen</a></td>
-        <td><a href="#loginscreen-padding-top">padding-top</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-padding-right">padding-right</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-padding-bottom">padding-bottom</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-padding-left">padding-left</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-background">background</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-use-background-color">use-background-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-background-color">background-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-blur">blur</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td colspan="5">&nbsp;</td>
-    </tr>
-    <tr>
-        <td rowspan="2"><a href="#category-loginscreen-loginarea">LoginScreen.LoginArea</a></td>
-        <td><a href="#loginscreen-loginarea-position">position</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-align">align</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td colspan="5">&nbsp;</td>
-    </tr>
-    <tr>
-        <td rowspan="8"><a href="#category-loginscreen-loginarea-avatar">LoginScreen.LoginArea.Avatar</a></td>
-        <td><a href="#loginscreen-loginarea-avatar-shape">shape</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-avatar-border-radius">border-radius</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-avatar-active-size">active-size</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-avatar-inactive-size">inactive-size</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-avatar-inactive-opacity">inactive-opacity</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-avatar-active-border-size">active-border-size</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-avatar-inactive-border-size">inactive-border-size</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-avatar-active-border-color">active-border-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td colspan="5">&nbsp;</td>
-    </tr>
-    <tr>
-        <td rowspan="4"><a href="#category-loginscreen-loginarea-username">LoginScreen.LoginArea.Username</a></td>
-        <td><a href="#loginscreen-loginarea-username-font-family">font-family</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-username-font-size">font-size</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-username-font-weight">font-weight</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-username-color">color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td colspan="5">&nbsp;</td>
-    </tr>
-    <tr>
-        <td rowspan="12"><a href="#category-loginscreen-loginarea-passwordinput">LoginScreen.LoginArea.PasswordInput</a></td>
-        <td><a href="#loginscreen-loginarea-passwordinput-width">width</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-passwordinput-height">height</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-passwordinput-display-icon">display-icon</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-passwordinput-font-family">font-family</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-passwordinput-font-size">font-size</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-passwordinput-icon">icon</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-passwordinput-icon-size">icon-size</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-passwordinput-content-color">content-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-passwordinput-background-color">background-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-passwordinput-background-opacity">background-opacity</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-passwordinput-border-size">border-size</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-passwordinput-border-color">border-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td colspan="5">&nbsp;</td>
-    </tr>
-    <tr>
-        <td rowspan="12"><a href="#category-loginscreen-loginarea-loginbutton">LoginScreen.LoginArea.LoginButton</a></td>
-        <td><a href="#loginscreen-loginarea-loginbutton-background-color">background-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-loginbutton-background-opacity">background-opacity</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-loginbutton-active-background-color">active-background-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-loginbutton-active-background-opacity">active-background-opacity</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-loginbutton-icon">icon</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-loginbutton-icon-size">icon-size</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-loginbutton-content-color">content-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-loginbutton-active-content-color">active-content-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-loginbutton-border-size">border-size</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-loginbutton-border-color">border-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-loginbutton-border-radius-left">border-radius-left</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-loginbutton-border-radius-right">border-radius-right</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td colspan="5">&nbsp;</td>
-    </tr>
-    <tr>
-        <td rowspan="3"><a href="#category-loginscreen-loginarea-spinner">LoginScreen.LoginArea.Spinner</a></td>
-        <td><a href="#loginscreen-loginarea-spinner-size">size</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-spinner-color">color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-spinner-icon">icon</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td colspan="5">&nbsp;</td>
-    </tr>
-    <tr>
-        <td rowspan="6"><a href="#category-loginscreen-loginarea-warningmessage">LoginScreen.LoginArea.WarningMessage</a></td>
-        <td><a href="#loginscreen-loginarea-warningmessage-font-family">font-family</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-warningmessage-font-size">font-size</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-warningmessage-font-weight">font-weight</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-warningmessage-normal-color">normal-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-warningmessage-warning-color">warning-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-loginarea-warningmessage-error-color">error-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td colspan="5">&nbsp;</td>
-    </tr>
-    <tr>
-        <td rowspan="4"><a href="#category-loginscreen-menuarea-buttons">LoginScreen.MenuArea.Buttons</a></td>
-        <td><a href="#loginscreen-menuarea-buttons-size">size</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-buttons-border-radius">border-radius</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-buttons-spacing">spacing</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-buttons-font-family">font-family</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td colspan="5">&nbsp;</td>
-    </tr>
-    <tr>
-        <td rowspan="10"><a href="#category-loginscreen-menuarea-popups">LoginScreen.MenuArea.Popups</a></td>
-        <td><a href="#loginscreen-menuarea-popups-max-height">max-height</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-popups-item-height">item-height</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-popups-item-spacing">item-spacing</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-popups-padding">padding</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-popups-margin">margin</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-popups-background-color">background-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-popups-background-opacity">background-opacity</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-popups-active-option-background-color">active-option-background-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-popups-active-option-background-opacity">active-option-background-opacity</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-popups-content-color">content-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td colspan="5">&nbsp;</td>
-    </tr>
-    <tr>
-        <td rowspan="10"><a href="#category-loginscreen-menuarea-session">LoginScreen.MenuArea.Session</a></td>
-        <td><a href="#loginscreen-menuarea-session-display">display</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-session-position">position</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-session-index">index</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-session-popup-direction">popup-direction</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-session-display-session-name">display-session-name</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-session-max-width">max-width</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-session-background-color">background-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-session-background-opacity">background-opacity</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-session-active-background-opacity">active-background-opacity</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-session-content-color">content-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td colspan="5">&nbsp;</td>
-    </tr>
-    <tr>
-        <td rowspan="10"><a href="#category-loginscreen-menuarea-layout">LoginScreen.MenuArea.Layout</a></td>
-        <td><a href="#loginscreen-menuarea-layout-display">display</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-layout-position">position</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-layout-index">index</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-layout-popup-direction">popup-direction</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-layout-popup-width">popup-width</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-layout-display-layout-name">display-layout-name</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-layout-background-color">background-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-layout-background-opacity">background-opacity</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-layout-active-background-opacity">active-background-opacity</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-layout-content-color">content-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td colspan="5">&nbsp;</td>
-    </tr>
-    <tr>
-        <td rowspan="8"><a href="#category-loginscreen-menuarea-keyboard">LoginScreen.MenuArea.Keyboard</a></td>
-        <td><a href="#loginscreen-menuarea-keyboard-display">display</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-keyboard-position">position</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-keyboard-index">index</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-keyboard-background-color">background-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-keyboard-background-opacity">background-opacity</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-keyboard-active-background-opacity">active-background-opacity</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-keyboard-content-color">content-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-keyboard-active-content-color">active-content-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td colspan="5">&nbsp;</td>
-    </tr>
-    <tr>
-        <td rowspan="10"><a href="#category-loginscreen-menuarea-power">LoginScreen.MenuArea.Power</a></td>
-        <td><a href="#loginscreen-menuarea-power-display">display</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-power-position">position</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-power-index">index</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-power-popup-direction">popup-direction</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-power-popup-width">popup-width</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-power-background-color">background-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-power-background-opacity">background-opacity</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-power-active-background-opacity">active-background-opacity</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-power-content-color">content-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-menuarea-power-active-content-color">active-content-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td colspan="5">&nbsp;</td>
-    </tr>
-    <tr>
-        <td rowspan="13"><a href="#category-loginscreen-virtualkeyboard">LoginScreen.VirtualKeyboard</a></td>
-        <td><a href="#loginscreen-virtualkeyboard-scale">scale</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-virtualkeyboard-position">position</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-virtualkeyboard-start-hidden">start-hidden</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-virtualkeyboard-background-color">background-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-virtualkeyboard-background-opacity">background-opacity</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-virtualkeyboard-key-content-color">key-content-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-virtualkeyboard-key-color">key-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-virtualkeyboard-key-opacity">key-opacity</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-virtualkeyboard-key-active-background-color">key-active-background-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-virtualkeyboard-key-active-opacity">key-active-opacity</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-virtualkeyboard-selection-background-color">selection-background-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-virtualkeyboard-selection-content-color">selection-content-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#loginscreen-virtualkeyboard-primary-color">primary-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td colspan="5">&nbsp;</td>
-    </tr>
-    <tr>
-        <td rowspan="7"><a href="#category-tooltips">Tooltips</a></td>
-        <td><a href="#tooltips-enable">enable</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#tooltips-font-family">font-family</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#tooltips-font-size">font-size</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#tooltips-content-color">content-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#tooltips-background-color">background-color</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#tooltips-background-opacity">background-opacity</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#tooltips-border-radius">border-radius</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-</table>
-
----
-<a name="category-general"></a>
-## General
-
-<a name="general-enable-animations"></a>
-<details>
-<summary><strong>enable-animations</strong></summary>
-...</details>
-
-<a name="general-animated-background-placeholder"></a>
-<details>
-<summary><strong>animated-background-placeholder</strong></summary>
-...</details>
-
----
-
-<a name="category-lockscreen"></a>
-## LockScreen
-
-<a name="lockscreen-display"></a>
-<details>
-<summary><strong>display</strong></summary>
-...</details>
-
-<a name="lockscreen-padding-top"></a>
-<details>
-<summary><strong>padding-top</strong></summary>
-...</details>
-
-<a name="lockscreen-padding-right"></a>
-<details>
-<summary><strong>padding-right</strong></summary>
-...</details>
-
-<a name="lockscreen-padding-bottom"></a>
-<details>
-<summary><strong>padding-bottom</strong></summary>
-...</details>
-
-<a name="lockscreen-padding-left"></a>
-<details>
-<summary><strong>padding-left</strong></summary>
-...</details>
-
-<a name="lockscreen-background"></a>
-<details>
-<summary><strong>background</strong></summary>
-...</details>
-
-<a name="lockscreen-use-background-color"></a>
-<details>
-<summary><strong>use-background-color</strong></summary>
-...</details>
-
-<a name="lockscreen-background-color"></a>
-<details>
-<summary><strong>background-color</strong></summary>
-...</details>
-
-<a name="lockscreen-blur"></a>
-<details>
-<summary><strong>blur</strong></summary>
-...</details>
-
-<a name="lockscreen-brightness"></a>
-<details>
-<summary><strong>brightness</strong></summary>
-...</details>
-
----
-
-<a name="category-lockscreen-clock"></a>
-## LockScreen.Clock
-
-<a name="lockscreen-clock-display"></a>
-<details>
-<summary><strong>display</strong></summary>
-...</details>
-
-<a name="lockscreen-clock-position"></a>
-<details>
-<summary><strong>position</strong></summary>
-...</details>
-
-<a name="lockscreen-clock-align"></a>
-<details>
-<summary><strong>align</strong></summary>
-...</details>
-
-<a name="lockscreen-clock-format"></a>
-<details>
-<summary><strong>format</strong></summary>
-...</details>
-
-<a name="lockscreen-clock-font-family"></a>
-<details>
-<summary><strong>font-family</strong></summary>
-...</details>
-
-<a name="lockscreen-clock-font-size"></a>
-<details>
-<summary><strong>font-size</strong></summary>
-...</details>
-
-<a name="lockscreen-clock-font-weight"></a>
-<details>
-<summary><strong>font-weight</strong></summary>
-...</details>
-
-<a name="lockscreen-clock-color"></a>
-<details>
-<summary><strong>color</strong></summary>
-...</details>
-
----
-
-<a name="category-lockscreen-date"></a>
-## LockScreen.Date
-
-<a name="lockscreen-date-display"></a>
-<details>
-<summary><strong>display</strong></summary>
-...</details>
-
-<a name="lockscreen-date-format"></a>
-<details>
-<summary><strong>format</strong></summary>
-...</details>
-
-<a name="lockscreen-date-font-family"></a>
-<details>
-<summary><strong>font-family</strong></summary>
-...</details>
-
-<a name="lockscreen-date-font-size"></a>
-<details>
-<summary><strong>font-size</strong></summary>
-...</details>
-
-<a name="lockscreen-date-font-weight"></a>
-<details>
-<summary><strong>font-weight</strong></summary>
-...</details>
-
-<a name="lockscreen-date-color"></a>
-<details>
-<summary><strong>color</strong></summary>
-...</details>
-
-<a name="lockscreen-date-margin-top"></a>
-<details>
-<summary><strong>margin-top</strong></summary>
-...</details>
-
----
-
-<a name="category-lockscreen-message"></a>
-## LockScreen.Message
-
-<a name="lockscreen-message-display"></a>
-<details>
-<summary><strong>display</strong></summary>
-...</details>
-
-<a name="lockscreen-message-position"></a>
-<details>
-<summary><strong>position</strong></summary>
-...</details>
-
-<a name="lockscreen-message-align"></a>
-<details>
-<summary><strong>align</strong></summary>
-...</details>
-
-<a name="lockscreen-message-text"></a>
-<details>
-<summary><strong>text</strong></summary>
-...</details>
-
-<a name="lockscreen-message-font-family"></a>
-<details>
-<summary><strong>font-family</strong></summary>
-...</details>
-
-<a name="lockscreen-message-font-size"></a>
-<details>
-<summary><strong>font-size</strong></summary>
-...</details>
-
-<a name="lockscreen-message-font-weight"></a>
-<details>
-<summary><strong>font-weight</strong></summary>
-...</details>
-
-<a name="lockscreen-message-icon"></a>
-<details>
-<summary><strong>icon</strong></summary>
-...</details>
-
-<a name="lockscreen-message-icon-size"></a>
-<details>
-<summary><strong>icon-size</strong></summary>
-...</details>
-
-<a name="lockscreen-message-color"></a>
-<details>
-<summary><strong>color</strong></summary>
-...</details>
-
-<a name="lockscreen-message-spacing"></a>
-<details>
-<summary><strong>spacing</strong></summary>
-...</details>
-
----
-
-<a name="category-loginscreen"></a>
-## LoginScreen
-
-<a name="loginscreen-padding-top"></a>
-<details>
-<summary><strong>padding-top</strong></summary>
-...</details>
-
-<a name="loginscreen-padding-right"></a>
-<details>
-<summary><strong>padding-right</strong></summary>
-...</details>
-
-<a name="loginscreen-padding-bottom"></a>
-<details>
-<summary><strong>padding-bottom</strong></summary>
-...</details>
-
-<a name="loginscreen-padding-left"></a>
-<details>
-<summary><strong>padding-left</strong></summary>
-...</details>
-
-<a name="loginscreen-background"></a>
-<details>
-<summary><strong>background</strong></summary>
-...</details>
-
-<a name="loginscreen-use-background-color"></a>
-<details>
-<summary><strong>use-background-color</strong></summary>
-...</details>
-
-<a name="loginscreen-background-color"></a>
-<details>
-<summary><strong>background-color</strong></summary>
-...</details>
-
-<a name="loginscreen-blur"></a>
-<details>
-<summary><strong>blur</strong></summary>
-...</details>
-
-<a name="loginscreen-brightness"></a>
-<details>
-<summary><strong>brightness</strong></summary>
-...</details>
-
----
-
-<a name="category-loginscreen-loginarea"></a>
-## LoginScreen.LoginArea
-
-<a name="loginscreen-loginarea-position"></a>
-<details>
-<summary><strong>position</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-align"></a>
-<details>
-<summary><strong>align</strong></summary>
-...</details>
-
----
-
-<a name="category-loginscreen-loginarea-avatar"></a>
-## LoginScreen.LoginArea.Avatar
-
-<a name="loginscreen-loginarea-avatar-shape"></a>
-<details>
-<summary><strong>shape</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-avatar-border-radius"></a>
-<details>
-<summary><strong>border-radius</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-avatar-active-size"></a>
-<details>
-<summary><strong>active-size</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-avatar-inactive-size"></a>
-<details>
-<summary><strong>inactive-size</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-avatar-inactive-opacity"></a>
-<details>
-<summary><strong>inactive-opacity</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-avatar-active-border-size"></a>
-<details>
-<summary><strong>active-border-size</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-avatar-inactive-border-size"></a>
-<details>
-<summary><strong>inactive-border-size</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-avatar-active-border-color"></a>
-<details>
-<summary><strong>active-border-color</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-avatar-inactive-border-color"></a>
-<details>
-<summary><strong>inactive-border-color</strong></summary>
-...</details>
-
----
-
-<a name="category-loginscreen-loginarea-username"></a>
-## LoginScreen.LoginArea.Username
-
-<a name="loginscreen-loginarea-username-font-family"></a>
-<details>
-<summary><strong>font-family</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-username-font-size"></a>
-<details>
-<summary><strong>font-size</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-username-font-weight"></a>
-<details>
-<summary><strong>font-weight</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-username-color"></a>
-<details>
-<summary><strong>color</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-username-margin-top"></a>
-<details>
-<summary><strong>margin-top</strong></summary>
-...</details>
-
----
-
-<a name="category-loginscreen-loginarea-passwordinput"></a>
-## LoginScreen.LoginArea.PasswordInput
-
-<a name="loginscreen-loginarea-passwordinput-width"></a>
-<details>
-<summary><strong>width</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-passwordinput-height"></a>
-<details>
-<summary><strong>height</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-passwordinput-display-icon"></a>
-<details>
-<summary><strong>display-icon</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-passwordinput-font-family"></a>
-<details>
-<summary><strong>font-family</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-passwordinput-font-size"></a>
-<details>
-<summary><strong>font-size</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-passwordinput-icon"></a>
-<details>
-<summary><strong>icon</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-passwordinput-icon-size"></a>
-<details>
-<summary><strong>icon-size</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-passwordinput-content-color"></a>
-<details>
-<summary><strong>content-color</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-passwordinput-background-color"></a>
-<details>
-<summary><strong>background-color</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-passwordinput-background-opacity"></a>
-<details>
-<summary><strong>background-opacity</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-passwordinput-border-size"></a>
-<details>
-<summary><strong>border-size</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-passwordinput-border-color"></a>
-<details>
-<summary><strong>border-color</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-passwordinput-border-radius-left"></a>
-<details>
-<summary><strong>border-radius-left</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-passwordinput-border-radius-right"></a>
-<details>
-<summary><strong>border-radius-right</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-passwordinput-margin-top"></a>
-<details>
-<summary><strong>margin-top</strong></summary>
-...</details>
-
----
-
-<a name="category-loginscreen-loginarea-loginbutton"></a>
-## LoginScreen.LoginArea.LoginButton
-
-<a name="loginscreen-loginarea-loginbutton-background-color"></a>
-<details>
-<summary><strong>background-color</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-loginbutton-background-opacity"></a>
-<details>
-<summary><strong>background-opacity</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-loginbutton-active-background-color"></a>
-<details>
-<summary><strong>active-background-color</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-loginbutton-active-background-opacity"></a>
-<details>
-<summary><strong>active-background-opacity</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-loginbutton-icon"></a>
-<details>
-<summary><strong>icon</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-loginbutton-icon-size"></a>
-<details>
-<summary><strong>icon-size</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-loginbutton-content-color"></a>
-<details>
-<summary><strong>content-color</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-loginbutton-active-content-color"></a>
-<details>
-<summary><strong>active-content-color</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-loginbutton-border-size"></a>
-<details>
-<summary><strong>border-size</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-loginbutton-border-color"></a>
-<details>
-<summary><strong>border-color</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-loginbutton-border-radius-left"></a>
-<details>
-<summary><strong>border-radius-left</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-loginbutton-border-radius-right"></a>
-<details>
-<summary><strong>border-radius-right</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-loginbutton-margin-left"></a>
-<details>
-<summary><strong>margin-left</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-loginbutton-show-text-if-no-password"></a>
-<details>
-<summary><strong>show-text-if-no-password</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-loginbutton-hide-if-not-needed"></a>
-<details>
-<summary><strong>hide-if-not-needed</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-loginbutton-font-family"></a>
-<details>
-<summary><strong>font-family</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-loginbutton-font-size"></a>
-<details>
-<summary><strong>font-size</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-loginbutton-font-weight"></a>
-<details>
-<summary><strong>font-weight</strong></summary>
-...</details>
-
----
-
-<a name="category-loginscreen-loginarea-spinner"></a>
-## LoginScreen.LoginArea.Spinner
-
-<a name="loginscreen-loginarea-spinner-size"></a>
-<details>
-<summary><strong>size</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-spinner-color"></a>
-<details>
-<summary><strong>color</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-spinner-icon"></a>
-<details>
-<summary><strong>icon</strong></summary>
-...</details>
-
----
-
-<a name="category-loginscreen-loginarea-warningmessage"></a>
-## LoginScreen.LoginArea.WarningMessage
-
-<a name="loginscreen-loginarea-warningmessage-font-family"></a>
-<details>
-<summary><strong>font-family</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-warningmessage-font-size"></a>
-<details>
-<summary><strong>font-size</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-warningmessage-font-weight"></a>
-<details>
-<summary><strong>font-weight</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-warningmessage-normal-color"></a>
-<details>
-<summary><strong>normal-color</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-warningmessage-warning-color"></a>
-<details>
-<summary><strong>warning-color</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-warningmessage-error-color"></a>
-<details>
-<summary><strong>error-color</strong></summary>
-...</details>
-
-<a name="loginscreen-loginarea-warningmessage-margin-top"></a>
-<details>
-<summary><strong>margin-top</strong></summary>
-...</details>
-
----
-
-<a name="category-loginscreen-menuarea-buttons"></a>
-## LoginScreen.MenuArea.Buttons
-
-<a name="loginscreen-menuarea-buttons-size"></a>
-<details>
-<summary><strong>size</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-buttons-border-radius"></a>
-<details>
-<summary><strong>border-radius</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-buttons-spacing"></a>
-<details>
-<summary><strong>spacing</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-buttons-font-family"></a>
-<details>
-<summary><strong>font-family</strong></summary>
-...</details>
-
----
-
-<a name="category-loginscreen-menuarea-popups"></a>
-## LoginScreen.MenuArea.Popups
-
-<a name="loginscreen-menuarea-popups-max-height"></a>
-<details>
-<summary><strong>max-height</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-popups-item-height"></a>
-<details>
-<summary><strong>item-height</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-popups-item-spacing"></a>
-<details>
-<summary><strong>item-spacing</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-popups-padding"></a>
-<details>
-<summary><strong>padding</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-popups-margin"></a>
-<details>
-<summary><strong>margin</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-popups-background-color"></a>
-<details>
-<summary><strong>background-color</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-popups-background-opacity"></a>
-<details>
-<summary><strong>background-opacity</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-popups-active-option-background-color"></a>
-<details>
-<summary><strong>active-option-background-color</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-popups-active-option-background-opacity"></a>
-<details>
-<summary><strong>active-option-background-opacity</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-popups-content-color"></a>
-<details>
-<summary><strong>content-color</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-popups-active-content-color"></a>
-<details>
-<summary><strong>active-content-color</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-popups-font-family"></a>
-<details>
-<summary><strong>font-family</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-popups-font-size"></a>
-<details>
-<summary><strong>font-size</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-popups-icon-size"></a>
-<details>
-<summary><strong>icon-size</strong></summary>
-...</details>
-
----
-
-<a name="category-loginscreen-menuarea-session"></a>
-## LoginScreen.MenuArea.Session
-
-<a name="loginscreen-menuarea-session-display"></a>
-<details>
-<summary><strong>display</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-session-position"></a>
-<details>
-<summary><strong>position</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-session-index"></a>
-<details>
-<summary><strong>index</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-session-popup-direction"></a>
-<details>
-<summary><strong>popup-direction</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-session-display-session-name"></a>
-<details>
-<summary><strong>display-session-name</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-session-max-width"></a>
-<details>
-<summary><strong>max-width</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-session-background-color"></a>
-<details>
-<summary><strong>background-color</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-session-background-opacity"></a>
-<details>
-<summary><strong>background-opacity</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-session-active-background-opacity"></a>
-<details>
-<summary><strong>active-background-opacity</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-session-content-color"></a>
-<details>
-<summary><strong>content-color</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-session-active-content-color"></a>
-<details>
-<summary><strong>active-content-color</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-session-border-size"></a>
-<details>
-<summary><strong>border-size</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-session-font-size"></a>
-<details>
-<summary><strong>font-size</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-session-icon-size"></a>
-<details>
-<summary><strong>icon-size</strong></summary>
-...</details>
-
----
-
-<a name="category-loginscreen-menuarea-layout"></a>
-## LoginScreen.MenuArea.Layout
-
-<a name="loginscreen-menuarea-layout-display"></a>
-<details>
-<summary><strong>display</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-layout-position"></a>
-<details>
-<summary><strong>position</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-layout-index"></a>
-<details>
-<summary><strong>index</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-layout-popup-direction"></a>
-<details>
-<summary><strong>popup-direction</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-layout-popup-width"></a>
-<details>
-<summary><strong>popup-width</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-layout-display-layout-name"></a>
-<details>
-<summary><strong>display-layout-name</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-layout-background-color"></a>
-<details>
-<summary><strong>background-color</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-layout-background-opacity"></a>
-<details>
-<summary><strong>background-opacity</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-layout-active-background-opacity"></a>
-<details>
-<summary><strong>active-background-opacity</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-layout-content-color"></a>
-<details>
-<summary><strong>content-color</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-layout-active-content-color"></a>
-<details>
-<summary><strong>active-content-color</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-layout-border-size"></a>
-<details>
-<summary><strong>border-size</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-layout-font-size"></a>
-<details>
-<summary><strong>font-size</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-layout-icon"></a>
-<details>
-<summary><strong>icon</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-layout-icon-size"></a>
-<details>
-<summary><strong>icon-size</strong></summary>
-...</details>
-
----
-
-<a name="category-loginscreen-menuarea-keyboard"></a>
-## LoginScreen.MenuArea.Keyboard
-
-<a name="loginscreen-menuarea-keyboard-display"></a>
-<details>
-<summary><strong>display</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-keyboard-position"></a>
-<details>
-<summary><strong>position</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-keyboard-index"></a>
-<details>
-<summary><strong>index</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-keyboard-background-color"></a>
-<details>
-<summary><strong>background-color</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-keyboard-background-opacity"></a>
-<details>
-<summary><strong>background-opacity</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-keyboard-active-background-opacity"></a>
-<details>
-<summary><strong>active-background-opacity</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-keyboard-content-color"></a>
-<details>
-<summary><strong>content-color</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-keyboard-active-content-color"></a>
-<details>
-<summary><strong>active-content-color</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-keyboard-border-size"></a>
-<details>
-<summary><strong>border-size</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-keyboard-icon"></a>
-<details>
-<summary><strong>icon</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-keyboard-icon-size"></a>
-<details>
-<summary><strong>icon-size</strong></summary>
-...</details>
-
----
-
-<a name="category-loginscreen-menuarea-power"></a>
-## LoginScreen.MenuArea.Power
-
-<a name="loginscreen-menuarea-power-display"></a>
-<details>
-<summary><strong>display</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-power-position"></a>
-<details>
-<summary><strong>position</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-power-index"></a>
-<details>
-<summary><strong>index</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-power-popup-direction"></a>
-<details>
-<summary><strong>popup-direction</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-power-popup-width"></a>
-<details>
-<summary><strong>popup-width</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-power-background-color"></a>
-<details>
-<summary><strong>background-color</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-power-background-opacity"></a>
-<details>
-<summary><strong>background-opacity</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-power-active-background-opacity"></a>
-<details>
-<summary><strong>active-background-opacity</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-power-content-color"></a>
-<details>
-<summary><strong>content-color</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-power-active-content-color"></a>
-<details>
-<summary><strong>active-content-color</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-power-border-size"></a>
-<details>
-<summary><strong>border-size</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-power-icon"></a>
-<details>
-<summary><strong>icon</strong></summary>
-...</details>
-
-<a name="loginscreen-menuarea-power-icon-size"></a>
-<details>
-<summary><strong>icon-size</strong></summary>
-...</details>
-
----
-
-<a name="category-loginscreen-virtualkeyboard"></a>
-## LoginScreen.VirtualKeyboard
-
-<a name="loginscreen-virtualkeyboard-scale"></a>
-<details>
-<summary><strong>scale</strong></summary>
-...</details>
-
-<a name="loginscreen-virtualkeyboard-position"></a>
-<details>
-<summary><strong>position</strong></summary>
-...</details>
-
-<a name="loginscreen-virtualkeyboard-start-hidden"></a>
-<details>
-<summary><strong>start-hidden</strong></summary>
-...</details>
-
-<a name="loginscreen-virtualkeyboard-background-color"></a>
-<details>
-<summary><strong>background-color</strong></summary>
-...</details>
-
-<a name="loginscreen-virtualkeyboard-background-opacity"></a>
-<details>
-<summary><strong>background-opacity</strong></summary>
-...</details>
-
-<a name="loginscreen-virtualkeyboard-key-content-color"></a>
-<details>
-<summary><strong>key-content-color</strong></summary>
-...</details>
-
-<a name="loginscreen-virtualkeyboard-key-color"></a>
-<details>
-<summary><strong>key-color</strong></summary>
-...</details>
-
-<a name="loginscreen-virtualkeyboard-key-opacity"></a>
-<details>
-<summary><strong>key-opacity</strong></summary>
-...</details>
-
-<a name="loginscreen-virtualkeyboard-key-active-background-color"></a>
-<details>
-<summary><strong>key-active-background-color</strong></summary>
-...</details>
-
-<a name="loginscreen-virtualkeyboard-key-active-opacity"></a>
-<details>
-<summary><strong>key-active-opacity</strong></summary>
-...</details>
-
-<a name="loginscreen-virtualkeyboard-selection-background-color"></a>
-<details>
-<summary><strong>selection-background-color</strong></summary>
-...</details>
-
-<a name="loginscreen-virtualkeyboard-selection-content-color"></a>
-<details>
-<summary><strong>selection-content-color</strong></summary>
-...</details>
-
-<a name="loginscreen-virtualkeyboard-primary-color"></a>
-<details>
-<summary><strong>primary-color</strong></summary>
-...</details>
-
-<a name="loginscreen-virtualkeyboard-accent-color"></a>
-<details>
-<summary><strong>accent-color</strong></summary>
-...</details>
-
----
-
-<a name="category-tooltips"></a>
-## Tooltips
-
-<a name="tooltips-enable"></a>
-<details>
-<summary><strong>enable</strong></summary>
-...</details>
-
-<a name="tooltips-font-family"></a>
-<details>
-<summary><strong>font-family</strong></summary>
-...</details>
-
-<a name="tooltips-font-size"></a>
-<details>
-<summary><strong>font-size</strong></summary>
-...</details>
-
-<a name="tooltips-content-color"></a>
-<details>
-<summary><strong>content-color</strong></summary>
-...</details>
-
-<a name="tooltips-background-color"></a>
-<details>
-<summary><strong>background-color</strong></summary>
-...</details>
-
-<a name="tooltips-background-opacity"></a>
-<details>
-<summary><strong>background-opacity</strong></summary>
-...</details>
-
-<a name="tooltips-border-radius"></a>
-<details>
-<summary><strong>border-radius</strong></summary>
-...</details>
-
-<a name="tooltips-disable-user"></a>
-<details>
-<summary><strong>disable-user</strong></summary>
-...</details>
-
-<a name="tooltips-disable-login-button"></a>
-<details>
-<summary><strong>disable-login-button</strong></summary>
-...</details>
+<table><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="2" align="right">
+                    <a href="#category-general">[General]</a>
+                </td>
+                <td align="left">
+                    <a href="#enableAnimations">enable-animations</a>
+                </td>
+                <td align="center">bool</td>
+                <td align="center">true</td>
+                <td align="center">'true' | 'false'</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#animatedBackgroundPlaceholder">animated-background-placeholder</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center"></td>
+                <td align="center"></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="10" align="right">
+                    <a href="#category-lockscreen">[LockScreen]</a>
+                </td>
+                <td align="left">
+                    <a href="#lockScreenDisplay">display</a>
+                </td>
+                <td align="center">bool</td>
+                <td align="center">true</td>
+                <td align="center">'true' | 'false'</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#lockScreenPaddingTop">padding-top</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#lockScreenPaddingRight">padding-right</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#lockScreenPaddingBottom">padding-bottom</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#lockScreenPaddingLeft">padding-left</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#lockScreenBackground">background</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">default.jpg</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#lockScreenUseBackgroundColor">use-background-color</a>
+                </td>
+                <td align="center">bool</td>
+                <td align="center">false</td>
+                <td align="center">'true' | 'false'</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#lockScreenBackgroundColor">background-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#000000</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#lockScreenBlur">blur</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#lockScreenBrightness">brightness</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.0</td>
+                <td align="center"></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="8" align="right">
+                    <a href="#category-lockscreen-clock">[LockScreen.Clock]</a>
+                </td>
+                <td align="left">
+                    <a href="#clockDisplay">display</a>
+                </td>
+                <td align="center">bool</td>
+                <td align="center">true</td>
+                <td align="center">'true' | 'false'</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#clockPosition">position</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">top-center</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#clockAlign">align</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">center</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#clockFormat">format</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">hh:mm</td>
+                <td align="center">QTime</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#clockFontFamily">font-family</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">RedHatDisplay</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#clockFontSize">font-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">70</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#clockFontWeight">font-weight</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">900</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#clockColor">color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="7" align="right">
+                    <a href="#category-lockscreen-date">[LockScreen.Date]</a>
+                </td>
+                <td align="left">
+                    <a href="#dateDisplay">display</a>
+                </td>
+                <td align="center">bool</td>
+                <td align="center">true</td>
+                <td align="center">'true' | 'false'</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#dateFormat">format</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">dddd, MMMM dd, yyyy</td>
+                <td align="center">QDate</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#dateFontFamily">font-family</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">RedHatDisplay</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#dateFontSize">font-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">14</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#dateFontWeight">font-weight</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">400</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#dateColor">color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#dateMarginTop">margin-top</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="11" align="right">
+                    <a href="#category-lockscreen-message">[LockScreen.Message]</a>
+                </td>
+                <td align="left">
+                    <a href="#lockMessageDisplay">display</a>
+                </td>
+                <td align="center">bool</td>
+                <td align="center">true</td>
+                <td align="center">'true' | 'false'</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#lockMessagePosition">position</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">bottom-center</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#lockMessageAlign">align</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">center</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#lockMessageText">text</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">Press any key</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#lockMessageFontFamily">font-family</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">RedHatDisplay</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#lockMessageFontSize">font-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">12</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#lockMessageFontWeight">font-weight</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">400</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#lockMessageIcon">icon</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">enter.svg</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#lockMessageIconSize">icon-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">16</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#lockMessageColor">color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#lockMessageSpacing">spacing</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="9" align="right">
+                    <a href="#category-loginscreen">[LoginScreen]</a>
+                </td>
+                <td align="left">
+                    <a href="#loginScreenPaddingTop">padding-top</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginScreenPaddingRight">padding-right</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginScreenPaddingBottom">padding-bottom</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginScreenPaddingLeft">padding-left</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginScreenBackground">background</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">default.jpg</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginScreenUseBackgroundColor">use-background-color</a>
+                </td>
+                <td align="center">bool</td>
+                <td align="center">false</td>
+                <td align="center">'true' | 'false'</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginScreenBackgroundColor">background-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#000000</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginScreenBlur">blur</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginScreenBrightness">brightness</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.0</td>
+                <td align="center"></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="2" align="right">
+                    <a href="#category-loginscreen-loginarea">[LoginScreen.LoginArea]</a>
+                </td>
+                <td align="left">
+                    <a href="#loginAreaPosition">position</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">center</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginAreaAlign">align</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">center</td>
+                <td align="center"></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="9" align="right">
+                    <a href="#category-loginscreen-loginarea-avatar">[LoginScreen.LoginArea.Avatar]</a>
+                </td>
+                <td align="left">
+                    <a href="#avatarShape">shape</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">circle</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#avatarBorderRadius">border-radius</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#avatarActiveSize">active-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">120</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#avatarInactiveSize">inactive-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">80</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#avatarInactiveOpacity">inactive-opacity</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.35</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#avatarActiveBorderSize">active-border-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#avatarInactiveBorderSize">inactive-border-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#avatarActiveBorderColor">active-border-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#avatarInactiveBorderColor">inactive-border-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="5" align="right">
+                    <a href="#category-loginscreen-loginarea-username">[LoginScreen.LoginArea.Username]</a>
+                </td>
+                <td align="left">
+                    <a href="#usernameFontFamily">font-family</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">RedHatDisplay</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#usernameFontSize">font-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">16</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#usernameFontWeight">font-weight</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">900</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#usernameColor">color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#usernameMarginTop">margin-top</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="15" align="right">
+                    <a href="#category-loginscreen-loginarea-passwordinput">[LoginScreen.LoginArea.PasswordInput]</a>
+                </td>
+                <td align="left">
+                    <a href="#passwordInputWidth">width</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">200</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#passwordInputHeight">height</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">30</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#passwordInputDisplayIcon">display-icon</a>
+                </td>
+                <td align="center">bool</td>
+                <td align="center">true</td>
+                <td align="center">'true' | 'false'</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#passwordInputFontFamily">font-family</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">RedHatDisplay</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#passwordInputFontSize">font-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">12</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#passwordInputIcon">icon</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">password.svg</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#passwordInputIconSize">icon-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">16</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#passwordInputContentColor">content-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#passwordInputBackgroundColor">background-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#passwordInputBackgroundOpacity">background-opacity</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#passwordInputBorderSize">border-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#passwordInputBorderColor">border-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#passwordInputBorderRadiusLeft">border-radius-left</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#passwordInputBorderRadiusRight">border-radius-right</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#passwordInputMarginTop">margin-top</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="18" align="right">
+                    <a href="#category-loginscreen-loginarea-loginbutton">[LoginScreen.LoginArea.LoginButton]</a>
+                </td>
+                <td align="left">
+                    <a href="#loginButtonBackgroundColor">background-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginButtonBackgroundOpacity">background-opacity</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginButtonActiveBackgroundColor">active-background-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginButtonActiveBackgroundOpacity">active-background-opacity</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginButtonIcon">icon</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">arrow-right.svg</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginButtonIconSize">icon-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">18</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginButtonContentColor">content-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginButtonActiveContentColor">active-content-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginButtonBorderSize">border-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginButtonBorderColor">border-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginButtonBorderRadiusLeft">border-radius-left</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginButtonBorderRadiusRight">border-radius-right</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginButtonMarginLeft">margin-left</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginButtonShowTextIfNoPassword">show-text-if-no-password</a>
+                </td>
+                <td align="center">bool</td>
+                <td align="center">true</td>
+                <td align="center">'true' | 'false'</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginButtonHideIfNotNeeded">hide-if-not-needed</a>
+                </td>
+                <td align="center">bool</td>
+                <td align="center">false</td>
+                <td align="center">'true' | 'false'</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginButtonFontFamily">font-family</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">RedHatDisplay</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginButtonFontSize">font-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">12</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#loginButtonFontWeight">font-weight</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">600</td>
+                <td align="center"></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="3" align="right">
+                    <a href="#category-loginscreen-loginarea-spinner">[LoginScreen.LoginArea.Spinner]</a>
+                </td>
+                <td align="left">
+                    <a href="#spinnerSize">size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">32</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#spinnerColor">color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#spinnerIcon">icon</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">spinner.svg</td>
+                <td align="center"></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="7" align="right">
+                    <a href="#category-loginscreen-loginarea-warningmessage">[LoginScreen.LoginArea.WarningMessage]</a>
+                </td>
+                <td align="left">
+                    <a href="#warningMessageFontFamily">font-family</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">RedHatDisplay</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#warningMessageFontSize">font-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">11</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#warningMessageFontWeight">font-weight</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">400</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#warningMessageNormalColor">normal-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#warningMessageWarningColor">warning-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#warningMessageErrorColor">error-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#warningMessageMarginTop">margin-top</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="4" align="right">
+                    <a href="#category-loginscreen-menuarea-buttons">[LoginScreen.MenuArea.Buttons]</a>
+                </td>
+                <td align="left">
+                    <a href="#menuAreaButtonsSize">size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">30</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#menuAreaButtonsBorderRadius">border-radius</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#menuAreaButtonsSpacing">spacing</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#menuAreaButtonsFontFamily">font-family</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">RedHatDisplay</td>
+                <td align="center"></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="14" align="right">
+                    <a href="#category-loginscreen-menuarea-popups">[LoginScreen.MenuArea.Popups]</a>
+                </td>
+                <td align="left">
+                    <a href="#menuAreaPopupsMaxHeight">max-height</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">300</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#menuAreaPopupsItemHeight">item-height</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">35</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#menuAreaPopupsSpacing">item-spacing</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#menuAreaPopupsPadding">padding</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#menuAreaPopupsMargin">margin</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#menuAreaPopupsBackgroundColor">background-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#menuAreaPopupsBackgroundOpacity">background-opacity</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#menuAreaPopupsActiveOptionBackgroundColor">active-option-background-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#menuAreaPopupsActiveOptionBackgroundOpacity">active-option-background-opacity</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#menuAreaPopupsContentColor">content-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#menuAreaPopupsActiveContentColor">active-content-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#menuAreaPopupsFontFamily">font-family</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">RedHatDisplay</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#menuAreaPopupsFontSize">font-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">11</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#menuAreaPopupsIconSize">icon-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">16</td>
+                <td align="center"></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="11" align="right">
+                    <a href="#category-loginscreen-menuarea-session">[LoginScreen.MenuArea.Session]</a>
+                </td>
+                <td align="left">
+                    <a href="#sessionPopupDirection">popup-direction</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">up</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#sessionDisplaySessionName">display-session-name</a>
+                </td>
+                <td align="center">bool</td>
+                <td align="center">true</td>
+                <td align="center">'true' | 'false'</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#sessionMaxWidth">max-width</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">200</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#sessionBackgroundColor">background-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#sessionBackgroundOpacity">background-opacity</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#sessionActiveBackgroundOpacity">active-background-opacity</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#sessionContentColor">content-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#sessionActiveContentColor">active-content-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#sessionBorderSize">border-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#sessionFontSize">font-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">10</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#sessionIconSize">icon-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">16</td>
+                <td align="center"></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="12" align="right">
+                    <a href="#category-loginscreen-menuarea-layout">[LoginScreen.MenuArea.Layout]</a>
+                </td>
+                <td align="left">
+                    <a href="#layoutPopupDirection">popup-direction</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">up</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#layoutPopupWidth">popup-width</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">180</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#layoutDisplayLayoutName">display-layout-name</a>
+                </td>
+                <td align="center">bool</td>
+                <td align="center">true</td>
+                <td align="center">'true' | 'false'</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#layoutBackgroundColor">background-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#layoutBackgroundOpacity">background-opacity</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#layoutActiveBackgroundOpacity">active-background-opacity</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#layoutContentColor">content-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#layoutActiveContentColor">active-content-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#layoutBorderSize">border-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#layoutFontSize">font-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">10</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#layoutIcon">icon</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">language.svg</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#layoutIconSize">icon-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">16</td>
+                <td align="center"></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="8" align="right">
+                    <a href="#category-loginscreen-menuarea-keyboard">[LoginScreen.MenuArea.Keyboard]</a>
+                </td>
+                <td align="left">
+                    <a href="#keyboardBackgroundColor">background-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#keyboardBackgroundOpacity">background-opacity</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#keyboardActiveBackgroundOpacity">active-background-opacity</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#keyboardContentColor">content-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#keyboardActiveContentColor">active-content-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#keyboardBorderSize">border-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#keyboardIcon">icon</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">keyboard.svg</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#keyboardIconSize">icon-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">16</td>
+                <td align="center"></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="10" align="right">
+                    <a href="#category-loginscreen-menuarea-power">[LoginScreen.MenuArea.Power]</a>
+                </td>
+                <td align="left">
+                    <a href="#powerPopupDirection">popup-direction</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">up</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#powerPopupWidth">popup-width</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">100</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#powerBackgroundColor">background-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#powerBackgroundOpacity">background-opacity</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#powerActiveBackgroundOpacity">active-background-opacity</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#powerContentColor">content-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#powerActiveContentColor">active-content-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#powerBorderSize">border-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#powerIcon">icon</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">power.svg</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#powerIconSize">icon-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">16</td>
+                <td align="center"></td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="14" align="right">
+                    <a href="#category-loginscreen-virtualkeyboard">[LoginScreen.VirtualKeyboard]</a>
+                </td>
+                <td align="left">
+                    <a href="#virtualKeyboardScale">scale</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">1.0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#virtualKeyboardPosition">position</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">bottom</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#virtualKeyboardStartHidden">start-hidden</a>
+                </td>
+                <td align="center">bool</td>
+                <td align="center">true</td>
+                <td align="center">'true' | 'false'</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#virtualKeyboardBackgroundColor">background-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#virtualKeyboardBackgroundOpacity">background-opacity</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#virtualKeyboardKeyContentColor">key-content-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#virtualKeyboardKeyColor">key-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#virtualKeyboardKeyOpacity">key-opacity</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#virtualKeyboardKeyActiveBackgroundColor">key-active-background-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#virtualKeyboardKeyActiveOpacity">key-active-opacity</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#virtualKeyboardSelectionBackgroundColor">selection-background-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#CCCCCC</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#virtualKeyboardSelectionContentColor">selection-content-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#virtualKeyboardPrimaryColor">primary-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#000000</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#virtualKeyboardAccentColor">accent-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#000000</td>
+                <td align="center">QColor</td>
+            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th>Category</th><th>Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="9" align="right">
+                    <a href="#category-tooltips">[Tooltips]</a>
+                </td>
+                <td align="left">
+                    <a href="#tooltipsEnable">enable</a>
+                </td>
+                <td align="center">bool</td>
+                <td align="center">true</td>
+                <td align="center">'true' | 'false'</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#tooltipsFontFamily">font-family</a>
+                </td>
+                <td align="center">string</td>
+                <td align="center">RedHatDisplay</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#tooltipsFontSize">font-size</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">11</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#tooltipsContentColor">content-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#tooltipsBackgroundColor">background-color</a>
+                </td>
+                <td align="center">color</td>
+                <td align="center">#FFFFFF</td>
+                <td align="center">QColor</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#tooltipsBackgroundOpacity">background-opacity</a>
+                </td>
+                <td align="center">real</td>
+                <td align="center">0.0</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#tooltipsBorderRadius">border-radius</a>
+                </td>
+                <td align="center">int</td>
+                <td align="center">5</td>
+                <td align="center"></td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#tooltipsDisableUser">disable-user</a>
+                </td>
+                <td align="center">bool</td>
+                <td align="center">false</td>
+                <td align="center">'true' | 'false'</td>
+            </tr><tr>
+                <td align="left">
+                    <a href="#tooltipsDisableLoginButton">disable-login-button</a>
+                </td>
+                <td align="center">bool</td>
+                <td align="center">false</td>
+                <td align="center">'true' | 'false'</td>
+            </tr></table>
