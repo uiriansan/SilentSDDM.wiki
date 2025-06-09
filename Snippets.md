@@ -35,3 +35,9 @@ sudoedit /etc/pam.d/sddm
 ```
 
 The theme should now hide the password input if you select the user. You can test this by running `./test`.
+
+## Extract frame from video
+```bash
+ffmpeg -i in.mp4 -vf "select=eq(n\,34)" -vframes 1 out.jpg
+```
+This will extract the first frame from the video. You can use it as the <a href="https://github.com/uiriansan/SilentSDDM/wiki/Options#animatedbackgroundplaceholder">animated-background-placeholder</a>.
