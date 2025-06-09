@@ -1,2111 +1,5915 @@
-<table><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="2" align="right">
-                    <a href="#category-general">[General]</a>
-                </td>
-                <td align="left">
-                    <a href="#enableAnimations">enable-animations</a>
-                </td>
-                <td align="center">bool</td>
-                <td align="center">true</td>
+<table><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="2" align="right"><a href="#general">[General]</a></td><td align="left">
+<a href="#enableanimations">enable-animations</a>
+</td>
+<td align="center">bool</td>
+<td align="center">true</td>
 <td align="left">
 
 `true`   `false`
 
+</td></tr><tr><td align="left">
+<a href="#animatedbackgroundplaceholder">animated-background-placeholder</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#animatedBackgroundPlaceholder">animated-background-placeholder</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center"></td>
+<td align="center">string</td>
+<td align="center"></td>
 <td align="left">
 
 File in `backgrounds/`
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="10" align="right"><a href="#lockscreen">[LockScreen]</a></td><td align="left">
+<a href="#lockscreendisplay">display</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="10" align="right">
-                    <a href="#category-lockscreen">[LockScreen]</a>
-                </td>
-                <td align="left">
-                    <a href="#lockScreenDisplay">display</a>
-                </td>
-                <td align="center">bool</td>
-                <td align="center">true</td>
+<td align="center">bool</td>
+<td align="center">true</td>
 <td align="left">
 
 `true`   `false`
 
+</td></tr><tr><td align="left">
+<a href="#lockscreenpaddingtop">padding-top</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#lockScreenPaddingTop">padding-top</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#lockscreenpaddingright">padding-right</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#lockScreenPaddingRight">padding-right</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#lockscreenpaddingbottom">padding-bottom</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#lockScreenPaddingBottom">padding-bottom</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#lockscreenpaddingleft">padding-left</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#lockScreenPaddingLeft">padding-left</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#lockscreenbackground">background</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#lockScreenBackground">background</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">default.jpg</td>
+<td align="center">string</td>
+<td align="center">default.jpg</td>
 <td align="left">
 
 File in `backgrounds/`
 
+</td></tr><tr><td align="left">
+<a href="#lockscreenusebackgroundcolor">use-background-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#lockScreenUseBackgroundColor">use-background-color</a>
-                </td>
-                <td align="center">bool</td>
-                <td align="center">false</td>
+<td align="center">bool</td>
+<td align="center">false</td>
 <td align="left">
 
 `true`   `false`
 
+</td></tr><tr><td align="left">
+<a href="#lockscreenbackgroundcolor">background-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#lockScreenBackgroundColor">background-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#000000</td>
+<td align="center">color</td>
+<td align="center">#000000</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#lockscreenblur">blur</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#lockScreenBlur">blur</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#lockscreenbrightness">brightness</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#lockScreenBrightness">brightness</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.0</td>
+<td align="center">real</td>
+<td align="center">0.0</td>
 <td align="left">
 
 -1.0 ≤ R ≤ 1.0
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="8" align="right"><a href="#lockscreenclock">[LockScreen.Clock]</a></td><td align="left">
+<a href="#clockdisplay">display</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="8" align="right">
-                    <a href="#category-lockscreen-clock">[LockScreen.Clock]</a>
-                </td>
-                <td align="left">
-                    <a href="#clockDisplay">display</a>
-                </td>
-                <td align="center">bool</td>
-                <td align="center">true</td>
+<td align="center">bool</td>
+<td align="center">true</td>
 <td align="left">
 
 `true`   `false`
 
+</td></tr><tr><td align="left">
+<a href="#clockposition">position</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#clockPosition">position</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">top-center</td>
+<td align="center">string</td>
+<td align="center">top-center</td>
 <td align="left">
 
 `top-left`   `top-center`   `top-right`   `center-left`   `center`   `center-right`   `bottom-left`   `bottom-center`   `bottom-right`
 
+</td></tr><tr><td align="left">
+<a href="#clockalign">align</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#clockAlign">align</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">center</td>
+<td align="center">string</td>
+<td align="center">center</td>
 <td align="left">
 
 `left`   `center`   `right`
 
+</td></tr><tr><td align="left">
+<a href="#clockformat">format</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#clockFormat">format</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">hh:mm</td>
+<td align="center">string</td>
+<td align="center">hh:mm</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qtime.html#toString">QTime format string</a>
 
+</td></tr><tr><td align="left">
+<a href="#clockfontfamily">font-family</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#clockFontFamily">font-family</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">RedHatDisplay</td>
+<td align="center">string</td>
+<td align="center">RedHatDisplay</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#clockfontsize">font-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#clockFontSize">font-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">70</td>
+<td align="center">int</td>
+<td align="center">70</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#clockfontweight">font-weight</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#clockFontWeight">font-weight</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">900</td>
+<td align="center">int</td>
+<td align="center">900</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#clockcolor">color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#clockColor">color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="7" align="right"><a href="#lockscreendate">[LockScreen.Date]</a></td><td align="left">
+<a href="#datedisplay">display</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="7" align="right">
-                    <a href="#category-lockscreen-date">[LockScreen.Date]</a>
-                </td>
-                <td align="left">
-                    <a href="#dateDisplay">display</a>
-                </td>
-                <td align="center">bool</td>
-                <td align="center">true</td>
+<td align="center">bool</td>
+<td align="center">true</td>
 <td align="left">
 
 `true`   `false`
 
+</td></tr><tr><td align="left">
+<a href="#dateformat">format</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#dateFormat">format</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">dddd, MMMM dd, yyyy</td>
+<td align="center">string</td>
+<td align="center">dddd, MMMM dd, yyyy</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qdate.html#toString">QDate format string</a>
 
+</td></tr><tr><td align="left">
+<a href="#datefontfamily">font-family</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#dateFontFamily">font-family</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">RedHatDisplay</td>
+<td align="center">string</td>
+<td align="center">RedHatDisplay</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#datefontsize">font-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#dateFontSize">font-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">14</td>
+<td align="center">int</td>
+<td align="center">14</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#datefontweight">font-weight</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#dateFontWeight">font-weight</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">400</td>
+<td align="center">int</td>
+<td align="center">400</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#datecolor">color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#dateColor">color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#datemargintop">margin-top</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#dateMarginTop">margin-top</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="11" align="right"><a href="#lockscreenmessage">[LockScreen.Message]</a></td><td align="left">
+<a href="#lockmessagedisplay">display</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="11" align="right">
-                    <a href="#category-lockscreen-message">[LockScreen.Message]</a>
-                </td>
-                <td align="left">
-                    <a href="#lockMessageDisplay">display</a>
-                </td>
-                <td align="center">bool</td>
-                <td align="center">true</td>
+<td align="center">bool</td>
+<td align="center">true</td>
 <td align="left">
 
 `true`   `false`
 
+</td></tr><tr><td align="left">
+<a href="#lockmessageposition">position</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#lockMessagePosition">position</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">bottom-center</td>
+<td align="center">string</td>
+<td align="center">bottom-center</td>
 <td align="left">
 
 `top-left`   `top-center`   `top-right`   `center-left`   `center`   `center-right`   `bottom-left`   `bottom-center`   `bottom-right`
 
+</td></tr><tr><td align="left">
+<a href="#lockmessagealign">align</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#lockMessageAlign">align</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">center</td>
+<td align="center">string</td>
+<td align="center">center</td>
 <td align="left">
 
 `left`   `center`   `right`
 
+</td></tr><tr><td align="left">
+<a href="#lockmessagetext">text</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#lockMessageText">text</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">Press any key</td>
+<td align="center">string</td>
+<td align="center">Press any key</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#lockmessagefontfamily">font-family</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#lockMessageFontFamily">font-family</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">RedHatDisplay</td>
+<td align="center">string</td>
+<td align="center">RedHatDisplay</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#lockmessagefontsize">font-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#lockMessageFontSize">font-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">12</td>
+<td align="center">int</td>
+<td align="center">12</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#lockmessagefontweight">font-weight</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#lockMessageFontWeight">font-weight</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">400</td>
+<td align="center">int</td>
+<td align="center">400</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#lockmessageicon">icon</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#lockMessageIcon">icon</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">enter.svg</td>
+<td align="center">string</td>
+<td align="center">enter.svg</td>
 <td align="left">
 
 File in `icons/`
 
+</td></tr><tr><td align="left">
+<a href="#lockmessageiconsize">icon-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#lockMessageIconSize">icon-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">16</td>
+<td align="center">int</td>
+<td align="center">16</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#lockmessagecolor">color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#lockMessageColor">color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#lockmessagespacing">spacing</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#lockMessageSpacing">spacing</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="9" align="right"><a href="#loginscreen">[LoginScreen]</a></td><td align="left">
+<a href="#loginscreenpaddingtop">padding-top</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="9" align="right">
-                    <a href="#category-loginscreen">[LoginScreen]</a>
-                </td>
-                <td align="left">
-                    <a href="#loginScreenPaddingTop">padding-top</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#loginscreenpaddingright">padding-right</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginScreenPaddingRight">padding-right</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#loginscreenpaddingbottom">padding-bottom</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginScreenPaddingBottom">padding-bottom</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#loginscreenpaddingleft">padding-left</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginScreenPaddingLeft">padding-left</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#loginscreenbackground">background</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginScreenBackground">background</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">default.jpg</td>
+<td align="center">string</td>
+<td align="center">default.jpg</td>
 <td align="left">
 
 File in `backgrounds/`
 
+</td></tr><tr><td align="left">
+<a href="#loginscreenusebackgroundcolor">use-background-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginScreenUseBackgroundColor">use-background-color</a>
-                </td>
-                <td align="center">bool</td>
-                <td align="center">false</td>
+<td align="center">bool</td>
+<td align="center">false</td>
 <td align="left">
 
 `true`   `false`
 
+</td></tr><tr><td align="left">
+<a href="#loginscreenbackgroundcolor">background-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginScreenBackgroundColor">background-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#000000</td>
+<td align="center">color</td>
+<td align="center">#000000</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#loginscreenblur">blur</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginScreenBlur">blur</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#loginscreenbrightness">brightness</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginScreenBrightness">brightness</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.0</td>
+<td align="center">real</td>
+<td align="center">0.0</td>
 <td align="left">
 
 -1.0 ≤ R ≤ 1.0
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="2" align="right"><a href="#loginscreenloginarea">[LoginScreen.LoginArea]</a></td><td align="left">
+<a href="#loginareaposition">position</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="2" align="right">
-                    <a href="#category-loginscreen-loginarea">[LoginScreen.LoginArea]</a>
-                </td>
-                <td align="left">
-                    <a href="#loginAreaPosition">position</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">center</td>
+<td align="center">string</td>
+<td align="center">center</td>
 <td align="left">
 
 `left`   `center`   `right`
 
+</td></tr><tr><td align="left">
+<a href="#loginareaalign">align</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginAreaAlign">align</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">center</td>
+<td align="center">string</td>
+<td align="center">center</td>
 <td align="left">
 
 `left`   `right`
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="9" align="right"><a href="#loginscreenloginareaavatar">[LoginScreen.LoginArea.Avatar]</a></td><td align="left">
+<a href="#avatarshape">shape</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="9" align="right">
-                    <a href="#category-loginscreen-loginarea-avatar">[LoginScreen.LoginArea.Avatar]</a>
-                </td>
-                <td align="left">
-                    <a href="#avatarShape">shape</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">circle</td>
+<td align="center">string</td>
+<td align="center">circle</td>
 <td align="left">
 
 `circle`    `square`
 
+</td></tr><tr><td align="left">
+<a href="#avatarborderradius">border-radius</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#avatarBorderRadius">border-radius</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#avataractivesize">active-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#avatarActiveSize">active-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">120</td>
+<td align="center">int</td>
+<td align="center">120</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#avatarinactivesize">inactive-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#avatarInactiveSize">inactive-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">80</td>
+<td align="center">int</td>
+<td align="center">80</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#avatarinactiveopacity">inactive-opacity</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#avatarInactiveOpacity">inactive-opacity</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.35</td>
+<td align="center">real</td>
+<td align="center">0.35</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#avataractivebordersize">active-border-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#avatarActiveBorderSize">active-border-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#avatarinactivebordersize">inactive-border-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#avatarInactiveBorderSize">inactive-border-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#avataractivebordercolor">active-border-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#avatarActiveBorderColor">active-border-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#avatarinactivebordercolor">inactive-border-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#avatarInactiveBorderColor">inactive-border-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="5" align="right"><a href="#loginscreenloginareausername">[LoginScreen.LoginArea.Username]</a></td><td align="left">
+<a href="#usernamefontfamily">font-family</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="5" align="right">
-                    <a href="#category-loginscreen-loginarea-username">[LoginScreen.LoginArea.Username]</a>
-                </td>
-                <td align="left">
-                    <a href="#usernameFontFamily">font-family</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">RedHatDisplay</td>
+<td align="center">string</td>
+<td align="center">RedHatDisplay</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#usernamefontsize">font-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#usernameFontSize">font-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">16</td>
+<td align="center">int</td>
+<td align="center">16</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#usernamefontweight">font-weight</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#usernameFontWeight">font-weight</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">900</td>
+<td align="center">int</td>
+<td align="center">900</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#usernamecolor">color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#usernameColor">color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#usernamemargintop">margin-top</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#usernameMarginTop">margin-top</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="15" align="right"><a href="#loginscreenloginareapasswordinput">[LoginScreen.LoginArea.PasswordInput]</a></td><td align="left">
+<a href="#passwordinputwidth">width</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="15" align="right">
-                    <a href="#category-loginscreen-loginarea-passwordinput">[LoginScreen.LoginArea.PasswordInput]</a>
-                </td>
-                <td align="left">
-                    <a href="#passwordInputWidth">width</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">200</td>
+<td align="center">int</td>
+<td align="center">200</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#passwordinputheight">height</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#passwordInputHeight">height</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">30</td>
+<td align="center">int</td>
+<td align="center">30</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#passwordinputdisplayicon">display-icon</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#passwordInputDisplayIcon">display-icon</a>
-                </td>
-                <td align="center">bool</td>
-                <td align="center">true</td>
+<td align="center">bool</td>
+<td align="center">true</td>
 <td align="left">
 
 `true`   `false`
 
+</td></tr><tr><td align="left">
+<a href="#passwordinputfontfamily">font-family</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#passwordInputFontFamily">font-family</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">RedHatDisplay</td>
+<td align="center">string</td>
+<td align="center">RedHatDisplay</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#passwordinputfontsize">font-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#passwordInputFontSize">font-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">12</td>
+<td align="center">int</td>
+<td align="center">12</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#passwordinputicon">icon</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#passwordInputIcon">icon</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">password.svg</td>
+<td align="center">string</td>
+<td align="center">password.svg</td>
 <td align="left">
 
 File in `icons/`
 
+</td></tr><tr><td align="left">
+<a href="#passwordinputiconsize">icon-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#passwordInputIconSize">icon-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">16</td>
+<td align="center">int</td>
+<td align="center">16</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#passwordinputcontentcolor">content-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#passwordInputContentColor">content-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#passwordinputbackgroundcolor">background-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#passwordInputBackgroundColor">background-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#passwordinputbackgroundopacity">background-opacity</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#passwordInputBackgroundOpacity">background-opacity</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.0</td>
+<td align="center">real</td>
+<td align="center">0.0</td>
 <td align="left">
 
 0.0 ≤ R ≤ 1.0
 
+</td></tr><tr><td align="left">
+<a href="#passwordinputbordersize">border-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#passwordInputBorderSize">border-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#passwordinputbordercolor">border-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#passwordInputBorderColor">border-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#passwordinputborderradiusleft">border-radius-left</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#passwordInputBorderRadiusLeft">border-radius-left</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#passwordinputborderradiusright">border-radius-right</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#passwordInputBorderRadiusRight">border-radius-right</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#passwordinputmargintop">margin-top</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#passwordInputMarginTop">margin-top</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="18" align="right"><a href="#loginscreenloginarealoginbutton">[LoginScreen.LoginArea.LoginButton]</a></td><td align="left">
+<a href="#loginbuttonbackgroundcolor">background-color</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="18" align="right">
-                    <a href="#category-loginscreen-loginarea-loginbutton">[LoginScreen.LoginArea.LoginButton]</a>
-                </td>
-                <td align="left">
-                    <a href="#loginButtonBackgroundColor">background-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#loginbuttonbackgroundopacity">background-opacity</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginButtonBackgroundOpacity">background-opacity</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.0</td>
+<td align="center">real</td>
+<td align="center">0.0</td>
 <td align="left">
 
 0.0 ≤ R ≤ 1.0
 
+</td></tr><tr><td align="left">
+<a href="#loginbuttonactivebackgroundcolor">active-background-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginButtonActiveBackgroundColor">active-background-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#loginbuttonactivebackgroundopacity">active-background-opacity</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginButtonActiveBackgroundOpacity">active-background-opacity</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.0</td>
+<td align="center">real</td>
+<td align="center">0.0</td>
 <td align="left">
 
 0.0 ≤ R ≤ 1.0
 
+</td></tr><tr><td align="left">
+<a href="#loginbuttonicon">icon</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginButtonIcon">icon</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">arrow-right.svg</td>
+<td align="center">string</td>
+<td align="center">arrow-right.svg</td>
 <td align="left">
 
 File in `icons/`
 
+</td></tr><tr><td align="left">
+<a href="#loginbuttoniconsize">icon-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginButtonIconSize">icon-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">18</td>
+<td align="center">int</td>
+<td align="center">18</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#loginbuttoncontentcolor">content-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginButtonContentColor">content-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#loginbuttonactivecontentcolor">active-content-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginButtonActiveContentColor">active-content-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#loginbuttonbordersize">border-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginButtonBorderSize">border-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#loginbuttonbordercolor">border-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginButtonBorderColor">border-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#loginbuttonborderradiusleft">border-radius-left</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginButtonBorderRadiusLeft">border-radius-left</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#loginbuttonborderradiusright">border-radius-right</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginButtonBorderRadiusRight">border-radius-right</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#loginbuttonmarginleft">margin-left</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginButtonMarginLeft">margin-left</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#loginbuttonshowtextifnopassword">show-text-if-no-password</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginButtonShowTextIfNoPassword">show-text-if-no-password</a>
-                </td>
-                <td align="center">bool</td>
-                <td align="center">true</td>
+<td align="center">bool</td>
+<td align="center">true</td>
 <td align="left">
 
 `true`   `false`
 
+</td></tr><tr><td align="left">
+<a href="#loginbuttonhideifnotneeded">hide-if-not-needed</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginButtonHideIfNotNeeded">hide-if-not-needed</a>
-                </td>
-                <td align="center">bool</td>
-                <td align="center">false</td>
+<td align="center">bool</td>
+<td align="center">false</td>
 <td align="left">
 
 `true`   `false`
 
+</td></tr><tr><td align="left">
+<a href="#loginbuttonfontfamily">font-family</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginButtonFontFamily">font-family</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">RedHatDisplay</td>
+<td align="center">string</td>
+<td align="center">RedHatDisplay</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#loginbuttonfontsize">font-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginButtonFontSize">font-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">12</td>
+<td align="center">int</td>
+<td align="center">12</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#loginbuttonfontweight">font-weight</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#loginButtonFontWeight">font-weight</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">600</td>
+<td align="center">int</td>
+<td align="center">600</td>
 <td align="left">
 
 
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="3" align="right"><a href="#loginscreenloginareaspinner">[LoginScreen.LoginArea.Spinner]</a></td><td align="left">
+<a href="#spinnersize">size</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="3" align="right">
-                    <a href="#category-loginscreen-loginarea-spinner">[LoginScreen.LoginArea.Spinner]</a>
-                </td>
-                <td align="left">
-                    <a href="#spinnerSize">size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">32</td>
+<td align="center">int</td>
+<td align="center">32</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#spinnercolor">color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#spinnerColor">color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#spinnericon">icon</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#spinnerIcon">icon</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">spinner.svg</td>
+<td align="center">string</td>
+<td align="center">spinner.svg</td>
 <td align="left">
 
 File in `icons/`
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="7" align="right"><a href="#loginscreenloginareawarningmessage">[LoginScreen.LoginArea.WarningMessage]</a></td><td align="left">
+<a href="#warningmessagefontfamily">font-family</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="7" align="right">
-                    <a href="#category-loginscreen-loginarea-warningmessage">[LoginScreen.LoginArea.WarningMessage]</a>
-                </td>
-                <td align="left">
-                    <a href="#warningMessageFontFamily">font-family</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">RedHatDisplay</td>
+<td align="center">string</td>
+<td align="center">RedHatDisplay</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#warningmessagefontsize">font-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#warningMessageFontSize">font-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">11</td>
+<td align="center">int</td>
+<td align="center">11</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#warningmessagefontweight">font-weight</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#warningMessageFontWeight">font-weight</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">400</td>
+<td align="center">int</td>
+<td align="center">400</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#warningmessagenormalcolor">normal-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#warningMessageNormalColor">normal-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#warningmessagewarningcolor">warning-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#warningMessageWarningColor">warning-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#warningmessageerrorcolor">error-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#warningMessageErrorColor">error-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#warningmessagemargintop">margin-top</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#warningMessageMarginTop">margin-top</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="4" align="right"><a href="#loginscreenmenuareabuttons">[LoginScreen.MenuArea.Buttons]</a></td><td align="left">
+<a href="#menuareabuttonssize">size</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="4" align="right">
-                    <a href="#category-loginscreen-menuarea-buttons">[LoginScreen.MenuArea.Buttons]</a>
-                </td>
-                <td align="left">
-                    <a href="#menuAreaButtonsSize">size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">30</td>
+<td align="center">int</td>
+<td align="center">30</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#menuareabuttonsborderradius">border-radius</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#menuAreaButtonsBorderRadius">border-radius</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#menuareabuttonsspacing">spacing</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#menuAreaButtonsSpacing">spacing</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#menuareabuttonsfontfamily">font-family</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#menuAreaButtonsFontFamily">font-family</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">RedHatDisplay</td>
+<td align="center">string</td>
+<td align="center">RedHatDisplay</td>
 <td align="left">
 
 
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="14" align="right"><a href="#loginscreenmenuareapopups">[LoginScreen.MenuArea.Popups]</a></td><td align="left">
+<a href="#menuareapopupsmaxheight">max-height</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="14" align="right">
-                    <a href="#category-loginscreen-menuarea-popups">[LoginScreen.MenuArea.Popups]</a>
-                </td>
-                <td align="left">
-                    <a href="#menuAreaPopupsMaxHeight">max-height</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">300</td>
+<td align="center">int</td>
+<td align="center">300</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#menuareapopupsitemheight">item-height</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#menuAreaPopupsItemHeight">item-height</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">35</td>
+<td align="center">int</td>
+<td align="center">35</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#menuareapopupsspacing">item-spacing</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#menuAreaPopupsSpacing">item-spacing</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#menuareapopupspadding">padding</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#menuAreaPopupsPadding">padding</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#menuareapopupsmargin">margin</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#menuAreaPopupsMargin">margin</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#menuareapopupsbackgroundcolor">background-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#menuAreaPopupsBackgroundColor">background-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#menuareapopupsbackgroundopacity">background-opacity</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#menuAreaPopupsBackgroundOpacity">background-opacity</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.0</td>
+<td align="center">real</td>
+<td align="center">0.0</td>
 <td align="left">
 
 0.0 ≤ R ≤ 1.0
 
+</td></tr><tr><td align="left">
+<a href="#menuareapopupsactiveoptionbackgroundcolor">active-option-background-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#menuAreaPopupsActiveOptionBackgroundColor">active-option-background-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#menuareapopupsactiveoptionbackgroundopacity">active-option-background-opacity</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#menuAreaPopupsActiveOptionBackgroundOpacity">active-option-background-opacity</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.0</td>
+<td align="center">real</td>
+<td align="center">0.0</td>
 <td align="left">
 
 0.0 ≤ R ≤ 1.0
 
+</td></tr><tr><td align="left">
+<a href="#menuareapopupscontentcolor">content-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#menuAreaPopupsContentColor">content-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#menuareapopupsactivecontentcolor">active-content-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#menuAreaPopupsActiveContentColor">active-content-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#menuareapopupsfontfamily">font-family</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#menuAreaPopupsFontFamily">font-family</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">RedHatDisplay</td>
+<td align="center">string</td>
+<td align="center">RedHatDisplay</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#menuareapopupsfontsize">font-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#menuAreaPopupsFontSize">font-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">11</td>
+<td align="center">int</td>
+<td align="center">11</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#menuareapopupsiconsize">icon-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#menuAreaPopupsIconSize">icon-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">16</td>
+<td align="center">int</td>
+<td align="center">16</td>
 <td align="left">
 
 
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="11" align="right"><a href="#loginscreenmenuareasession">[LoginScreen.MenuArea.Session]</a></td><td align="left">
+<a href="#sessionpopupdirection">popup-direction</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="11" align="right">
-                    <a href="#category-loginscreen-menuarea-session">[LoginScreen.MenuArea.Session]</a>
-                </td>
-                <td align="left">
-                    <a href="#sessionPopupDirection">popup-direction</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">up</td>
+<td align="center">string</td>
+<td align="center">up</td>
 <td align="left">
 
 `up`   `down`   `left`   `right`
 
+</td></tr><tr><td align="left">
+<a href="#sessiondisplaysessionname">display-session-name</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#sessionDisplaySessionName">display-session-name</a>
-                </td>
-                <td align="center">bool</td>
-                <td align="center">true</td>
+<td align="center">bool</td>
+<td align="center">true</td>
 <td align="left">
 
 `true`   `false`
 
+</td></tr><tr><td align="left">
+<a href="#sessionmaxwidth">max-width</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#sessionMaxWidth">max-width</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">200</td>
+<td align="center">int</td>
+<td align="center">200</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#sessionbackgroundcolor">background-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#sessionBackgroundColor">background-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#sessionbackgroundopacity">background-opacity</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#sessionBackgroundOpacity">background-opacity</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.0</td>
+<td align="center">real</td>
+<td align="center">0.0</td>
 <td align="left">
 
 0.0 ≤ R ≤ 1.0
 
+</td></tr><tr><td align="left">
+<a href="#sessionactivebackgroundopacity">active-background-opacity</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#sessionActiveBackgroundOpacity">active-background-opacity</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.0</td>
+<td align="center">real</td>
+<td align="center">0.0</td>
 <td align="left">
 
 0.0 ≤ R ≤ 1.0
 
+</td></tr><tr><td align="left">
+<a href="#sessioncontentcolor">content-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#sessionContentColor">content-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#sessionactivecontentcolor">active-content-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#sessionActiveContentColor">active-content-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#sessionbordersize">border-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#sessionBorderSize">border-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#sessionfontsize">font-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#sessionFontSize">font-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">10</td>
+<td align="center">int</td>
+<td align="center">10</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#sessioniconsize">icon-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#sessionIconSize">icon-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">16</td>
+<td align="center">int</td>
+<td align="center">16</td>
 <td align="left">
 
 
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="12" align="right"><a href="#loginscreenmenuarealayout">[LoginScreen.MenuArea.Layout]</a></td><td align="left">
+<a href="#layoutpopupdirection">popup-direction</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="12" align="right">
-                    <a href="#category-loginscreen-menuarea-layout">[LoginScreen.MenuArea.Layout]</a>
-                </td>
-                <td align="left">
-                    <a href="#layoutPopupDirection">popup-direction</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">up</td>
+<td align="center">string</td>
+<td align="center">up</td>
 <td align="left">
 
 `up`   `down`   `left`   `right`
 
+</td></tr><tr><td align="left">
+<a href="#layoutpopupwidth">popup-width</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#layoutPopupWidth">popup-width</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">180</td>
+<td align="center">int</td>
+<td align="center">180</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#layoutdisplaylayoutname">display-layout-name</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#layoutDisplayLayoutName">display-layout-name</a>
-                </td>
-                <td align="center">bool</td>
-                <td align="center">true</td>
+<td align="center">bool</td>
+<td align="center">true</td>
 <td align="left">
 
 `true`   `false`
 
+</td></tr><tr><td align="left">
+<a href="#layoutbackgroundcolor">background-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#layoutBackgroundColor">background-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#layoutbackgroundopacity">background-opacity</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#layoutBackgroundOpacity">background-opacity</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.0</td>
+<td align="center">real</td>
+<td align="center">0.0</td>
 <td align="left">
 
 0.0 ≤ R ≤ 1.0
 
+</td></tr><tr><td align="left">
+<a href="#layoutactivebackgroundopacity">active-background-opacity</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#layoutActiveBackgroundOpacity">active-background-opacity</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.0</td>
+<td align="center">real</td>
+<td align="center">0.0</td>
 <td align="left">
 
 0.0 ≤ R ≤ 1.0
 
+</td></tr><tr><td align="left">
+<a href="#layoutcontentcolor">content-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#layoutContentColor">content-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#layoutactivecontentcolor">active-content-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#layoutActiveContentColor">active-content-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#layoutbordersize">border-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#layoutBorderSize">border-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#layoutfontsize">font-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#layoutFontSize">font-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">10</td>
+<td align="center">int</td>
+<td align="center">10</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#layouticon">icon</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#layoutIcon">icon</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">language.svg</td>
+<td align="center">string</td>
+<td align="center">language.svg</td>
 <td align="left">
 
 File in `icons/`
 
+</td></tr><tr><td align="left">
+<a href="#layouticonsize">icon-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#layoutIconSize">icon-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">16</td>
+<td align="center">int</td>
+<td align="center">16</td>
 <td align="left">
 
 
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="8" align="right"><a href="#loginscreenmenuareakeyboard">[LoginScreen.MenuArea.Keyboard]</a></td><td align="left">
+<a href="#keyboardbackgroundcolor">background-color</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="8" align="right">
-                    <a href="#category-loginscreen-menuarea-keyboard">[LoginScreen.MenuArea.Keyboard]</a>
-                </td>
-                <td align="left">
-                    <a href="#keyboardBackgroundColor">background-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#keyboardbackgroundopacity">background-opacity</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#keyboardBackgroundOpacity">background-opacity</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.0</td>
+<td align="center">real</td>
+<td align="center">0.0</td>
 <td align="left">
 
 0.0 ≤ R ≤ 1.0
 
+</td></tr><tr><td align="left">
+<a href="#keyboardactivebackgroundopacity">active-background-opacity</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#keyboardActiveBackgroundOpacity">active-background-opacity</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.0</td>
+<td align="center">real</td>
+<td align="center">0.0</td>
 <td align="left">
 
 0.0 ≤ R ≤ 1.0
 
+</td></tr><tr><td align="left">
+<a href="#keyboardcontentcolor">content-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#keyboardContentColor">content-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#keyboardactivecontentcolor">active-content-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#keyboardActiveContentColor">active-content-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#keyboardbordersize">border-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#keyboardBorderSize">border-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#keyboardicon">icon</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#keyboardIcon">icon</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">keyboard.svg</td>
+<td align="center">string</td>
+<td align="center">keyboard.svg</td>
 <td align="left">
 
 File in `icons/`
 
+</td></tr><tr><td align="left">
+<a href="#keyboardiconsize">icon-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#keyboardIconSize">icon-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">16</td>
+<td align="center">int</td>
+<td align="center">16</td>
 <td align="left">
 
 
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="10" align="right"><a href="#loginscreenmenuareapower">[LoginScreen.MenuArea.Power]</a></td><td align="left">
+<a href="#powerpopupdirection">popup-direction</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="10" align="right">
-                    <a href="#category-loginscreen-menuarea-power">[LoginScreen.MenuArea.Power]</a>
-                </td>
-                <td align="left">
-                    <a href="#powerPopupDirection">popup-direction</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">up</td>
+<td align="center">string</td>
+<td align="center">up</td>
 <td align="left">
 
 `up`   `down`   `left`   `right`
 
+</td></tr><tr><td align="left">
+<a href="#powerpopupwidth">popup-width</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#powerPopupWidth">popup-width</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">100</td>
+<td align="center">int</td>
+<td align="center">100</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#powerbackgroundcolor">background-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#powerBackgroundColor">background-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#powerbackgroundopacity">background-opacity</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#powerBackgroundOpacity">background-opacity</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.0</td>
+<td align="center">real</td>
+<td align="center">0.0</td>
 <td align="left">
 
 0.0 ≤ R ≤ 1.0
 
+</td></tr><tr><td align="left">
+<a href="#poweractivebackgroundopacity">active-background-opacity</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#powerActiveBackgroundOpacity">active-background-opacity</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.0</td>
+<td align="center">real</td>
+<td align="center">0.0</td>
 <td align="left">
 
 0.0 ≤ R ≤ 1.0
 
+</td></tr><tr><td align="left">
+<a href="#powercontentcolor">content-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#powerContentColor">content-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#poweractivecontentcolor">active-content-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#powerActiveContentColor">active-content-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#powerbordersize">border-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#powerBorderSize">border-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">0</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#powericon">icon</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#powerIcon">icon</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">power.svg</td>
+<td align="center">string</td>
+<td align="center">power.svg</td>
 <td align="left">
 
 File in `icons/`
 
+</td></tr><tr><td align="left">
+<a href="#powericonsize">icon-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#powerIconSize">icon-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">16</td>
+<td align="center">int</td>
+<td align="center">16</td>
 <td align="left">
 
 
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="14" align="right"><a href="#loginscreenvirtualkeyboard">[LoginScreen.VirtualKeyboard]</a></td><td align="left">
+<a href="#virtualkeyboardscale">scale</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="14" align="right">
-                    <a href="#category-loginscreen-virtualkeyboard">[LoginScreen.VirtualKeyboard]</a>
-                </td>
-                <td align="left">
-                    <a href="#virtualKeyboardScale">scale</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">1.0</td>
+<td align="center">int</td>
+<td align="center">1.0</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#virtualkeyboardposition">position</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#virtualKeyboardPosition">position</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">bottom</td>
+<td align="center">string</td>
+<td align="center">bottom</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#virtualkeyboardstarthidden">start-hidden</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#virtualKeyboardStartHidden">start-hidden</a>
-                </td>
-                <td align="center">bool</td>
-                <td align="center">true</td>
+<td align="center">bool</td>
+<td align="center">true</td>
 <td align="left">
 
 `true`   `false`
 
+</td></tr><tr><td align="left">
+<a href="#virtualkeyboardbackgroundcolor">background-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#virtualKeyboardBackgroundColor">background-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#virtualkeyboardbackgroundopacity">background-opacity</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#virtualKeyboardBackgroundOpacity">background-opacity</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.0</td>
+<td align="center">real</td>
+<td align="center">0.0</td>
 <td align="left">
 
 0.0 ≤ R ≤ 1.0
 
+</td></tr><tr><td align="left">
+<a href="#virtualkeyboardkeycontentcolor">key-content-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#virtualKeyboardKeyContentColor">key-content-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#virtualkeyboardkeycolor">key-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#virtualKeyboardKeyColor">key-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#virtualkeyboardkeyopacity">key-opacity</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#virtualKeyboardKeyOpacity">key-opacity</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.0</td>
+<td align="center">real</td>
+<td align="center">0.0</td>
 <td align="left">
 
 0.0 ≤ R ≤ 1.0
 
+</td></tr><tr><td align="left">
+<a href="#virtualkeyboardkeyactivebackgroundcolor">key-active-background-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#virtualKeyboardKeyActiveBackgroundColor">key-active-background-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#virtualkeyboardkeyactiveopacity">key-active-opacity</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#virtualKeyboardKeyActiveOpacity">key-active-opacity</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.0</td>
+<td align="center">real</td>
+<td align="center">0.0</td>
 <td align="left">
 
 0.0 ≤ R ≤ 1.0
 
+</td></tr><tr><td align="left">
+<a href="#virtualkeyboardselectionbackgroundcolor">selection-background-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#virtualKeyboardSelectionBackgroundColor">selection-background-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#CCCCCC</td>
+<td align="center">color</td>
+<td align="center">#CCCCCC</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#virtualkeyboardselectioncontentcolor">selection-content-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#virtualKeyboardSelectionContentColor">selection-content-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#virtualkeyboardprimarycolor">primary-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#virtualKeyboardPrimaryColor">primary-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#000000</td>
+<td align="center">color</td>
+<td align="center">#000000</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#virtualkeyboardaccentcolor">accent-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#virtualKeyboardAccentColor">accent-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#000000</td>
+<td align="center">color</td>
+<td align="center">#000000</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="9" align="right"><a href="#tooltips">[Tooltips]</a></td><td align="left">
+<a href="#tooltipsenable">enable</a>
 </td>
-            </tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th>Possible values</th></tr><tr><td rowspan="9" align="right">
-                    <a href="#category-tooltips">[Tooltips]</a>
-                </td>
-                <td align="left">
-                    <a href="#tooltipsEnable">enable</a>
-                </td>
-                <td align="center">bool</td>
-                <td align="center">true</td>
+<td align="center">bool</td>
+<td align="center">true</td>
 <td align="left">
 
 `true`   `false`
 
+</td></tr><tr><td align="left">
+<a href="#tooltipsfontfamily">font-family</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#tooltipsFontFamily">font-family</a>
-                </td>
-                <td align="center">string</td>
-                <td align="center">RedHatDisplay</td>
+<td align="center">string</td>
+<td align="center">RedHatDisplay</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#tooltipsfontsize">font-size</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#tooltipsFontSize">font-size</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">11</td>
+<td align="center">int</td>
+<td align="center">11</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#tooltipscontentcolor">content-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#tooltipsContentColor">content-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#tooltipsbackgroundcolor">background-color</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#tooltipsBackgroundColor">background-color</a>
-                </td>
-                <td align="center">color</td>
-                <td align="center">#FFFFFF</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
 <td align="left">
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
+</td></tr><tr><td align="left">
+<a href="#tooltipsbackgroundopacity">background-opacity</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#tooltipsBackgroundOpacity">background-opacity</a>
-                </td>
-                <td align="center">real</td>
-                <td align="center">0.0</td>
+<td align="center">real</td>
+<td align="center">0.0</td>
 <td align="left">
 
 0.0 ≤ R ≤ 1.0
 
+</td></tr><tr><td align="left">
+<a href="#tooltipsborderradius">border-radius</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#tooltipsBorderRadius">border-radius</a>
-                </td>
-                <td align="center">int</td>
-                <td align="center">5</td>
+<td align="center">int</td>
+<td align="center">5</td>
 <td align="left">
 
 
 
+</td></tr><tr><td align="left">
+<a href="#tooltipsdisableuser">disable-user</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#tooltipsDisableUser">disable-user</a>
-                </td>
-                <td align="center">bool</td>
-                <td align="center">false</td>
+<td align="center">bool</td>
+<td align="center">false</td>
 <td align="left">
 
 `true`   `false`
 
+</td></tr><tr><td align="left">
+<a href="#tooltipsdisableloginbutton">disable-login-button</a>
 </td>
-            </tr><tr>
-                <td align="left">
-                    <a href="#tooltipsDisableLoginButton">disable-login-button</a>
-                </td>
-                <td align="center">bool</td>
-                <td align="center">false</td>
+<td align="center">bool</td>
+<td align="center">false</td>
 <td align="left">
 
 `true`   `false`
 
+</td></tr></table>
+
+-- --
+
+## [General]
+<details name="enableanimations">
+<summary><strong>enable-animations</strong></summary><br/>
+<p>Enable or disable all animations.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>true</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
+
 </td>
-            </tr></table>
+</tr>
+</table>
+</details>
+<details name="animatedbackgroundplaceholder">
+<summary><strong>animated-background-placeholder</strong></summary><br/>
+<p>The name of an image file in `backgrounds/` to be used as a placeholder while the animated background loads.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td></td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+File in `backgrounds/`
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [LockScreen]
+<details name="lockscreendisplay">
+<summary><strong>display</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>true</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockscreenpaddingtop">
+<summary><strong>padding-top</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockscreenpaddingright">
+<summary><strong>padding-right</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockscreenpaddingbottom">
+<summary><strong>padding-bottom</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockscreenpaddingleft">
+<summary><strong>padding-left</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockscreenbackground">
+<summary><strong>background</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>default.jpg</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+File in `backgrounds/`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockscreenusebackgroundcolor">
+<summary><strong>use-background-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>false</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockscreenbackgroundcolor">
+<summary><strong>background-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#000000</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockscreenblur">
+<summary><strong>blur</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockscreenbrightness">
+<summary><strong>brightness</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+-1.0 ≤ R ≤ 1.0
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [LockScreen.Clock]
+<details name="clockdisplay">
+<summary><strong>display</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>true</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="clockposition">
+<summary><strong>position</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>top-center</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`top-left`   `top-center`   `top-right`   `center-left`   `center`   `center-right`   `bottom-left`   `bottom-center`   `bottom-right`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="clockalign">
+<summary><strong>align</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>center</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`left`   `center`   `right`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="clockformat">
+<summary><strong>format</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>hh:mm</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qtime.html#toString">QTime format string</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="clockfontfamily">
+<summary><strong>font-family</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>RedHatDisplay</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="clockfontsize">
+<summary><strong>font-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>70</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="clockfontweight">
+<summary><strong>font-weight</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>900</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="clockcolor">
+<summary><strong>color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [LockScreen.Date]
+<details name="datedisplay">
+<summary><strong>display</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>true</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="dateformat">
+<summary><strong>format</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>dddd, MMMM dd, yyyy</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qdate.html#toString">QDate format string</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="datefontfamily">
+<summary><strong>font-family</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>RedHatDisplay</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="datefontsize">
+<summary><strong>font-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>14</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="datefontweight">
+<summary><strong>font-weight</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>400</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="datecolor">
+<summary><strong>color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="datemargintop">
+<summary><strong>margin-top</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [LockScreen.Message]
+<details name="lockmessagedisplay">
+<summary><strong>display</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>true</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockmessageposition">
+<summary><strong>position</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>bottom-center</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`top-left`   `top-center`   `top-right`   `center-left`   `center`   `center-right`   `bottom-left`   `bottom-center`   `bottom-right`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockmessagealign">
+<summary><strong>align</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>center</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`left`   `center`   `right`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockmessagetext">
+<summary><strong>text</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>Press any key</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockmessagefontfamily">
+<summary><strong>font-family</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>RedHatDisplay</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockmessagefontsize">
+<summary><strong>font-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockmessagefontweight">
+<summary><strong>font-weight</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>400</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockmessageicon">
+<summary><strong>icon</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>enter.svg</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+File in `icons/`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockmessageiconsize">
+<summary><strong>icon-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>16</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockmessagecolor">
+<summary><strong>color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockmessagespacing">
+<summary><strong>spacing</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [LoginScreen]
+<details name="loginscreenpaddingtop">
+<summary><strong>padding-top</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginscreenpaddingright">
+<summary><strong>padding-right</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginscreenpaddingbottom">
+<summary><strong>padding-bottom</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginscreenpaddingleft">
+<summary><strong>padding-left</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginscreenbackground">
+<summary><strong>background</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>default.jpg</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+File in `backgrounds/`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginscreenusebackgroundcolor">
+<summary><strong>use-background-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>false</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginscreenbackgroundcolor">
+<summary><strong>background-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#000000</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginscreenblur">
+<summary><strong>blur</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginscreenbrightness">
+<summary><strong>brightness</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+-1.0 ≤ R ≤ 1.0
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [LoginScreen.LoginArea]
+<details name="loginareaposition">
+<summary><strong>position</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>center</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`left`   `center`   `right`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginareaalign">
+<summary><strong>align</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>center</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`left`   `right`
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [LoginScreen.LoginArea.Avatar]
+<details name="avatarshape">
+<summary><strong>shape</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>circle</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`circle`    `square`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="avatarborderradius">
+<summary><strong>border-radius</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="avataractivesize">
+<summary><strong>active-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>120</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="avatarinactivesize">
+<summary><strong>inactive-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>80</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="avatarinactiveopacity">
+<summary><strong>inactive-opacity</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.35</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="avataractivebordersize">
+<summary><strong>active-border-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="avatarinactivebordersize">
+<summary><strong>inactive-border-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="avataractivebordercolor">
+<summary><strong>active-border-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="avatarinactivebordercolor">
+<summary><strong>inactive-border-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [LoginScreen.LoginArea.Username]
+<details name="usernamefontfamily">
+<summary><strong>font-family</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>RedHatDisplay</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="usernamefontsize">
+<summary><strong>font-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>16</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="usernamefontweight">
+<summary><strong>font-weight</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>900</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="usernamecolor">
+<summary><strong>color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="usernamemargintop">
+<summary><strong>margin-top</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [LoginScreen.LoginArea.PasswordInput]
+<details name="passwordinputwidth">
+<summary><strong>width</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>200</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="passwordinputheight">
+<summary><strong>height</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>30</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="passwordinputdisplayicon">
+<summary><strong>display-icon</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>true</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="passwordinputfontfamily">
+<summary><strong>font-family</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>RedHatDisplay</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="passwordinputfontsize">
+<summary><strong>font-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="passwordinputicon">
+<summary><strong>icon</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>password.svg</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+File in `icons/`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="passwordinputiconsize">
+<summary><strong>icon-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>16</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="passwordinputcontentcolor">
+<summary><strong>content-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="passwordinputbackgroundcolor">
+<summary><strong>background-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="passwordinputbackgroundopacity">
+<summary><strong>background-opacity</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+0.0 ≤ R ≤ 1.0
+
+</td>
+</tr>
+</table>
+</details>
+<details name="passwordinputbordersize">
+<summary><strong>border-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="passwordinputbordercolor">
+<summary><strong>border-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="passwordinputborderradiusleft">
+<summary><strong>border-radius-left</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="passwordinputborderradiusright">
+<summary><strong>border-radius-right</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="passwordinputmargintop">
+<summary><strong>margin-top</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [LoginScreen.LoginArea.LoginButton]
+<details name="loginbuttonbackgroundcolor">
+<summary><strong>background-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginbuttonbackgroundopacity">
+<summary><strong>background-opacity</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+0.0 ≤ R ≤ 1.0
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginbuttonactivebackgroundcolor">
+<summary><strong>active-background-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginbuttonactivebackgroundopacity">
+<summary><strong>active-background-opacity</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+0.0 ≤ R ≤ 1.0
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginbuttonicon">
+<summary><strong>icon</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>arrow-right.svg</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+File in `icons/`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginbuttoniconsize">
+<summary><strong>icon-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>18</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginbuttoncontentcolor">
+<summary><strong>content-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginbuttonactivecontentcolor">
+<summary><strong>active-content-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginbuttonbordersize">
+<summary><strong>border-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginbuttonbordercolor">
+<summary><strong>border-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginbuttonborderradiusleft">
+<summary><strong>border-radius-left</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginbuttonborderradiusright">
+<summary><strong>border-radius-right</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginbuttonmarginleft">
+<summary><strong>margin-left</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginbuttonshowtextifnopassword">
+<summary><strong>show-text-if-no-password</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>true</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginbuttonhideifnotneeded">
+<summary><strong>hide-if-not-needed</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>false</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginbuttonfontfamily">
+<summary><strong>font-family</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>RedHatDisplay</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginbuttonfontsize">
+<summary><strong>font-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="loginbuttonfontweight">
+<summary><strong>font-weight</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>600</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [LoginScreen.LoginArea.Spinner]
+<details name="spinnersize">
+<summary><strong>size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>32</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="spinnercolor">
+<summary><strong>color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="spinnericon">
+<summary><strong>icon</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>spinner.svg</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+File in `icons/`
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [LoginScreen.LoginArea.WarningMessage]
+<details name="warningmessagefontfamily">
+<summary><strong>font-family</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>RedHatDisplay</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="warningmessagefontsize">
+<summary><strong>font-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>11</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="warningmessagefontweight">
+<summary><strong>font-weight</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>400</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="warningmessagenormalcolor">
+<summary><strong>normal-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="warningmessagewarningcolor">
+<summary><strong>warning-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="warningmessageerrorcolor">
+<summary><strong>error-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="warningmessagemargintop">
+<summary><strong>margin-top</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [LoginScreen.MenuArea.Buttons]
+<details name="menuareabuttonssize">
+<summary><strong>size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>30</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareabuttonsborderradius">
+<summary><strong>border-radius</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareabuttonsspacing">
+<summary><strong>spacing</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareabuttonsfontfamily">
+<summary><strong>font-family</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>RedHatDisplay</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [LoginScreen.MenuArea.Popups]
+<details name="menuareapopupsmaxheight">
+<summary><strong>max-height</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>300</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareapopupsitemheight">
+<summary><strong>item-height</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>35</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareapopupsspacing">
+<summary><strong>item-spacing</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareapopupspadding">
+<summary><strong>padding</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareapopupsmargin">
+<summary><strong>margin</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareapopupsbackgroundcolor">
+<summary><strong>background-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareapopupsbackgroundopacity">
+<summary><strong>background-opacity</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+0.0 ≤ R ≤ 1.0
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareapopupsactiveoptionbackgroundcolor">
+<summary><strong>active-option-background-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareapopupsactiveoptionbackgroundopacity">
+<summary><strong>active-option-background-opacity</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+0.0 ≤ R ≤ 1.0
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareapopupscontentcolor">
+<summary><strong>content-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareapopupsactivecontentcolor">
+<summary><strong>active-content-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareapopupsfontfamily">
+<summary><strong>font-family</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>RedHatDisplay</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareapopupsfontsize">
+<summary><strong>font-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>11</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareapopupsiconsize">
+<summary><strong>icon-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>16</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [LoginScreen.MenuArea.Session]
+<details name="sessionpopupdirection">
+<summary><strong>popup-direction</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>up</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`up`   `down`   `left`   `right`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="sessiondisplaysessionname">
+<summary><strong>display-session-name</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>true</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="sessionmaxwidth">
+<summary><strong>max-width</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>200</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="sessionbackgroundcolor">
+<summary><strong>background-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="sessionbackgroundopacity">
+<summary><strong>background-opacity</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+0.0 ≤ R ≤ 1.0
+
+</td>
+</tr>
+</table>
+</details>
+<details name="sessionactivebackgroundopacity">
+<summary><strong>active-background-opacity</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+0.0 ≤ R ≤ 1.0
+
+</td>
+</tr>
+</table>
+</details>
+<details name="sessioncontentcolor">
+<summary><strong>content-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="sessionactivecontentcolor">
+<summary><strong>active-content-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="sessionbordersize">
+<summary><strong>border-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="sessionfontsize">
+<summary><strong>font-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="sessioniconsize">
+<summary><strong>icon-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>16</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [LoginScreen.MenuArea.Layout]
+<details name="layoutpopupdirection">
+<summary><strong>popup-direction</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>up</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`up`   `down`   `left`   `right`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="layoutpopupwidth">
+<summary><strong>popup-width</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>180</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="layoutdisplaylayoutname">
+<summary><strong>display-layout-name</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>true</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="layoutbackgroundcolor">
+<summary><strong>background-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="layoutbackgroundopacity">
+<summary><strong>background-opacity</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+0.0 ≤ R ≤ 1.0
+
+</td>
+</tr>
+</table>
+</details>
+<details name="layoutactivebackgroundopacity">
+<summary><strong>active-background-opacity</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+0.0 ≤ R ≤ 1.0
+
+</td>
+</tr>
+</table>
+</details>
+<details name="layoutcontentcolor">
+<summary><strong>content-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="layoutactivecontentcolor">
+<summary><strong>active-content-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="layoutbordersize">
+<summary><strong>border-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="layoutfontsize">
+<summary><strong>font-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="layouticon">
+<summary><strong>icon</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>language.svg</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+File in `icons/`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="layouticonsize">
+<summary><strong>icon-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>16</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [LoginScreen.MenuArea.Keyboard]
+<details name="keyboardbackgroundcolor">
+<summary><strong>background-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="keyboardbackgroundopacity">
+<summary><strong>background-opacity</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+0.0 ≤ R ≤ 1.0
+
+</td>
+</tr>
+</table>
+</details>
+<details name="keyboardactivebackgroundopacity">
+<summary><strong>active-background-opacity</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+0.0 ≤ R ≤ 1.0
+
+</td>
+</tr>
+</table>
+</details>
+<details name="keyboardcontentcolor">
+<summary><strong>content-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="keyboardactivecontentcolor">
+<summary><strong>active-content-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="keyboardbordersize">
+<summary><strong>border-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="keyboardicon">
+<summary><strong>icon</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>keyboard.svg</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+File in `icons/`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="keyboardiconsize">
+<summary><strong>icon-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>16</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [LoginScreen.MenuArea.Power]
+<details name="powerpopupdirection">
+<summary><strong>popup-direction</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>up</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`up`   `down`   `left`   `right`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="powerpopupwidth">
+<summary><strong>popup-width</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>100</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="powerbackgroundcolor">
+<summary><strong>background-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="powerbackgroundopacity">
+<summary><strong>background-opacity</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+0.0 ≤ R ≤ 1.0
+
+</td>
+</tr>
+</table>
+</details>
+<details name="poweractivebackgroundopacity">
+<summary><strong>active-background-opacity</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+0.0 ≤ R ≤ 1.0
+
+</td>
+</tr>
+</table>
+</details>
+<details name="powercontentcolor">
+<summary><strong>content-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="poweractivecontentcolor">
+<summary><strong>active-content-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="powerbordersize">
+<summary><strong>border-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="powericon">
+<summary><strong>icon</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>power.svg</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+File in `icons/`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="powericonsize">
+<summary><strong>icon-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>16</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [LoginScreen.VirtualKeyboard]
+<details name="virtualkeyboardscale">
+<summary><strong>scale</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="virtualkeyboardposition">
+<summary><strong>position</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>bottom</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="virtualkeyboardstarthidden">
+<summary><strong>start-hidden</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>true</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="virtualkeyboardbackgroundcolor">
+<summary><strong>background-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="virtualkeyboardbackgroundopacity">
+<summary><strong>background-opacity</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+0.0 ≤ R ≤ 1.0
+
+</td>
+</tr>
+</table>
+</details>
+<details name="virtualkeyboardkeycontentcolor">
+<summary><strong>key-content-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="virtualkeyboardkeycolor">
+<summary><strong>key-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="virtualkeyboardkeyopacity">
+<summary><strong>key-opacity</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+0.0 ≤ R ≤ 1.0
+
+</td>
+</tr>
+</table>
+</details>
+<details name="virtualkeyboardkeyactivebackgroundcolor">
+<summary><strong>key-active-background-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="virtualkeyboardkeyactiveopacity">
+<summary><strong>key-active-opacity</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+0.0 ≤ R ≤ 1.0
+
+</td>
+</tr>
+</table>
+</details>
+<details name="virtualkeyboardselectionbackgroundcolor">
+<summary><strong>selection-background-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#CCCCCC</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="virtualkeyboardselectioncontentcolor">
+<summary><strong>selection-content-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="virtualkeyboardprimarycolor">
+<summary><strong>primary-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#000000</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="virtualkeyboardaccentcolor">
+<summary><strong>accent-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#000000</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
+
+## [Tooltips]
+<details name="tooltipsenable">
+<summary><strong>enable</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>true</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="tooltipsfontfamily">
+<summary><strong>font-family</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>RedHatDisplay</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="tooltipsfontsize">
+<summary><strong>font-size</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>11</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="tooltipscontentcolor">
+<summary><strong>content-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="tooltipsbackgroundcolor">
+<summary><strong>background-color</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="tooltipsbackgroundopacity">
+<summary><strong>background-opacity</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>real</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+0.0 ≤ R ≤ 1.0
+
+</td>
+</tr>
+</table>
+</details>
+<details name="tooltipsborderradius">
+<summary><strong>border-radius</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="tooltipsdisableuser">
+<summary><strong>disable-user</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>false</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="tooltipsdisableloginbutton">
+<summary><strong>disable-login-button</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>false</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
+
+</td>
+</tr>
+</table>
+</details>
+
+-- --
