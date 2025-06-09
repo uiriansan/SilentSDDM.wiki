@@ -1719,7 +1719,7 @@ File in `icons/`
 </details>
 <details name="animatedbackgroundplaceholder">
 <summary><strong>animated-background-placeholder</strong></summary><br/>
-<p>The name of an image file in `backgrounds/` to be used as a placeholder while the animated background loads.</p></br></br>
+<p>An image file to be used as a placeholder for the animated background while it loads.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -1745,7 +1745,7 @@ File in `backgrounds/`
 ## [LockScreen]
 <details name="lockscreendisplay">
 <summary><strong>display</strong></summary><br/>
-<p></p></br></br>
+<p>Whether or not to display the lock screen. If false, the theme will load straight to the login screen.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -1767,7 +1767,7 @@ File in `backgrounds/`
 </details>
 <details name="lockscreenpaddingtop">
 <summary><strong>padding-top</strong></summary><br/>
-<p></p></br></br>
+<p>Top padding of the lock screen. <br/>See also: <a href="#clockposition">Clock/position</a>, <a href="#lockmessageposition">Message/position</a>.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -1789,7 +1789,7 @@ File in `backgrounds/`
 </details>
 <details name="lockscreenpaddingright">
 <summary><strong>padding-right</strong></summary><br/>
-<p></p></br></br>
+<p>Right padding of the lock screen. <br/>See also: <a href="#clockposition">Clock/position</a>, <a href="#lockmessageposition">Message/position</a>.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -1811,7 +1811,7 @@ File in `backgrounds/`
 </details>
 <details name="lockscreenpaddingbottom">
 <summary><strong>padding-bottom</strong></summary><br/>
-<p></p></br></br>
+<p>Bottom padding of the lock screen. <br/>See also: <a href="#clockposition">Clock/position</a>, <a href="#lockmessageposition">Message/position</a>.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -1833,7 +1833,7 @@ File in `backgrounds/`
 </details>
 <details name="lockscreenpaddingleft">
 <summary><strong>padding-left</strong></summary><br/>
-<p></p></br></br>
+<p>Left padding of the lock screen. <br/>See also: <a href="#clockposition">Clock/position</a>, <a href="#lockmessageposition">Message/position</a>.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -1855,7 +1855,7 @@ File in `backgrounds/`
 </details>
 <details name="lockscreenbackground">
 <summary><strong>background</strong></summary><br/>
-<p></p></br></br>
+<p>Background of the lock screen.<br/>Supported formats: jpg, png, gif, avi, mp4, mov, mkv, m4v, webm. <br/>See also: <a href="#animatedbackgroundplaceholder">animated-background-placeholder</a></p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -1877,7 +1877,7 @@ File in `backgrounds/`
 </details>
 <details name="lockscreenusebackgroundcolor">
 <summary><strong>use-background-color</strong></summary><br/>
-<p></p></br></br>
+<p>Whether or not to use a plain color as background of the lock screen instead of an image/video file.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -1899,7 +1899,7 @@ File in `backgrounds/`
 </details>
 <details name="lockscreenbackgroundcolor">
 <summary><strong>background-color</strong></summary><br/>
-<p></p></br></br>
+<p>The color to be used as background of the lock screen. <br/>See also: <a href="lockscreenusebackgroundcolor">user-background-color<a></p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -1921,7 +1921,7 @@ File in `backgrounds/`
 </details>
 <details name="lockscreenblur">
 <summary><strong>blur</strong></summary><br/>
-<p></p></br></br>
+<p>Amount of blur to be applied to the background of the lock screen. 0 means no blur.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -1943,7 +1943,7 @@ File in `backgrounds/`
 </details>
 <details name="lockscreenbrightness">
 <summary><strong>brightness</strong></summary><br/>
-<p></p></br></br>
+<p>Brightness of the background of the lock screen. 0.0 leaves unchanged, -1.0 makes it black and 1.0 white.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -1969,7 +1969,7 @@ File in `backgrounds/`
 ## [LockScreen.Clock]
 <details name="clockdisplay">
 <summary><strong>display</strong></summary><br/>
-<p></p></br></br>
+<p>Whether or not to display the clock in the lock screen.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -1991,7 +1991,7 @@ File in `backgrounds/`
 </details>
 <details name="clockposition">
 <summary><strong>position</strong></summary><br/>
-<p></p></br></br>
+<p>Position of the clock in the lock screen. <br />See also: <a href="#lockscreenpaddingtop">LockScreen/padding-top</a></p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2013,7 +2013,7 @@ File in `backgrounds/`
 </details>
 <details name="clockalign">
 <summary><strong>align</strong></summary><br/>
-<p></p></br></br>
+<p>Relative alignment of the clock and date.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2035,7 +2035,7 @@ File in `backgrounds/`
 </details>
 <details name="clockformat">
 <summary><strong>format</strong></summary><br/>
-<p></p></br></br>
+<p>Format string used for the clock.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2057,7 +2057,7 @@ File in `backgrounds/`
 </details>
 <details name="clockfontfamily">
 <summary><strong>font-family</strong></summary><br/>
-<p></p></br></br>
+<p>Font family used for the clock.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2079,7 +2079,7 @@ File in `backgrounds/`
 </details>
 <details name="clockfontsize">
 <summary><strong>font-size</strong></summary><br/>
-<p></p></br></br>
+<p>Font size of the clock.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2101,7 +2101,7 @@ File in `backgrounds/`
 </details>
 <details name="clockfontweight">
 <summary><strong>font-weight</strong></summary><br/>
-<p></p></br></br>
+<p>Font weight of the clock. 400 = regular, 600 = bold, 800 = black</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2123,7 +2123,7 @@ File in `backgrounds/`
 </details>
 <details name="clockcolor">
 <summary><strong>color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the clock.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2149,7 +2149,7 @@ File in `backgrounds/`
 ## [LockScreen.Date]
 <details name="datedisplay">
 <summary><strong>display</strong></summary><br/>
-<p></p></br></br>
+<p>Whether or not to display the date in the lock screen.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2171,7 +2171,7 @@ File in `backgrounds/`
 </details>
 <details name="dateformat">
 <summary><strong>format</strong></summary><br/>
-<p></p></br></br>
+<p>Format string used for the date.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2193,7 +2193,7 @@ File in `backgrounds/`
 </details>
 <details name="datefontfamily">
 <summary><strong>font-family</strong></summary><br/>
-<p></p></br></br>
+<p>Font family used for the date.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2215,7 +2215,7 @@ File in `backgrounds/`
 </details>
 <details name="datefontsize">
 <summary><strong>font-size</strong></summary><br/>
-<p></p></br></br>
+<p>Font size of the date.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2237,7 +2237,7 @@ File in `backgrounds/`
 </details>
 <details name="datefontweight">
 <summary><strong>font-weight</strong></summary><br/>
-<p></p></br></br>
+<p>Font weight of the date. 400 = regular, 600 = bold, 800 = black</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2259,7 +2259,7 @@ File in `backgrounds/`
 </details>
 <details name="datecolor">
 <summary><strong>color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the date.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2281,7 +2281,7 @@ File in `backgrounds/`
 </details>
 <details name="datemargintop">
 <summary><strong>margin-top</strong></summary><br/>
-<p></p></br></br>
+<p>Top margin from the clock</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2307,7 +2307,7 @@ File in `backgrounds/`
 ## [LockScreen.Message]
 <details name="lockmessagedisplay">
 <summary><strong>display</strong></summary><br/>
-<p></p></br></br>
+<p>Whether or not to display the custom message in the lock screen.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2329,7 +2329,7 @@ File in `backgrounds/`
 </details>
 <details name="lockmessageposition">
 <summary><strong>position</strong></summary><br/>
-<p></p></br></br>
+<p>Position of the custom message in the lock screen. <br />See also: <a href="#lockscreenpaddingtop">LockScreen/padding-top</a></p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2351,7 +2351,7 @@ File in `backgrounds/`
 </details>
 <details name="lockmessagealign">
 <summary><strong>align</strong></summary><br/>
-<p></p></br></br>
+<p>Relative alignment of the custom message and its icon.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2373,7 +2373,7 @@ File in `backgrounds/`
 </details>
 <details name="lockmessagetext">
 <summary><strong>text</strong></summary><br/>
-<p></p></br></br>
+<p>Text of the custom message.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2395,7 +2395,7 @@ File in `backgrounds/`
 </details>
 <details name="lockmessagefontfamily">
 <summary><strong>font-family</strong></summary><br/>
-<p></p></br></br>
+<p>Font family used for the custom message.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2417,7 +2417,7 @@ File in `backgrounds/`
 </details>
 <details name="lockmessagefontsize">
 <summary><strong>font-size</strong></summary><br/>
-<p></p></br></br>
+<p>Font size of the custom message.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2439,7 +2439,7 @@ File in `backgrounds/`
 </details>
 <details name="lockmessagefontweight">
 <summary><strong>font-weight</strong></summary><br/>
-<p></p></br></br>
+<p>Font weight of the date. 400 = regular, 600 = bold, 800 = black</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2461,7 +2461,7 @@ File in `backgrounds/`
 </details>
 <details name="lockmessageicon">
 <summary><strong>icon</strong></summary><br/>
-<p></p></br></br>
+<p>Icon of the custom message.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2483,7 +2483,7 @@ File in `icons/`
 </details>
 <details name="lockmessageiconsize">
 <summary><strong>icon-size</strong></summary><br/>
-<p></p></br></br>
+<p>Size of the custom message's icon.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2505,7 +2505,7 @@ File in `icons/`
 </details>
 <details name="lockmessagecolor">
 <summary><strong>color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the custom message. Apploes for both the icon and the text.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2527,7 +2527,7 @@ File in `icons/`
 </details>
 <details name="lockmessagespacing">
 <summary><strong>spacing</strong></summary><br/>
-<p></p></br></br>
+<p>Spacing between the icon and the text in the custom message.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
