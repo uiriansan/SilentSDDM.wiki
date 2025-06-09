@@ -48,6 +48,6 @@ inactive-border-color = #FFFFFF
 > Don't forget to test the theme after every change by running `./test`, otherwise you might end up with a broken login screen.
 
 ## Why so many options?
-That's a good question, and the true answer is `I don't know`. I thought it would be easy to add an option for every variable in the code, but it turned out to be a pain in the ass. Seeking perfection, this theme took 5 months of my life, and honestly I think it would be easier to write my own Display Manager instead.
+That's a good question, and the true answer is `I don't know`. I thought it would be easy to add an option for every variable in the code, but it turned out to be a pain in the ass. Seeking perfection (which later I figured was impossible for a SDDM theme), this theme took 5 months of my life, and honestly I think it would be easier to write my own Display Manager instead.
 
 **I hate QML!**
