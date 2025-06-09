@@ -40,4 +40,4 @@ The theme should now hide the password input if you select the user. You can tes
 ```bash
 ffmpeg -i in.mp4 -vf "select=eq(n\,34)" -vframes 1 out.jpg
 ```
-This will extract the first frame from the video. You can use it as the <a href="https://github.com/uiriansan/SilentSDDM/wiki/Options#animatedbackgroundplaceholder">animated-background-placeholder</a>.
+This will extract the first frame from the video and save it as an image. You can then use it as the <a href="https://github.com/uiriansan/SilentSDDM/wiki/Options#animatedbackgroundplaceholder">animated-background-placeholder</a>.
