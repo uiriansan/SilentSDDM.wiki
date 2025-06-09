@@ -9,9 +9,9 @@
     <tr>
         <td rowspan="10"><a href="#category-lockscreen">LockScreen</a></td>
         <td><a href="#lockscreen-display">display</a></td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>bool</td>
+        <td>true</td>
+        <td>'true' | 'false'</td>
     </tr>
     <tr>
         <td><a href="#lockscreen-padding-top">padding-top</a></td>
@@ -65,7 +65,7 @@
         <td><a href="#lockscreen-brightness">brightness</a></td>
         <td></td>
         <td></td>
-        <td></td>
+        <td>-1.0 ≤ R ≤ 1.0</td>
     </tr>
     <tr>
         <td colspan="5">&nbsp;</td>
@@ -1044,6 +1044,20 @@
         <td></td>
     </tr>
 </table>
+
+---
+<a name="category-general"></a>
+## General
+
+<a name="general-enable-animations"></a>
+<details>
+<summary><strong>enable-animations</strong></summary>
+...</details>
+
+<a name="general-animated-background-placeholder"></a>
+<details>
+<summary><strong>animated-background-placeholder</strong></summary>
+...</details>
 
 ---
 
