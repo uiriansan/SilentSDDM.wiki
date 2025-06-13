@@ -14,7 +14,7 @@ ConfigFile=configs/<your_preferred_config>.conf
 ## Create your own config
 Simply create a new `.conf` file under `configs/` and set it as the active config. If an empty/nonexistent file is provided, the default values will be used.
 
-There are more than **TWO HUNDRED** options available for you to tweak. You can modify pretty much every part of the theme by changing their values. `Options` are divided into 21 `categories`. Each category represents an elements in the screen (e.g., clock or username).
+There are more than **TWO HUNDRED** options available for you to tweak. You can modify pretty much every part of the theme by changing their values. `Options` are divided into 21 `categories`. Each category represents an element in the screen (e.g., clock or username).
 
 Categories are defined between `[brackets]`, followed by their respective options in the `option` = `value` format. Here's an example:
 
