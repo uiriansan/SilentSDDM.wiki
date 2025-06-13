@@ -50,4 +50,4 @@ inactive-border-color = #FFFFFF
 ## Why so many options?
 That's a good question, and the true answer is `I don't know`. I thought it would be easy to add an option for every variable in the code, but it turned out to be a pain in the ass. Seeking perfection (which later I figured was impossible for a SDDM theme), this supposedly quick project took months of my life, and honestly I think it would've been easier if I had written my own Display Manager instead.
 
-**I hate QML!**
+**Pure QML is by far the worst experience I've ever had doing GUI programming.**
