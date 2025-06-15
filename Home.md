@@ -1,18 +1,55 @@
 > [!WARNING]
 > **PRE-RELEASE** <br/>
-> Bugs are expected. SDDM itself has some [annoying issues](https://github.com/uiriansan/SilentSDDM/issues?q=is%3Aissue%20label%3Asddm-issue) and limitations that make it very hard to create an actual good theme. If you encounter a bug, feel free to [open an issue](https://github.com/uiriansan/SilentSDDM/issues/new/choose).
+> Bugs are expected. SDDM itself has some [annoying issues](https://github.com/uiriansan/SilentSDDM/issues?q=is%3Aissue%20label%3Asddm-issue) and limitations that make it very hard to create an actual good theme. If you encounter a bug, feel free to [open an issue](https://github.com/uiriansan/SilentSDDM/issues/new/choose). <br/><br/>
+> **This theme is very resource-intensive. Use at your own risk.**
 
-<img src="https://github.com/uiriansan/SilentSDDM/blob/main/docs/previews/silent.gif" width="100%" />
+https://github.com/user-attachments/assets/15c52847-a272-4527-9247-34818f5d8704
 
 # Presets
 
 <details>
   <summary>configs/default.conf</summary>
-    <p float="left">
-      <img src="https://github.com/uiriansan/SilentSDDM/blob/main/docs/previews/default_lock.png" width="49%" />
-      <img src="https://github.com/uiriansan/SilentSDDM/blob/main/docs/previews/default_login.png" width="49%" />
-    </p>
+
+https://github.com/user-attachments/assets/3a03e859-c6b9-4c4b-bf7f-ab610b94eb28
+
 </details>
+
+<details>
+  <summary>configs/rei.conf</summary>
+
+https://github.com/user-attachments/assets/adc9491c-5078-4fb3-86ea-9b91be151412
+
+</details>
+
+<details>
+  <summary>configs/ken.conf</summary>
+
+https://github.com/user-attachments/assets/f0538425-c2e6-450e-9f40-d12b7bdbaa86
+
+</details>
+
+<details>
+  <summary>configs/catppuccin-latte.conf</summary>
+<img src="https://github.com/uiriansan/SilentSDDM/blob/main/docs/previews/catppuccin-latte.png" width="100%" />
+</details>
+
+<details>
+<summary>configs/catppuccin-frappe.conf</summary>
+<img src="https://github.com/uiriansan/SilentSDDM/blob/main/docs/previews/catppuccin-frappe.png" width="100%" />
+</details>
+
+<details>
+  <summary>configs/catppuccin-macchiato.conf</summary>
+<img src="https://github.com/uiriansan/SilentSDDM/blob/main/docs/previews/catppuccin-macchiato.png" width="100%" />
+</details>
+
+<details>
+  <summary>configs/catppuccin-mocha.conf</summary>
+<img src="https://github.com/uiriansan/SilentSDDM/blob/main/docs/previews/catppuccin-mocha.png" width="100%" />
+</details>
+
+<br/>
+You can find more configs in [this discussion.](https://github.com/uiriansan/SilentSDDM/discussions/3)
 
 # Dependencies
 
