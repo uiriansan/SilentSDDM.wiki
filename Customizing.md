@@ -11,6 +11,52 @@ ConfigFile=configs/<your_preferred_config>.conf
 
 <br/>
 
+<details>
+  <summary>configs/default.conf</summary>
+
+https://github.com/user-attachments/assets/3a03e859-c6b9-4c4b-bf7f-ab610b94eb28
+
+</details>
+
+<details>
+  <summary>configs/rei.conf</summary>
+
+https://github.com/user-attachments/assets/adc9491c-5078-4fb3-86ea-9b91be151412
+
+</details>
+
+<details>
+  <summary>configs/ken.conf</summary>
+
+https://github.com/user-attachments/assets/f0538425-c2e6-450e-9f40-d12b7bdbaa86
+
+</details>
+
+<details>
+  <summary>configs/catppuccin-latte.conf</summary>
+<img src="https://github.com/uiriansan/SilentSDDM/blob/main/docs/previews/catppuccin-latte.png" width="100%" />
+</details>
+
+<details>
+<summary>configs/catppuccin-frappe.conf</summary>
+<img src="https://github.com/uiriansan/SilentSDDM/blob/main/docs/previews/catppuccin-frappe.png" width="100%" />
+</details>
+
+<details>
+  <summary>configs/catppuccin-macchiato.conf</summary>
+<img src="https://github.com/uiriansan/SilentSDDM/blob/main/docs/previews/catppuccin-macchiato.png" width="100%" />
+</details>
+
+<details>
+  <summary>configs/catppuccin-mocha.conf</summary>
+<img src="https://github.com/uiriansan/SilentSDDM/blob/main/docs/previews/catppuccin-mocha.png" width="100%" />
+</details>
+
+<br/>
+
+You can find more configs in [this discussion.](https://github.com/uiriansan/SilentSDDM/discussions/3)
+<br/>
+
 ## Create your own config
 Simply create a new `.conf` file under `configs/` and set it as the active config. If an empty/nonexistent file is provided, the default values will be used.
 
