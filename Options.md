@@ -241,7 +241,7 @@ File in `backgrounds/`
 
 
 
-</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="11" align="right"><a href="#lockscreenmessage">[LockScreen.Message]</a></td><td align="left">
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="13" align="right"><a href="#lockscreenmessage">[LockScreen.Message]</a></td><td align="left">
 <a href="#lockmessagedisplay">display</a>
 </td>
 <td align="center">bool</td>
@@ -305,6 +305,15 @@ File in `backgrounds/`
 
 
 </td></tr><tr><td align="left">
+<a href="#lockmessagedisplayicon">display-icon</a>
+</td>
+<td align="center">bool</td>
+<td align="center">true</td>
+<td align="left">
+
+`true`   `false`
+
+</td></tr><tr><td align="left">
 <a href="#lockmessageicon">icon</a>
 </td>
 <td align="center">string</td>
@@ -332,6 +341,15 @@ File in `icons/`
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
 </td></tr><tr><td align="left">
+<a href="#lockmessagepainticon">paint-icon</a>
+</td>
+<td align="center">bool</td>
+<td align="center">true</td>
+<td align="left">
+
+`true`   `false`
+
+</td></tr><tr><td align="left">
 <a href="#lockmessagespacing">spacing</a>
 </td>
 <td align="center">int</td>
@@ -340,43 +358,7 @@ File in `icons/`
 
 
 
-</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="9" align="right"><a href="#loginscreen">[LoginScreen]</a></td><td align="left">
-<a href="#loginscreenpaddingtop">padding-top</a>
-</td>
-<td align="center">int</td>
-<td align="center">0</td>
-<td align="left">
-
-
-
-</td></tr><tr><td align="left">
-<a href="#loginscreenpaddingright">padding-right</a>
-</td>
-<td align="center">int</td>
-<td align="center">0</td>
-<td align="left">
-
-
-
-</td></tr><tr><td align="left">
-<a href="#loginscreenpaddingbottom">padding-bottom</a>
-</td>
-<td align="center">int</td>
-<td align="center">0</td>
-<td align="left">
-
-
-
-</td></tr><tr><td align="left">
-<a href="#loginscreenpaddingleft">padding-left</a>
-</td>
-<td align="center">int</td>
-<td align="center">0</td>
-<td align="left">
-
-
-
-</td></tr><tr><td align="left">
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="5" align="right"><a href="#loginscreen">[LoginScreen]</a></td><td align="left">
 <a href="#loginscreenbackground">background</a>
 </td>
 <td align="center">string</td>
@@ -431,13 +413,13 @@ File in `backgrounds/`
 `left`   `center`   `right`
 
 </td></tr><tr><td align="left">
-<a href="#loginareaalign">align</a>
+<a href="#loginareamargin">margin</a>
 </td>
-<td align="center">string</td>
-<td align="center">center</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
-`left`   `right`
+
 
 </td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="9" align="right"><a href="#loginscreenloginareaavatar">[LoginScreen.LoginArea.Avatar]</a></td><td align="left">
 <a href="#avatarshape">shape</a>
@@ -482,7 +464,7 @@ File in `backgrounds/`
 <td align="center">0.35</td>
 <td align="left">
 
-
+0.0 ≤ R ≤ 1.0
 
 </td></tr><tr><td align="left">
 <a href="#avataractivebordersize">active-border-size</a>
@@ -557,7 +539,7 @@ File in `backgrounds/`
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
 </td></tr><tr><td align="left">
-<a href="#usernamemargintop">margin-top</a>
+<a href="#usernamemargin">margin</a>
 </td>
 <td align="center">int</td>
 <td align="center">0</td>
@@ -862,14 +844,68 @@ File in `icons/`
 
 
 
-</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="3" align="right"><a href="#loginscreenloginareaspinner">[LoginScreen.LoginArea.Spinner]</a></td><td align="left">
-<a href="#spinnersize">size</a>
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="9" align="right"><a href="#loginscreenloginareaspinner">[LoginScreen.LoginArea.Spinner]</a></td><td align="left">
+<a href="#spinnerdisplaytext">display-text</a>
+</td>
+<td align="center">bool</td>
+<td align="center">true</td>
+<td align="left">
+
+`true`   `false`
+
+</td></tr><tr><td align="left">
+<a href="#spinnertext">text</a>
+</td>
+<td align="center">string</td>
+<td align="center">Logging in</td>
+<td align="left">
+
+
+
+</td></tr><tr><td align="left">
+<a href="#spinnerfontfamily">font-family</a>
+</td>
+<td align="center">string</td>
+<td align="center">RedHatDisplay</td>
+<td align="left">
+
+
+
+</td></tr><tr><td align="left">
+<a href="#spinnerfontweight">font-weight</a>
+</td>
+<td align="center">int</td>
+<td align="center">600</td>
+<td align="left">
+
+
+
+</td></tr><tr><td align="left">
+<a href="#spinnerfontsize">font-size</a>
+</td>
+<td align="center">int</td>
+<td align="center">12</td>
+<td align="left">
+
+
+
+</td></tr><tr><td align="left">
+<a href="#spinnericonsize">icon-size</a>
 </td>
 <td align="center">int</td>
 <td align="center">32</td>
 <td align="left">
 
 
+
+</td></tr><tr><td align="left">
+<a href="#spinnericon">icon</a>
+</td>
+<td align="center">string</td>
+<td align="center">spinner.svg</td>
+<td align="left">
+
+File in `icons/`
 
 </td></tr><tr><td align="left">
 <a href="#spinnercolor">color</a>
@@ -881,13 +917,13 @@ File in `icons/`
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
 </td></tr><tr><td align="left">
-<a href="#spinnericon">icon</a>
+<a href="#spinnerspacing">spacing</a>
 </td>
-<td align="center">string</td>
-<td align="center">spinner.svg</td>
+<td align="center">int</td>
+<td align="center">0</td>
 <td align="left">
 
-File in `icons/`
+
 
 </td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="7" align="right"><a href="#loginscreenloginareawarningmessage">[LoginScreen.LoginArea.WarningMessage]</a></td><td align="left">
 <a href="#warningmessagefontfamily">font-family</a>
@@ -952,7 +988,43 @@ File in `icons/`
 
 
 
-</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="4" align="right"><a href="#loginscreenmenuareabuttons">[LoginScreen.MenuArea.Buttons]</a></td><td align="left">
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="8" align="right"><a href="#loginscreenmenuareabuttons">[LoginScreen.MenuArea.Buttons]</a></td><td align="left">
+<a href="#menuareabuttonsmargintop">margin-top</a>
+</td>
+<td align="center">int</td>
+<td align="center">0</td>
+<td align="left">
+
+
+
+</td></tr><tr><td align="left">
+<a href="#menuareabuttonsmarginright">margin-right</a>
+</td>
+<td align="center">int</td>
+<td align="center">0</td>
+<td align="left">
+
+
+
+</td></tr><tr><td align="left">
+<a href="#menuareabuttonsmarginbottom">margin-bottom</a>
+</td>
+<td align="center">int</td>
+<td align="center">0</td>
+<td align="left">
+
+
+
+</td></tr><tr><td align="left">
+<a href="#menuareabuttonsmarginleft">margin-left</a>
+</td>
+<td align="center">int</td>
+<td align="center">0</td>
+<td align="left">
+
+
+
+</td></tr><tr><td align="left">
 <a href="#menuareabuttonssize">size</a>
 </td>
 <td align="center">int</td>
@@ -988,7 +1060,7 @@ File in `icons/`
 
 
 
-</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="14" align="right"><a href="#loginscreenmenuareapopups">[LoginScreen.MenuArea.Popups]</a></td><td align="left">
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="17" align="right"><a href="#loginscreenmenuareapopups">[LoginScreen.MenuArea.Popups]</a></td><td align="left">
 <a href="#menuareapopupsmaxheight">max-height</a>
 </td>
 <td align="center">int</td>
@@ -1023,6 +1095,15 @@ File in `icons/`
 <td align="left">
 
 
+
+</td></tr><tr><td align="left">
+<a href="#menuareapopupsdisplayscrollbar">display-scrollbar</a>
+</td>
+<td align="center">bool</td>
+<td align="center">true</td>
+<td align="left">
+
+`true`   `false`
 
 </td></tr><tr><td align="left">
 <a href="#menuareapopupsmargin">margin</a>
@@ -1097,6 +1178,24 @@ File in `icons/`
 
 
 </td></tr><tr><td align="left">
+<a href="#menuareapopupsbordersize">border-size</a>
+</td>
+<td align="center">int</td>
+<td align="center">0</td>
+<td align="left">
+
+
+
+</td></tr><tr><td align="left">
+<a href="#menuareapopupsbordercolor">border-color</a>
+</td>
+<td align="center">color</td>
+<td align="center">#FFFFFF</td>
+<td align="left">
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td></tr><tr><td align="left">
 <a href="#menuareapopupsfontsize">font-size</a>
 </td>
 <td align="center">int</td>
@@ -1114,7 +1213,7 @@ File in `icons/`
 
 
 
-</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="14" align="right"><a href="#loginscreenmenuareasession">[LoginScreen.MenuArea.Session]</a></td><td align="left">
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="16" align="right"><a href="#loginscreenmenuareasession">[LoginScreen.MenuArea.Session]</a></td><td align="left">
 <a href="#sessiondisplay">display</a>
 </td>
 <td align="center">bool</td>
@@ -1151,6 +1250,15 @@ File in `icons/`
 `up`   `down`   `left`   `right`
 
 </td></tr><tr><td align="left">
+<a href="#sessionpopupalign">popup-align</a>
+</td>
+<td align="center">string</td>
+<td align="center">center</td>
+<td align="left">
+
+`start`   `center`   `end` //
+
+</td></tr><tr><td align="left">
 <a href="#sessiondisplaysessionname">display-session-name</a>
 </td>
 <td align="center">bool</td>
@@ -1160,7 +1268,16 @@ File in `icons/`
 `true`   `false`
 
 </td></tr><tr><td align="left">
-<a href="#sessionmaxwidth">max-width</a>
+<a href="#sessionbuttonwidth">button-width</a>
+</td>
+<td align="center">int</td>
+<td align="center">200</td>
+<td align="left">
+
+
+
+</td></tr><tr><td align="left">
+<a href="#sessionpopupwidth">popup-width</a>
 </td>
 <td align="center">int</td>
 <td align="center">200</td>
@@ -1240,7 +1357,7 @@ File in `icons/`
 
 
 
-</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="15" align="right"><a href="#loginscreenmenuarealayout">[LoginScreen.MenuArea.Layout]</a></td><td align="left">
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="16" align="right"><a href="#loginscreenmenuarealayout">[LoginScreen.MenuArea.Layout]</a></td><td align="left">
 <a href="#layoutdisplay">display</a>
 </td>
 <td align="center">bool</td>
@@ -1275,6 +1392,15 @@ File in `icons/`
 <td align="left">
 
 `up`   `down`   `left`   `right`
+
+</td></tr><tr><td align="left">
+<a href="#layoutpopupalign">popup-align</a>
+</td>
+<td align="center">string</td>
+<td align="center">center</td>
+<td align="left">
+
+`start`   `center`   `end`
 
 </td></tr><tr><td align="left">
 <a href="#layoutpopupwidth">popup-width</a>
@@ -1474,7 +1600,7 @@ File in `icons/`
 
 
 
-</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="13" align="right"><a href="#loginscreenmenuareapower">[LoginScreen.MenuArea.Power]</a></td><td align="left">
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="14" align="right"><a href="#loginscreenmenuareapower">[LoginScreen.MenuArea.Power]</a></td><td align="left">
 <a href="#powerdisplay">display</a>
 </td>
 <td align="center">bool</td>
@@ -1509,6 +1635,15 @@ File in `icons/`
 <td align="left">
 
 `up`   `down`   `left`   `right`
+
+</td></tr><tr><td align="left">
+<a href="#powerpopupalign">popup-align</a>
+</td>
+<td align="center">string</td>
+<td align="center">center</td>
+<td align="left">
+
+`start`   `center`   `end`
 
 </td></tr><tr><td align="left">
 <a href="#powerpopupwidth">popup-width</a>
@@ -1591,7 +1726,7 @@ File in `icons/`
 
 
 
-</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="14" align="right"><a href="#loginscreenvirtualkeyboard">[LoginScreen.VirtualKeyboard]</a></td><td align="left">
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="15" align="right"><a href="#loginscreenvirtualkeyboard">[LoginScreen.VirtualKeyboard]</a></td><td align="left">
 <a href="#virtualkeyboardscale">scale</a>
 </td>
 <td align="center">int</td>
@@ -1604,10 +1739,10 @@ File in `icons/`
 <a href="#virtualkeyboardposition">position</a>
 </td>
 <td align="center">string</td>
-<td align="center">bottom</td>
+<td align="center">login</td>
 <td align="left">
 
-
+`login`   `top`   `bottom`   `left`   `right`
 
 </td></tr><tr><td align="left">
 <a href="#virtualkeyboardstarthidden">start-hidden</a>
@@ -1709,7 +1844,16 @@ File in `icons/`
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
 
 </td></tr><tr><td align="left">
-<a href="#virtualkeyboardaccentcolor">accent-color</a>
+<a href="#virtualkeyboardbordersize">border-size</a>
+</td>
+<td align="center">int</td>
+<td align="center">0</td>
+<td align="left">
+
+
+
+</td></tr><tr><td align="left">
+<a href="#virtualkeyboardbordercolor">border-color</a>
 </td>
 <td align="center">color</td>
 <td align="center">#000000</td>
@@ -1963,7 +2107,7 @@ File in `backgrounds/`
 </details>
 <details name="lockscreenbackground">
 <summary><strong>background</strong></summary><br/>
-<p>Background of the lock screen.<br/>Supported formats: jpg, png, gif, avi, mp4, mov, mkv, m4v, webm. <br/>See also: <a href="#animatedbackgroundplaceholder">animated-background-placeholder</a></p></br></br>
+<p>Background of the lock screen.<br/>Supported formats: jpg, png, avi, mp4, mov, mkv, m4v, webm. <strong>.gifs are not supported as they may cause SDDM to crash.</strong> <br/>See also: <a href="#animatedbackgroundplaceholder">animated-background-placeholder</a></p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2567,9 +2711,31 @@ File in `backgrounds/`
 </tr>
 </table>
 </details>
+<details name="lockmessagedisplayicon">
+<summary><strong>display-icon</strong></summary><br/>
+<p>Show or hide the icon above the message.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>true</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
+
+</td>
+</tr>
+</table>
+</details>
 <details name="lockmessageicon">
 <summary><strong>icon</strong></summary><br/>
-<p>Icon of the custom message.</p></br></br>
+<p>Icon above the custom message.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2613,7 +2779,7 @@ File in `icons/`
 </details>
 <details name="lockmessagecolor">
 <summary><strong>color</strong></summary><br/>
-<p>Color of the custom message. Apploes for both the icon and the text.</p></br></br>
+<p>Color of the custom message.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2628,6 +2794,28 @@ File in `icons/`
 <td>
 
 <a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="lockmessagepainticon">
+<summary><strong>paint-icon</strong></summary><br/>
+<p>Whether or not to paint the icon with the same color as the text.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>true</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
 
 </td>
 </tr>
@@ -2659,97 +2847,9 @@ File in `icons/`
 -- --
 
 ## [LoginScreen]
-<details name="loginscreenpaddingtop">
-<summary><strong>padding-top</strong></summary><br/>
-<p></p></br></br>
-<table>
-<tr>
-<td>Type</td></br>
-<td>int</td>
-</tr>
-<tr>
-<td>Default value</td>
-<td>0</td>
-</tr>
-<tr>
-<td>Possible values</td>
-<td>
-
-
-
-</td>
-</tr>
-</table>
-</details>
-<details name="loginscreenpaddingright">
-<summary><strong>padding-right</strong></summary><br/>
-<p></p></br></br>
-<table>
-<tr>
-<td>Type</td></br>
-<td>int</td>
-</tr>
-<tr>
-<td>Default value</td>
-<td>0</td>
-</tr>
-<tr>
-<td>Possible values</td>
-<td>
-
-
-
-</td>
-</tr>
-</table>
-</details>
-<details name="loginscreenpaddingbottom">
-<summary><strong>padding-bottom</strong></summary><br/>
-<p></p></br></br>
-<table>
-<tr>
-<td>Type</td></br>
-<td>int</td>
-</tr>
-<tr>
-<td>Default value</td>
-<td>0</td>
-</tr>
-<tr>
-<td>Possible values</td>
-<td>
-
-
-
-</td>
-</tr>
-</table>
-</details>
-<details name="loginscreenpaddingleft">
-<summary><strong>padding-left</strong></summary><br/>
-<p></p></br></br>
-<table>
-<tr>
-<td>Type</td></br>
-<td>int</td>
-</tr>
-<tr>
-<td>Default value</td>
-<td>0</td>
-</tr>
-<tr>
-<td>Possible values</td>
-<td>
-
-
-
-</td>
-</tr>
-</table>
-</details>
 <details name="loginscreenbackground">
 <summary><strong>background</strong></summary><br/>
-<p></p></br></br>
+<p>Background of the login screen.<br/>Supported formats: jpg, png, avi, mp4, mov, mkv, m4v, webm. <strong>.gifs are not supported as they may cause SDDM to crash.</strong> <br/>See also: <a href="#animatedbackgroundplaceholder">animated-background-placeholder</a></p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2771,7 +2871,7 @@ File in `backgrounds/`
 </details>
 <details name="loginscreenusebackgroundcolor">
 <summary><strong>use-background-color</strong></summary><br/>
-<p></p></br></br>
+<p>Whether or not to use a plain color as background of the login screen instead of an image/video file.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2793,7 +2893,7 @@ File in `backgrounds/`
 </details>
 <details name="loginscreenbackgroundcolor">
 <summary><strong>background-color</strong></summary><br/>
-<p></p></br></br>
+<p>The color to be used as background of the login screen. <br/>See also: <a href="#loginscreenusebackgroundcolor">use-background-color<a></p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2815,7 +2915,7 @@ File in `backgrounds/`
 </details>
 <details name="loginscreenblur">
 <summary><strong>blur</strong></summary><br/>
-<p></p></br></br>
+<p>Amount of blur to be applied to the background of the login screen. 0 means no blur.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2837,7 +2937,7 @@ File in `backgrounds/`
 </details>
 <details name="loginscreenbrightness">
 <summary><strong>brightness</strong></summary><br/>
-<p></p></br></br>
+<p>Brightness of the background of the login screen. 0.0 leaves unchanged, -1.0 makes it black and 1.0 white.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2863,7 +2963,7 @@ File in `backgrounds/`
 ## [LoginScreen.LoginArea]
 <details name="loginareaposition">
 <summary><strong>position</strong></summary><br/>
-<p></p></br></br>
+<p>Position of the login area.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2883,23 +2983,23 @@ File in `backgrounds/`
 </tr>
 </table>
 </details>
-<details name="loginareaalign">
-<summary><strong>align</strong></summary><br/>
-<p></p></br></br>
+<details name="loginareamargin">
+<summary><strong>margin</strong></summary><br/>
+<p>Margin of the login area relative to its anchor point.<br/>If position is set to `center`, this option specifies the top margin, left/right margin otherwise.<br/><br/><strong>Set this option to `-1` to center the login area.</strong></p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
-<td>string</td>
+<td>int</td>
 </tr>
 <tr>
 <td>Default value</td>
-<td>center</td>
+<td>0</td>
 </tr>
 <tr>
 <td>Possible values</td>
 <td>
 
-`left`   `right`
+
 
 </td>
 </tr>
@@ -2911,7 +3011,7 @@ File in `backgrounds/`
 ## [LoginScreen.LoginArea.Avatar]
 <details name="avatarshape">
 <summary><strong>shape</strong></summary><br/>
-<p></p></br></br>
+<p>Shape of the avatar. <br/>See also: <a href="#avatarborderradius">border-radius<a></p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2933,7 +3033,7 @@ File in `backgrounds/`
 </details>
 <details name="avatarborderradius">
 <summary><strong>border-radius</strong></summary><br/>
-<p></p></br></br>
+<p>Border radius of the 'square' avatar. <br/>See also: <a href="#avatarshape">shape<a></p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2955,7 +3055,7 @@ File in `backgrounds/`
 </details>
 <details name="avataractivesize">
 <summary><strong>active-size</strong></summary><br/>
-<p></p></br></br>
+<p>Size of the selected user's avatar.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2977,7 +3077,7 @@ File in `backgrounds/`
 </details>
 <details name="avatarinactivesize">
 <summary><strong>inactive-size</strong></summary><br/>
-<p></p></br></br>
+<p>Size of the non-selected user avatars.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -2999,7 +3099,7 @@ File in `backgrounds/`
 </details>
 <details name="avatarinactiveopacity">
 <summary><strong>inactive-opacity</strong></summary><br/>
-<p></p></br></br>
+<p>Opacity of the non-selected avatars.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3013,7 +3113,7 @@ File in `backgrounds/`
 <td>Possible values</td>
 <td>
 
-
+0.0 ≤ R ≤ 1.0
 
 </td>
 </tr>
@@ -3021,7 +3121,7 @@ File in `backgrounds/`
 </details>
 <details name="avataractivebordersize">
 <summary><strong>active-border-size</strong></summary><br/>
-<p></p></br></br>
+<p>Border size of the selected user's avatar.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3043,7 +3143,7 @@ File in `backgrounds/`
 </details>
 <details name="avatarinactivebordersize">
 <summary><strong>inactive-border-size</strong></summary><br/>
-<p></p></br></br>
+<p>Border size of the non-selected avatars.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3065,7 +3165,7 @@ File in `backgrounds/`
 </details>
 <details name="avataractivebordercolor">
 <summary><strong>active-border-color</strong></summary><br/>
-<p></p></br></br>
+<p>Border color of the selected user's avatar.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3087,7 +3187,7 @@ File in `backgrounds/`
 </details>
 <details name="avatarinactivebordercolor">
 <summary><strong>inactive-border-color</strong></summary><br/>
-<p></p></br></br>
+<p>Border color of the non-selected avatars.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3113,7 +3213,7 @@ File in `backgrounds/`
 ## [LoginScreen.LoginArea.Username]
 <details name="usernamefontfamily">
 <summary><strong>font-family</strong></summary><br/>
-<p></p></br></br>
+<p>Font family used for the username.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3135,7 +3235,7 @@ File in `backgrounds/`
 </details>
 <details name="usernamefontsize">
 <summary><strong>font-size</strong></summary><br/>
-<p></p></br></br>
+<p>Font size of the username.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3157,7 +3257,7 @@ File in `backgrounds/`
 </details>
 <details name="usernamefontweight">
 <summary><strong>font-weight</strong></summary><br/>
-<p></p></br></br>
+<p>Font weight of the username. 400 = regular, 600 = bold, 800 = black</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3179,7 +3279,7 @@ File in `backgrounds/`
 </details>
 <details name="usernamecolor">
 <summary><strong>color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the username.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3199,9 +3299,9 @@ File in `backgrounds/`
 </tr>
 </table>
 </details>
-<details name="usernamemargintop">
-<summary><strong>margin-top</strong></summary><br/>
-<p></p></br></br>
+<details name="usernamemargin">
+<summary><strong>margin</strong></summary><br/>
+<p>Distance of the username from the avatar.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3227,7 +3327,7 @@ File in `backgrounds/`
 ## [LoginScreen.LoginArea.PasswordInput]
 <details name="passwordinputwidth">
 <summary><strong>width</strong></summary><br/>
-<p></p></br></br>
+<p>Width of the password field.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3249,7 +3349,7 @@ File in `backgrounds/`
 </details>
 <details name="passwordinputheight">
 <summary><strong>height</strong></summary><br/>
-<p></p></br></br>
+<p>Height of the password field. This option also defines the size of the login button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3271,7 +3371,7 @@ File in `backgrounds/`
 </details>
 <details name="passwordinputdisplayicon">
 <summary><strong>display-icon</strong></summary><br/>
-<p></p></br></br>
+<p>Whether or not to display the icon in the password field.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3293,7 +3393,7 @@ File in `backgrounds/`
 </details>
 <details name="passwordinputfontfamily">
 <summary><strong>font-family</strong></summary><br/>
-<p></p></br></br>
+<p>Font family of the password field.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3315,7 +3415,7 @@ File in `backgrounds/`
 </details>
 <details name="passwordinputfontsize">
 <summary><strong>font-size</strong></summary><br/>
-<p></p></br></br>
+<p>Font size of the password field.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3337,7 +3437,7 @@ File in `backgrounds/`
 </details>
 <details name="passwordinputicon">
 <summary><strong>icon</strong></summary><br/>
-<p></p></br></br>
+<p>Icon in the password field.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3359,7 +3459,7 @@ File in `icons/`
 </details>
 <details name="passwordinputiconsize">
 <summary><strong>icon-size</strong></summary><br/>
-<p></p></br></br>
+<p>Size of the icon inside the password field.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3381,7 +3481,7 @@ File in `icons/`
 </details>
 <details name="passwordinputcontentcolor">
 <summary><strong>content-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of text/icon in the password field.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3403,7 +3503,7 @@ File in `icons/`
 </details>
 <details name="passwordinputbackgroundcolor">
 <summary><strong>background-color</strong></summary><br/>
-<p></p></br></br>
+<p>Background color of the password field.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3425,7 +3525,7 @@ File in `icons/`
 </details>
 <details name="passwordinputbackgroundopacity">
 <summary><strong>background-opacity</strong></summary><br/>
-<p></p></br></br>
+<p>Opacity of the background of the password field.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3447,7 +3547,7 @@ File in `icons/`
 </details>
 <details name="passwordinputbordersize">
 <summary><strong>border-size</strong></summary><br/>
-<p></p></br></br>
+<p>Size of the border of the password field.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3469,7 +3569,7 @@ File in `icons/`
 </details>
 <details name="passwordinputbordercolor">
 <summary><strong>border-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the border of the password field.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3491,7 +3591,7 @@ File in `icons/`
 </details>
 <details name="passwordinputborderradiusleft">
 <summary><strong>border-radius-left</strong></summary><br/>
-<p></p></br></br>
+<p>Left border radius of the password field.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3513,7 +3613,7 @@ File in `icons/`
 </details>
 <details name="passwordinputborderradiusright">
 <summary><strong>border-radius-right</strong></summary><br/>
-<p></p></br></br>
+<p>Right border radius of the password field.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3535,7 +3635,7 @@ File in `icons/`
 </details>
 <details name="passwordinputmargintop">
 <summary><strong>margin-top</strong></summary><br/>
-<p></p></br></br>
+<p>Distance of the password field/login button from the username.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3561,7 +3661,7 @@ File in `icons/`
 ## [LoginScreen.LoginArea.LoginButton]
 <details name="loginbuttonbackgroundcolor">
 <summary><strong>background-color</strong></summary><br/>
-<p></p></br></br>
+<p>Background color of the login button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3583,7 +3683,7 @@ File in `icons/`
 </details>
 <details name="loginbuttonbackgroundopacity">
 <summary><strong>background-opacity</strong></summary><br/>
-<p></p></br></br>
+<p>Opacity of the background of the login button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3605,7 +3705,7 @@ File in `icons/`
 </details>
 <details name="loginbuttonactivebackgroundcolor">
 <summary><strong>active-background-color</strong></summary><br/>
-<p></p></br></br>
+<p>Background color of the login button when hovered/focused.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3627,7 +3727,7 @@ File in `icons/`
 </details>
 <details name="loginbuttonactivebackgroundopacity">
 <summary><strong>active-background-opacity</strong></summary><br/>
-<p></p></br></br>
+<p>Opacity of the background of the login button when hovered/focused.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3649,7 +3749,7 @@ File in `icons/`
 </details>
 <details name="loginbuttonicon">
 <summary><strong>icon</strong></summary><br/>
-<p></p></br></br>
+<p>Icon in the login button</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3671,7 +3771,7 @@ File in `icons/`
 </details>
 <details name="loginbuttoniconsize">
 <summary><strong>icon-size</strong></summary><br/>
-<p></p></br></br>
+<p>Size of the icon in the login button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3693,7 +3793,7 @@ File in `icons/`
 </details>
 <details name="loginbuttoncontentcolor">
 <summary><strong>content-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the icon/text in the login button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3715,7 +3815,7 @@ File in `icons/`
 </details>
 <details name="loginbuttonactivecontentcolor">
 <summary><strong>active-content-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the icon/text in the login button when hovered/focused.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3737,7 +3837,7 @@ File in `icons/`
 </details>
 <details name="loginbuttonbordersize">
 <summary><strong>border-size</strong></summary><br/>
-<p></p></br></br>
+<p>Border size of the login button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3759,7 +3859,7 @@ File in `icons/`
 </details>
 <details name="loginbuttonbordercolor">
 <summary><strong>border-color</strong></summary><br/>
-<p></p></br></br>
+<p>Border color of the login button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3781,7 +3881,7 @@ File in `icons/`
 </details>
 <details name="loginbuttonborderradiusleft">
 <summary><strong>border-radius-left</strong></summary><br/>
-<p></p></br></br>
+<p>Left border radius of the login button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3803,7 +3903,7 @@ File in `icons/`
 </details>
 <details name="loginbuttonborderradiusright">
 <summary><strong>border-radius-right</strong></summary><br/>
-<p></p></br></br>
+<p>Right border radius of the login button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3825,7 +3925,7 @@ File in `icons/`
 </details>
 <details name="loginbuttonmarginleft">
 <summary><strong>margin-left</strong></summary><br/>
-<p></p></br></br>
+<p>Distance of the login button from the password field.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3847,7 +3947,7 @@ File in `icons/`
 </details>
 <details name="loginbuttonshowtextifnopassword">
 <summary><strong>show-text-if-no-password</strong></summary><br/>
-<p></p></br></br>
+<p>Whether or not to show a label in the login button when the password field is not visible.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3869,7 +3969,7 @@ File in `icons/`
 </details>
 <details name="loginbuttonhideifnotneeded">
 <summary><strong>hide-if-not-needed</strong></summary><br/>
-<p></p></br></br>
+<p>Whether or not to hide the login button if the password field is visible. You can still log-in with [enter].</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3891,7 +3991,7 @@ File in `icons/`
 </details>
 <details name="loginbuttonfontfamily">
 <summary><strong>font-family</strong></summary><br/>
-<p></p></br></br>
+<p>Font family of the label of the login button/</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3913,7 +4013,7 @@ File in `icons/`
 </details>
 <details name="loginbuttonfontsize">
 <summary><strong>font-size</strong></summary><br/>
-<p></p></br></br>
+<p>Font size of the label of the login button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3935,7 +4035,7 @@ File in `icons/`
 </details>
 <details name="loginbuttonfontweight">
 <summary><strong>font-weight</strong></summary><br/>
-<p></p></br></br>
+<p>Font weight of the label of the login button. 400 = regular, 600 = bold, 800 = black</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3959,9 +4059,119 @@ File in `icons/`
 -- --
 
 ## [LoginScreen.LoginArea.Spinner]
-<details name="spinnersize">
-<summary><strong>size</strong></summary><br/>
-<p></p></br></br>
+<details name="spinnerdisplaytext">
+<summary><strong>display-text</strong></summary><br/>
+<p>Whether or not to display the text with the spinning icon.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>true</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
+
+</td>
+</tr>
+</table>
+</details>
+<details name="spinnertext">
+<summary><strong>text</strong></summary><br/>
+<p>Text to be displayed with the spinning icon.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>Logging in</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="spinnerfontfamily">
+<summary><strong>font-family</strong></summary><br/>
+<p>Font family of the text to be displayed with the spinning icon.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>RedHatDisplay</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="spinnerfontweight">
+<summary><strong>font-weight</strong></summary><br/>
+<p>Font weight of the text to be displayed with the spinning icon. 400 = regular, 600 = bold, 800 = black</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>600</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="spinnerfontsize">
+<summary><strong>font-size</strong></summary><br/>
+<p>Font size of the spinner's text.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="spinnericonsize">
+<summary><strong>icon-size</strong></summary><br/>
+<p>Size of the spinning icon.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -3981,31 +4191,9 @@ File in `icons/`
 </tr>
 </table>
 </details>
-<details name="spinnercolor">
-<summary><strong>color</strong></summary><br/>
-<p></p></br></br>
-<table>
-<tr>
-<td>Type</td></br>
-<td>color</td>
-</tr>
-<tr>
-<td>Default value</td>
-<td>#FFFFFF</td>
-</tr>
-<tr>
-<td>Possible values</td>
-<td>
-
-<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
-
-</td>
-</tr>
-</table>
-</details>
 <details name="spinnericon">
 <summary><strong>icon</strong></summary><br/>
-<p></p></br></br>
+<p>Spinning icon.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4025,13 +4213,57 @@ File in `icons/`
 </tr>
 </table>
 </details>
+<details name="spinnercolor">
+<summary><strong>color</strong></summary><br/>
+<p>Color of the spinning icon and its text.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
+<details name="spinnerspacing">
+<summary><strong>spacing</strong></summary><br/>
+<p>Spacing between the spinning icon and its text.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
 
 -- --
 
 ## [LoginScreen.LoginArea.WarningMessage]
 <details name="warningmessagefontfamily">
 <summary><strong>font-family</strong></summary><br/>
-<p></p></br></br>
+<p>Font family of the warning message.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4053,7 +4285,7 @@ File in `icons/`
 </details>
 <details name="warningmessagefontsize">
 <summary><strong>font-size</strong></summary><br/>
-<p></p></br></br>
+<p>Font size of the warning message.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4075,7 +4307,7 @@ File in `icons/`
 </details>
 <details name="warningmessagefontweight">
 <summary><strong>font-weight</strong></summary><br/>
-<p></p></br></br>
+<p>Font weight of the warning message. 400 = regular, 600 = bold, 800 = black</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4097,7 +4329,7 @@ File in `icons/`
 </details>
 <details name="warningmessagenormalcolor">
 <summary><strong>normal-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the warning message for normal messages.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4119,7 +4351,7 @@ File in `icons/`
 </details>
 <details name="warningmessagewarningcolor">
 <summary><strong>warning-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the warning message for warnings.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4141,7 +4373,7 @@ File in `icons/`
 </details>
 <details name="warningmessageerrorcolor">
 <summary><strong>error-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the warning message for error messages.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4163,7 +4395,7 @@ File in `icons/`
 </details>
 <details name="warningmessagemargintop">
 <summary><strong>margin-top</strong></summary><br/>
-<p></p></br></br>
+<p>Distance of the warning message from the password field/login button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4187,9 +4419,97 @@ File in `icons/`
 -- --
 
 ## [LoginScreen.MenuArea.Buttons]
+<details name="menuareabuttonsmargintop">
+<summary><strong>margin-top</strong></summary><br/>
+<p>Top margin of the menu buttons.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareabuttonsmarginright">
+<summary><strong>margin-right</strong></summary><br/>
+<p>Right margin of the menu buttons.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareabuttonsmarginbottom">
+<summary><strong>margin-bottom</strong></summary><br/>
+<p>Bottom margin of the menu buttons.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareabuttonsmarginleft">
+<summary><strong>margin-left</strong></summary><br/>
+<p>Left margin of the menu buttons.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
 <details name="menuareabuttonssize">
 <summary><strong>size</strong></summary><br/>
-<p></p></br></br>
+<p>Size of the menu buttons.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4211,7 +4531,7 @@ File in `icons/`
 </details>
 <details name="menuareabuttonsborderradius">
 <summary><strong>border-radius</strong></summary><br/>
-<p></p></br></br>
+<p>Border radius of the menu buttons.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4233,7 +4553,7 @@ File in `icons/`
 </details>
 <details name="menuareabuttonsspacing">
 <summary><strong>spacing</strong></summary><br/>
-<p></p></br></br>
+<p>Spacing between menu buttons placed in the same position.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4255,7 +4575,7 @@ File in `icons/`
 </details>
 <details name="menuareabuttonsfontfamily">
 <summary><strong>font-family</strong></summary><br/>
-<p></p></br></br>
+<p>Font family of the menu buttons.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4281,7 +4601,7 @@ File in `icons/`
 ## [LoginScreen.MenuArea.Popups]
 <details name="menuareapopupsmaxheight">
 <summary><strong>max-height</strong></summary><br/>
-<p></p></br></br>
+<p>Max height of the popups.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4303,7 +4623,7 @@ File in `icons/`
 </details>
 <details name="menuareapopupsitemheight">
 <summary><strong>item-height</strong></summary><br/>
-<p></p></br></br>
+<p>Height of the items inside a popup.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4325,7 +4645,7 @@ File in `icons/`
 </details>
 <details name="menuareapopupsspacing">
 <summary><strong>item-spacing</strong></summary><br/>
-<p></p></br></br>
+<p>Spacing between items inside a popup.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4347,7 +4667,7 @@ File in `icons/`
 </details>
 <details name="menuareapopupspadding">
 <summary><strong>padding</strong></summary><br/>
-<p></p></br></br>
+<p>Padding of the popups.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4367,9 +4687,31 @@ File in `icons/`
 </tr>
 </table>
 </details>
+<details name="menuareapopupsdisplayscrollbar">
+<summary><strong>display-scrollbar</strong></summary><br/>
+<p>Whether or not to display a scrollbar in the popups if its items don't fit.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>bool</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>true</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`true`   `false`
+
+</td>
+</tr>
+</table>
+</details>
 <details name="menuareapopupsmargin">
 <summary><strong>margin</strong></summary><br/>
-<p></p></br></br>
+<p>Distance of the popup from its button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4391,7 +4733,7 @@ File in `icons/`
 </details>
 <details name="menuareapopupsbackgroundcolor">
 <summary><strong>background-color</strong></summary><br/>
-<p></p></br></br>
+<p>Background color of the popups.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4413,7 +4755,7 @@ File in `icons/`
 </details>
 <details name="menuareapopupsbackgroundopacity">
 <summary><strong>background-opacity</strong></summary><br/>
-<p></p></br></br>
+<p>Opacity of the background of the popups.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4435,7 +4777,7 @@ File in `icons/`
 </details>
 <details name="menuareapopupsactiveoptionbackgroundcolor">
 <summary><strong>active-option-background-color</strong></summary><br/>
-<p></p></br></br>
+<p>Background color of the hovered/focused item in the popup.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4457,7 +4799,7 @@ File in `icons/`
 </details>
 <details name="menuareapopupsactiveoptionbackgroundopacity">
 <summary><strong>active-option-background-opacity</strong></summary><br/>
-<p></p></br></br>
+<p>Opacity of the background of the hovered/focused item in the popup.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4479,7 +4821,7 @@ File in `icons/`
 </details>
 <details name="menuareapopupscontentcolor">
 <summary><strong>content-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the text of the non-selected items in the popup.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4501,7 +4843,7 @@ File in `icons/`
 </details>
 <details name="menuareapopupsactivecontentcolor">
 <summary><strong>active-content-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the text of the hovered/focused item in the popup.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4523,7 +4865,7 @@ File in `icons/`
 </details>
 <details name="menuareapopupsfontfamily">
 <summary><strong>font-family</strong></summary><br/>
-<p></p></br></br>
+<p>Font family of the popups.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4543,9 +4885,53 @@ File in `icons/`
 </tr>
 </table>
 </details>
+<details name="menuareapopupsbordersize">
+<summary><strong>border-size</strong></summary><br/>
+<p>Size of the border of the popups.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="menuareapopupsbordercolor">
+<summary><strong>border-color</strong></summary><br/>
+<p>Color of the border of the popups.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>color</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>#FFFFFF</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+<a href="https://doc.qt.io/qt-6/qml-color.html#details">QColor</a>
+
+</td>
+</tr>
+</table>
+</details>
 <details name="menuareapopupsfontsize">
 <summary><strong>font-size</strong></summary><br/>
-<p></p></br></br>
+<p>Font size of the popups.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4567,7 +4953,7 @@ File in `icons/`
 </details>
 <details name="menuareapopupsiconsize">
 <summary><strong>icon-size</strong></summary><br/>
-<p></p></br></br>
+<p>Size of the icons in the popups.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4593,7 +4979,7 @@ File in `icons/`
 ## [LoginScreen.MenuArea.Session]
 <details name="sessiondisplay">
 <summary><strong>display</strong></summary><br/>
-<p></p></br></br>
+<p>Whether or not to display the session button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4615,7 +5001,7 @@ File in `icons/`
 </details>
 <details name="sessionposition">
 <summary><strong>position</strong></summary><br/>
-<p></p></br></br>
+<p>Position of the session button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4637,7 +5023,7 @@ File in `icons/`
 </details>
 <details name="sessionindex">
 <summary><strong>index</strong></summary><br/>
-<p></p></br></br>
+<p>This number is used to sort menu buttons placed in the same position.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4659,7 +5045,7 @@ File in `icons/`
 </details>
 <details name="sessionpopupdirection">
 <summary><strong>popup-direction</strong></summary><br/>
-<p></p></br></br>
+<p>Which direction to open the session popup to.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4679,9 +5065,31 @@ File in `icons/`
 </tr>
 </table>
 </details>
+<details name="sessionpopupalign">
+<summary><strong>popup-align</strong></summary><br/>
+<p>Alignment of the session popup.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>center</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`start`   `center`   `end` //
+
+</td>
+</tr>
+</table>
+</details>
 <details name="sessiondisplaysessionname">
 <summary><strong>display-session-name</strong></summary><br/>
-<p></p></br></br>
+<p>Whether or not to display the name of the current session in the session button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4701,9 +5109,31 @@ File in `icons/`
 </tr>
 </table>
 </details>
-<details name="sessionmaxwidth">
-<summary><strong>max-width</strong></summary><br/>
-<p></p></br></br>
+<details name="sessionbuttonwidth">
+<summary><strong>button-width</strong></summary><br/>
+<p>Width of the session button. Set this to '-1' to make it the same as its contents. <br/>This option is not applied if 'display-session-name' is set to true.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>200</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="sessionpopupwidth">
+<summary><strong>popup-width</strong></summary><br/>
+<p>Width of the session popup.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4725,7 +5155,7 @@ File in `icons/`
 </details>
 <details name="sessionbackgroundcolor">
 <summary><strong>background-color</strong></summary><br/>
-<p></p></br></br>
+<p>Background color of the session button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4747,7 +5177,7 @@ File in `icons/`
 </details>
 <details name="sessionbackgroundopacity">
 <summary><strong>background-opacity</strong></summary><br/>
-<p></p></br></br>
+<p>Opacity of the background of the session button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4769,7 +5199,7 @@ File in `icons/`
 </details>
 <details name="sessionactivebackgroundopacity">
 <summary><strong>active-background-opacity</strong></summary><br/>
-<p></p></br></br>
+<p>Opacity of the background of the session button when hovered/focused.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4791,7 +5221,7 @@ File in `icons/`
 </details>
 <details name="sessioncontentcolor">
 <summary><strong>content-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the icon and text in the session button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4813,7 +5243,7 @@ File in `icons/`
 </details>
 <details name="sessionactivecontentcolor">
 <summary><strong>active-content-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the icon and text in the session button when hovered/focused.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4835,7 +5265,7 @@ File in `icons/`
 </details>
 <details name="sessionbordersize">
 <summary><strong>border-size</strong></summary><br/>
-<p></p></br></br>
+<p>Size of the border of the session button. The color of the border is defined by 'content-color' and 'active-content-color'.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4857,7 +5287,7 @@ File in `icons/`
 </details>
 <details name="sessionfontsize">
 <summary><strong>font-size</strong></summary><br/>
-<p></p></br></br>
+<p>Font size of the session button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4879,7 +5309,7 @@ File in `icons/`
 </details>
 <details name="sessioniconsize">
 <summary><strong>icon-size</strong></summary><br/>
-<p></p></br></br>
+<p>Size of the icon in the session button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4905,7 +5335,7 @@ File in `icons/`
 ## [LoginScreen.MenuArea.Layout]
 <details name="layoutdisplay">
 <summary><strong>display</strong></summary><br/>
-<p></p></br></br>
+<p>Whether or not to display the layout button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4927,7 +5357,7 @@ File in `icons/`
 </details>
 <details name="layoutposition">
 <summary><strong>position</strong></summary><br/>
-<p></p></br></br>
+<p>Position of the layout button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4949,7 +5379,7 @@ File in `icons/`
 </details>
 <details name="layoutindex">
 <summary><strong>index</strong></summary><br/>
-<p></p></br></br>
+<p>This number is used to sort menu buttons placed in the same position.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4971,7 +5401,7 @@ File in `icons/`
 </details>
 <details name="layoutpopupdirection">
 <summary><strong>popup-direction</strong></summary><br/>
-<p></p></br></br>
+<p>Which direction to open the layout popup to.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -4991,9 +5421,31 @@ File in `icons/`
 </tr>
 </table>
 </details>
+<details name="layoutpopupalign">
+<summary><strong>popup-align</strong></summary><br/>
+<p>Alignment of the session popup.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>center</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`start`   `center`   `end`
+
+</td>
+</tr>
+</table>
+</details>
 <details name="layoutpopupwidth">
 <summary><strong>popup-width</strong></summary><br/>
-<p></p></br></br>
+<p>Width of the layout popup.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5015,7 +5467,7 @@ File in `icons/`
 </details>
 <details name="layoutdisplaylayoutname">
 <summary><strong>display-layout-name</strong></summary><br/>
-<p></p></br></br>
+<p>Whether or not to display the country code of the current layout in the layout button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5037,7 +5489,7 @@ File in `icons/`
 </details>
 <details name="layoutbackgroundcolor">
 <summary><strong>background-color</strong></summary><br/>
-<p></p></br></br>
+<p>Background color of the layout button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5059,7 +5511,7 @@ File in `icons/`
 </details>
 <details name="layoutbackgroundopacity">
 <summary><strong>background-opacity</strong></summary><br/>
-<p></p></br></br>
+<p>Opacity of the background of the layout button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5081,7 +5533,7 @@ File in `icons/`
 </details>
 <details name="layoutactivebackgroundopacity">
 <summary><strong>active-background-opacity</strong></summary><br/>
-<p></p></br></br>
+<p>Opacity of the background of the layout button when hovered/focused.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5103,7 +5555,7 @@ File in `icons/`
 </details>
 <details name="layoutcontentcolor">
 <summary><strong>content-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the icon and text in the layout button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5125,7 +5577,7 @@ File in `icons/`
 </details>
 <details name="layoutactivecontentcolor">
 <summary><strong>active-content-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the icon and text in the layout button when hovered/focused.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5147,7 +5599,7 @@ File in `icons/`
 </details>
 <details name="layoutbordersize">
 <summary><strong>border-size</strong></summary><br/>
-<p></p></br></br>
+<p>Size of the border of the layouts button. The color of the border is defined by 'content-color' and 'active-content-color'.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5169,7 +5621,7 @@ File in `icons/`
 </details>
 <details name="layoutfontsize">
 <summary><strong>font-size</strong></summary><br/>
-<p></p></br></br>
+<p>Font size of the layout button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5191,7 +5643,7 @@ File in `icons/`
 </details>
 <details name="layouticon">
 <summary><strong>icon</strong></summary><br/>
-<p></p></br></br>
+<p>Icon in the layout button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5213,7 +5665,7 @@ File in `icons/`
 </details>
 <details name="layouticonsize">
 <summary><strong>icon-size</strong></summary><br/>
-<p></p></br></br>
+<p>Size of the icon in the layout button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5239,7 +5691,7 @@ File in `icons/`
 ## [LoginScreen.MenuArea.Keyboard]
 <details name="keyboarddisplay">
 <summary><strong>display</strong></summary><br/>
-<p></p></br></br>
+<p>Whether or not to display the virtual keyboard toggle button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5261,7 +5713,7 @@ File in `icons/`
 </details>
 <details name="keyboardposition">
 <summary><strong>position</strong></summary><br/>
-<p></p></br></br>
+<p>Position of the virtual keyboard toggle button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5283,7 +5735,7 @@ File in `icons/`
 </details>
 <details name="keyboardindex">
 <summary><strong>index</strong></summary><br/>
-<p></p></br></br>
+<p>This number is used to sort menu buttons placed in the same position.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5305,7 +5757,7 @@ File in `icons/`
 </details>
 <details name="keyboardbackgroundcolor">
 <summary><strong>background-color</strong></summary><br/>
-<p></p></br></br>
+<p>Background color of the virtual keyboard toggle button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5327,7 +5779,7 @@ File in `icons/`
 </details>
 <details name="keyboardbackgroundopacity">
 <summary><strong>background-opacity</strong></summary><br/>
-<p></p></br></br>
+<p>Opacity of the background of the virtual keyboard toggle button</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5349,7 +5801,7 @@ File in `icons/`
 </details>
 <details name="keyboardactivebackgroundopacity">
 <summary><strong>active-background-opacity</strong></summary><br/>
-<p></p></br></br>
+<p>Opacity of the background of the virtual keyboard toggle button when hovered/focused.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5371,7 +5823,7 @@ File in `icons/`
 </details>
 <details name="keyboardcontentcolor">
 <summary><strong>content-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the icon in the virtual keyboard toggle button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5393,7 +5845,7 @@ File in `icons/`
 </details>
 <details name="keyboardactivecontentcolor">
 <summary><strong>active-content-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the icon in the virtual keyboard toggle button when hovered/focused.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5415,7 +5867,7 @@ File in `icons/`
 </details>
 <details name="keyboardbordersize">
 <summary><strong>border-size</strong></summary><br/>
-<p></p></br></br>
+<p>Border size of the virtual keyboard toggle button. The color of the border is defined by 'content-color' and 'active-content-color'.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5437,7 +5889,7 @@ File in `icons/`
 </details>
 <details name="keyboardicon">
 <summary><strong>icon</strong></summary><br/>
-<p></p></br></br>
+<p>Icon in the virtual keyboard toggle button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5459,7 +5911,7 @@ File in `icons/`
 </details>
 <details name="keyboardiconsize">
 <summary><strong>icon-size</strong></summary><br/>
-<p></p></br></br>
+<p>Size of the icon in the virtual keyboard toggle button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5485,7 +5937,7 @@ File in `icons/`
 ## [LoginScreen.MenuArea.Power]
 <details name="powerdisplay">
 <summary><strong>display</strong></summary><br/>
-<p></p></br></br>
+<p>Whether or not to display the power button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5507,7 +5959,7 @@ File in `icons/`
 </details>
 <details name="powerposition">
 <summary><strong>position</strong></summary><br/>
-<p></p></br></br>
+<p>Position of the power button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5529,7 +5981,7 @@ File in `icons/`
 </details>
 <details name="powerindex">
 <summary><strong>index</strong></summary><br/>
-<p></p></br></br>
+<p>This number is used to sort menu buttons placed in the same position.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5551,7 +6003,7 @@ File in `icons/`
 </details>
 <details name="powerpopupdirection">
 <summary><strong>popup-direction</strong></summary><br/>
-<p></p></br></br>
+<p>Which direction to open the power popup to.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5571,9 +6023,31 @@ File in `icons/`
 </tr>
 </table>
 </details>
+<details name="powerpopupalign">
+<summary><strong>popup-align</strong></summary><br/>
+<p></p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>center</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+`start`   `center`   `end`
+
+</td>
+</tr>
+</table>
+</details>
 <details name="powerpopupwidth">
 <summary><strong>popup-width</strong></summary><br/>
-<p></p></br></br>
+<p>Width of the power popup.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5595,7 +6069,7 @@ File in `icons/`
 </details>
 <details name="powerbackgroundcolor">
 <summary><strong>background-color</strong></summary><br/>
-<p></p></br></br>
+<p>Background color of the power button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5617,7 +6091,7 @@ File in `icons/`
 </details>
 <details name="powerbackgroundopacity">
 <summary><strong>background-opacity</strong></summary><br/>
-<p></p></br></br>
+<p>Opacity of the background of the power button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5639,7 +6113,7 @@ File in `icons/`
 </details>
 <details name="poweractivebackgroundopacity">
 <summary><strong>active-background-opacity</strong></summary><br/>
-<p></p></br></br>
+<p>Opacity of the background of the power button when hovered/focused.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5661,7 +6135,7 @@ File in `icons/`
 </details>
 <details name="powercontentcolor">
 <summary><strong>content-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the icon in the power button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5683,7 +6157,7 @@ File in `icons/`
 </details>
 <details name="poweractivecontentcolor">
 <summary><strong>active-content-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the icon in the power button when hovered/focused.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5705,7 +6179,7 @@ File in `icons/`
 </details>
 <details name="powerbordersize">
 <summary><strong>border-size</strong></summary><br/>
-<p></p></br></br>
+<p>Border size of the power button. The color of the border is defined by 'content-color' and 'active-content-color'.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5727,7 +6201,7 @@ File in `icons/`
 </details>
 <details name="powericon">
 <summary><strong>icon</strong></summary><br/>
-<p></p></br></br>
+<p>Icon in the power button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5749,7 +6223,7 @@ File in `icons/`
 </details>
 <details name="powericonsize">
 <summary><strong>icon-size</strong></summary><br/>
-<p></p></br></br>
+<p>Size of the icon in the power button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5775,7 +6249,7 @@ File in `icons/`
 ## [LoginScreen.VirtualKeyboard]
 <details name="virtualkeyboardscale">
 <summary><strong>scale</strong></summary><br/>
-<p></p></br></br>
+<p>Scale of the virtual keyboard.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5797,7 +6271,7 @@ File in `icons/`
 </details>
 <details name="virtualkeyboardposition">
 <summary><strong>position</strong></summary><br/>
-<p></p></br></br>
+<p>Initial position of the virtual keyboard. You can drag the keyboard using the middle mouse button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5805,13 +6279,13 @@ File in `icons/`
 </tr>
 <tr>
 <td>Default value</td>
-<td>bottom</td>
+<td>login</td>
 </tr>
 <tr>
 <td>Possible values</td>
 <td>
 
-
+`login`   `top`   `bottom`   `left`   `right`
 
 </td>
 </tr>
@@ -5819,7 +6293,7 @@ File in `icons/`
 </details>
 <details name="virtualkeyboardstarthidden">
 <summary><strong>start-hidden</strong></summary><br/>
-<p></p></br></br>
+<p>Whether or not the virtual keyboard should start hidden.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5841,7 +6315,7 @@ File in `icons/`
 </details>
 <details name="virtualkeyboardbackgroundcolor">
 <summary><strong>background-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the background of the virtual keyboard.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5863,7 +6337,7 @@ File in `icons/`
 </details>
 <details name="virtualkeyboardbackgroundopacity">
 <summary><strong>background-opacity</strong></summary><br/>
-<p></p></br></br>
+<p>Opacity of the background of the virtual keyboard.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5885,7 +6359,7 @@ File in `icons/`
 </details>
 <details name="virtualkeyboardkeycontentcolor">
 <summary><strong>key-content-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the keys' text/icon in the virtual keyboard.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5907,7 +6381,7 @@ File in `icons/`
 </details>
 <details name="virtualkeyboardkeycolor">
 <summary><strong>key-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the background of the keys in the virtual keyboard.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5929,7 +6403,7 @@ File in `icons/`
 </details>
 <details name="virtualkeyboardkeyopacity">
 <summary><strong>key-opacity</strong></summary><br/>
-<p></p></br></br>
+<p>Opacity of the background of the keys in the virtual keybaord.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5951,7 +6425,7 @@ File in `icons/`
 </details>
 <details name="virtualkeyboardkeyactivebackgroundcolor">
 <summary><strong>key-active-background-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the background of the special keys in the virtual keyboard.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5973,7 +6447,7 @@ File in `icons/`
 </details>
 <details name="virtualkeyboardkeyactiveopacity">
 <summary><strong>key-active-opacity</strong></summary><br/>
-<p></p></br></br>
+<p>Opacity of the background of the special keys in the virtual keyboard.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -5995,7 +6469,7 @@ File in `icons/`
 </details>
 <details name="virtualkeyboardselectionbackgroundcolor">
 <summary><strong>selection-background-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the background of the selected character in the virtual keyboard.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -6017,7 +6491,7 @@ File in `icons/`
 </details>
 <details name="virtualkeyboardselectioncontentcolor">
 <summary><strong>selection-content-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the text of the selected character in the virtual keyboard.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -6039,7 +6513,7 @@ File in `icons/`
 </details>
 <details name="virtualkeyboardprimarycolor">
 <summary><strong>primary-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the icon/text in special keys when they're active.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -6059,9 +6533,31 @@ File in `icons/`
 </tr>
 </table>
 </details>
-<details name="virtualkeyboardaccentcolor">
-<summary><strong>accent-color</strong></summary><br/>
-<p></p></br></br>
+<details name="virtualkeyboardbordersize">
+<summary><strong>border-size</strong></summary><br/>
+<p>Border size of the virtual keyboard and its keys.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>int</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="virtualkeyboardbordercolor">
+<summary><strong>border-color</strong></summary><br/>
+<p>Color of the border of the virtual keyboard and its keys.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -6087,7 +6583,7 @@ File in `icons/`
 ## [Tooltips]
 <details name="tooltipsenable">
 <summary><strong>enable</strong></summary><br/>
-<p></p></br></br>
+<p>Whether or not to show tooltips when hovering over buttons.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -6109,7 +6605,7 @@ File in `icons/`
 </details>
 <details name="tooltipsfontfamily">
 <summary><strong>font-family</strong></summary><br/>
-<p></p></br></br>
+<p>Font family of the tooltips.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -6131,7 +6627,7 @@ File in `icons/`
 </details>
 <details name="tooltipsfontsize">
 <summary><strong>font-size</strong></summary><br/>
-<p></p></br></br>
+<p>Font size of the tooltips.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -6153,7 +6649,7 @@ File in `icons/`
 </details>
 <details name="tooltipscontentcolor">
 <summary><strong>content-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the text in tooltips.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -6175,7 +6671,7 @@ File in `icons/`
 </details>
 <details name="tooltipsbackgroundcolor">
 <summary><strong>background-color</strong></summary><br/>
-<p></p></br></br>
+<p>Color of the background of the tooltips.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -6197,7 +6693,7 @@ File in `icons/`
 </details>
 <details name="tooltipsbackgroundopacity">
 <summary><strong>background-opacity</strong></summary><br/>
-<p></p></br></br>
+<p>Opacity of the background of the tooltips.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -6219,7 +6715,7 @@ File in `icons/`
 </details>
 <details name="tooltipsborderradius">
 <summary><strong>border-radius</strong></summary><br/>
-<p></p></br></br>
+<p>Border radius of the tooltips.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -6241,7 +6737,7 @@ File in `icons/`
 </details>
 <details name="tooltipsdisableuser">
 <summary><strong>disable-user</strong></summary><br/>
-<p></p></br></br>
+<p>If false, disables only the tooltip for the user selector.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
@@ -6263,7 +6759,7 @@ File in `icons/`
 </details>
 <details name="tooltipsdisableloginbutton">
 <summary><strong>disable-login-button</strong></summary><br/>
-<p></p></br></br>
+<p>If false, disabled only the tooltip for the login button.</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
