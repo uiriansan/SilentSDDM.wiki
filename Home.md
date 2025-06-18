@@ -68,7 +68,7 @@ git clone -b main --depth=1 https://github.com/uiriansan/SilentSDDM && cd Silent
 ```
 
 > [!IMPORTANT]
-> Make sure to test the theme before rebooting by running `./test`, otherwise you might end up with a broken login screen.
+> Make sure to test the theme before rebooting by running `./test.sh`, otherwise you might end up with a broken login screen.
 
 ## Manual installation
 
@@ -114,7 +114,7 @@ cd SilentSDDM/
 
 ### 3. Test the theme to make sure you have all dependencies:
 ```bash
-./test
+./test.sh
 ```
 
 ### 4. Copy the theme to `/usr/share/sddm/themes/`:
