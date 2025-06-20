@@ -1,6 +1,6 @@
 ## Using presets
 
-The preset configs are located in `./configs/`. To change the active config, edit the `./metadata.desktop` file and replace the value of `ConfigFile=`:
+The preset configs are located in `./configs/`. To change the active config, edit `./metadata.desktop` and replace the value of `ConfigFile=`:
 
 ```bash
 ConfigFile=configs/<your_preferred_config>.conf
@@ -33,6 +33,13 @@ https://github.com/user-attachments/assets/f0538425-c2e6-450e-9f40-d12b7bdbaa86
 </details>
 
 <details>
+  <summary>configs/silvia.conf</summary>
+
+https://github.com/user-attachments/assets/c90799f7-52bb-4c90-90db-4890281991c1
+
+</details>
+
+<details>
   <summary>configs/catppuccin-latte.conf</summary>
 <img src="https://github.com/uiriansan/SilentSDDM/blob/main/docs/previews/catppuccin-latte.png" width="100%" />
 </details>
@@ -51,11 +58,6 @@ https://github.com/user-attachments/assets/f0538425-c2e6-450e-9f40-d12b7bdbaa86
   <summary>configs/catppuccin-mocha.conf</summary>
 <img src="https://github.com/uiriansan/SilentSDDM/blob/main/docs/previews/catppuccin-mocha.png" width="100%" />
 </details>
-
-<br/>
-
-You can find more configs in [this discussion.](https://github.com/uiriansan/SilentSDDM/discussions/3)
-<br/>
 
 ## Create your own config
 Simply create a new `.conf` file under `configs/` and set it as the active config. If an empty/nonexistent file is provided, the default values will be used.
@@ -91,9 +93,4 @@ inactive-border-color = #FFFFFF
 <br/>
 
 > [!IMPORTANT]
-> Don't forget to test the theme after every change by running `./test`, otherwise you might end up with a broken login screen.
-
-## Why so many options?
-That's a good question, and the true answer is `I don't know`. I thought it would be easy to add an option for every variable in the code, but it turned out to be a pain in the ass. Seeking perfection (which later I figured was impossible for a SDDM theme), this supposedly quick project took weeks of my life, and honestly I think it would've been easier if I had written my own Display Manager instead.
-
-**QML was by far the worst experience I've ever had doing GUI programming.**
+> Don't forget to test the theme after every change by running `./test.sh`, otherwise you might end up with a broken login screen.
