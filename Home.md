@@ -64,8 +64,76 @@ https://github.com/user-attachments/assets/c90799f7-52bb-4c90-90db-4890281991c1
 - qt6-multimedia
 
 # Installation
+<details>
+<summary>
 
-Just run the script:
+### NixOS with flakes
+
+</summary>
+
+If you're using Nix flakes, you can use this theme as a system package and set it as your SDDM theme like this:
+
+#### In your flake.nix:
+```nix
+inputs.silent-sddm = {
+  url = "github:uiriansan/SilentSDDM";
+  inputs.nixpkgs.follows = "nixpkgs";
+}
+
+outputs = {nixpkgs, silent-sddm, ... }: {
+  nixosConfigurations.<hostname> = nixpkgs.lib.nixosSystem {
+    modules = [
+      ({
+        services.displayManager.sddm.enable = true;
+        services.displayManager.sddm.package = pkgs.kdePackages.sddm; # qt6 version
+        services.displayManager.sddm.theme = "silent";
+        services.displayManager.sddm.extraPackages = [  # this makes sddm inherit dependencies of the theme.
+          silent-sddm.packages.x86_64-linux.sddm-silent
+        ];
+        sddm.settings = { 
+          General = {
+            GreeterEnvironment = "QML2_IMPORT_PATH=/run/current-system/sw/share/sddm/themes/silent/components/,QT_IM_MODULE=qtvirtualkeyboard";
+            InputMethod = "qtvirtualkeyboard";
+          };
+        };
+
+
+        environment.systemPackages = [
+          silent-sddm.packages.x86_64-linux.sddm-silent
+        ];
+      })
+    ];
+  };
+};
+```
+
+You’ll also want to make sure the package is added to `systemPackages`, or else **SDDM** won’t find it,  Nix won’t magically link it for you. That also goes for `sddm.extraPackages`. **Note** that these options can be configured anywhere you can reference inputs.
+
+> [!NOTE]
+> Because of how Qt themes are handled on NixOS, it might look like nothing is happening at first. If you’re not seeing the theme show up:
+>  - Double-check the path in /nix/store/...
+>  - Make sure /etc/sddm.conf is set correctly
+>  - Reboot or restart the display manager
+
+</details>
+<details>
+<summary>
+
+### AUR packages for Arch
+
+</summary>
+
+If you run Arch Linux, consider installing one of the :
+```bash
+# stable version
+yay -S sddm-silent-theme
+# git version
+yay -S sddm-silent-theme-git
+```
+</details>
+
+
+or just run the install script:
 
 ```bash
 git clone -b main --depth=1 https://github.com/uiriansan/SilentSDDM && cd SilentSDDM && ./install.sh
@@ -75,15 +143,6 @@ git clone -b main --depth=1 https://github.com/uiriansan/SilentSDDM && cd Silent
 > Make sure to test the theme before rebooting by running `./test.sh`, otherwise you might end up with a broken login screen.
 
 ## Manual installation
-
-If you run Arch Linux, consider installing one of the AUR packages:
-```bash
-# stable version
-yay -S sddm-silent-theme
-# git version
-yay -S sddm-silent-theme-git
-```
-Then, skip to step `6` to finish the installation.
 
 ### 1. Install dependencies:
 
