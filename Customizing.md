@@ -94,3 +94,5 @@ inactive-border-color = #FFFFFF
 
 > [!IMPORTANT]
 > Don't forget to test the theme after every change by running `./test.sh`, otherwise you might end up with a broken login screen.
+
+<br/>Created a sick config? Share it in [this discussion](https://github.com/uiriansan/SilentSDDM/discussions/3).
