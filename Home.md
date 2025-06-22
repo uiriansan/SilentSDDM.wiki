@@ -76,6 +76,15 @@ git clone -b main --depth=1 https://github.com/uiriansan/SilentSDDM && cd Silent
 
 ## Manual installation
 
+If you run Arch Linux, consider installing one of the AUR packages:
+```bash
+# stable version
+yay -S sddm-silent-theme
+# git version
+yay -S sddm-silent-theme-git
+```
+Then, skip to step `6` to finish the installation.
+
 ### 1. Install dependencies:
 
 #### Arch Linux
