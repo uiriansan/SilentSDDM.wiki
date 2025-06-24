@@ -38,9 +38,10 @@ The theme should now hide the password input if you select the user. You can tes
 
 # Extract frame from video
 ```bash
-ffmpeg -i in.mp4 -vf "select=eq(n\,34)" -vframes 1 out.jpg
+cd backgrounds/
+./extract_first_frame.sh <background_video>
 ```
-This will extract the first frame from the video and save it as an image. You can then use it as the <a href="https://github.com/uiriansan/SilentSDDM/wiki/Options#animatedbackgroundplaceholder">animated-background-placeholder</a>.
+This will extract the first frame from the video and save it as an image in `./backgrounds/`. You can then use it as the <a href="https://github.com/uiriansan/SilentSDDM/wiki/Options#animatedbackgroundplaceholder">animated-background-placeholder</a>.
 
 # Fix segmentation fault on Nvidia GPU:
 If `./test,sh` seg faults, try running this instead:
