@@ -189,6 +189,8 @@ cd SilentSDDM/
 ```bash
 ./test.sh
 ```
+> [!IMPORTANT]
+> Refer to the [snippets page](https://github.com/uiriansan/SilentSDDM/wiki/Snippets) if something goes wrong and [open an issue](https://github.com/uiriansan/SilentSDDM/issues/new/choose) if you don't find the solution there.
 
 ### 4. Copy the theme to `/usr/share/sddm/themes/`:
 ```bash
