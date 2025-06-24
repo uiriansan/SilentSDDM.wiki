@@ -63,7 +63,7 @@ cd backgrounds/
 This will extract the first frame from the video and save it as an image in `./backgrounds/`. You can then use it as the <a href="https://github.com/uiriansan/SilentSDDM/wiki/Options#animatedbackgroundplaceholder">animated-background-placeholder</a>.
 
 # Fix segmentation fault on Nvidia GPU:
-If `./test,sh` seg faults, try running this instead:
+If `./test.sh` seg faults, try running this instead:
 ```bash
 QT_IM_MODULE=qtvirtualkeyboard QML2_IMPORT_PATH=./components/ LIBVA_DRIVER_NAME= QT_MULTIMEDIA_PREFERRED_PLUGINS= sddm-greeter-qt6 --test-mode --theme .
 ```
