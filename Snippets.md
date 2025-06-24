@@ -41,3 +41,16 @@ The theme should now hide the password input if you select the user. You can tes
 ffmpeg -i in.mp4 -vf "select=eq(n\,34)" -vframes 1 out.jpg
 ```
 This will extract the first frame from the video and save it as an image. You can then use it as the <a href="https://github.com/uiriansan/SilentSDDM/wiki/Options#animatedbackgroundplaceholder">animated-background-placeholder</a>.
+
+# Fix segmentation fault on Nvidia GPU:
+If `./test,sh` seg faults, try running this instead:
+```bash
+QT_IM_MODULE=qtvirtualkeyboard QML2_IMPORT_PATH=./components/ LIBVA_DRIVER_NAME= QT_MULTIMEDIA_PREFERRED_PLUGINS= sddm-greeter-qt6 --test-mode --theme .
+```
+If it works, add `LIBVA_DRIVER_NAME=` and `QT_MULTIMEDIA_PREFERRED_PLUGINS=` to the `GreeterEnvironment` option in `/etc/sddm.conf` as well:
+```bash
+sudoedit /etc/sddm.conf
+
+    # Append `LIBVA_DRIVER_NAME=` and `QT_MULTIMEDIA_PREFERRED_PLUGINS=` to the end of the line:
+    GreeterEnvironment=QML2_IMPORT_PATH=/usr/share/sddm/themes/silent/components/,QT_IM_MODULE=qtvirtualkeyboard,LIBVA_DRIVER_NAME=,QT_MULTIMEDIA_PREFERRED_PLUGINS=
+```
