@@ -1,8 +1,3 @@
-> [!WARNING]
-> **PRE-RELEASE** <br/>
-> Bugs are expected. SDDM itself has some [annoying issues](https://github.com/uiriansan/SilentSDDM/issues?q=is%3Aissue%20label%3Asddm-issue) and limitations that make it very hard to create an actual good theme. If you encounter a bug, feel free to [open an issue](https://github.com/uiriansan/SilentSDDM/issues/new/choose). <br/><br/>
-> **This theme is very resource-intensive. Use at your own risk.**
-
 https://github.com/user-attachments/assets/dd63c526-34d6-45ec-8a7d-5c29bf08c702
 
 # Presets
@@ -64,68 +59,27 @@ https://github.com/user-attachments/assets/c90799f7-52bb-4c90-90db-4890281991c1
 - qt6-multimedia
 
 # Installation
-<details>
-<summary>
-<h3>NixOS with flakes</h3>
-</summary>
+[`Install script`](#Install-script) [`AUR packages for Arch`](#AUR-packages-for-arch) [`NixOS flake`](#NixOS-flake) [`Manual installation`](#Manual-installation)
 
-If you're using Nix flakes, you can use this theme as a system package and set it as your SDDM theme like this:
+## Install script
+Just clone the repo and run the script:
 
-#### In your flake.nix:
-```nix
-inputs.silent-sddm = {
-  url = "github:uiriansan/SilentSDDM";
-  inputs.nixpkgs.follows = "nixpkgs";
-}
-
-outputs = {nixpkgs, silent-sddm, ... }: {
-  nixosConfigurations.<hostname> = nixpkgs.lib.nixosSystem {
-    modules = [
-      ({
-        services.displayManager.sddm.enable = true;
-        services.displayManager.sddm.package = pkgs.kdePackages.sddm; # qt6 version
-        services.displayManager.sddm.theme = "silent";
-        services.displayManager.sddm.extraPackages = [  # this makes sddm inherit dependencies of the theme.
-          silent-sddm.packages.x86_64-linux.sddm-silent
-        ];
-        sddm.settings = { 
-          General = {
-            GreeterEnvironment = "QML2_IMPORT_PATH=/run/current-system/sw/share/sddm/themes/silent/components/,QT_IM_MODULE=qtvirtualkeyboard";
-            InputMethod = "qtvirtualkeyboard";
-          };
-        };
-
-
-        environment.systemPackages = [
-          silent-sddm.packages.x86_64-linux.sddm-silent
-        ];
-      })
-    ];
-  };
-};
+```bash
+git clone -b main --depth=1 https://github.com/uiriansan/SilentSDDM && cd SilentSDDM && ./install.sh
 ```
 
-You’ll also want to make sure the package is added to `systemPackages`, or else **SDDM** won’t find it,  Nix won’t magically link it for you. That also goes for `sddm.extraPackages`. **Note** that these options can be configured anywhere you can reference inputs.
+> [!IMPORTANT]
+> Make sure to test the theme before rebooting by running `./test.sh`, otherwise you might end up with a broken login screen. Refer to the [snippets page](https://github.com/uiriansan/SilentSDDM/wiki/Snippets) if something goes wrong and [open an issue](https://github.com/uiriansan/SilentSDDM/issues/new/choose) if you don't find the solution there.
 
-> Because of how Qt themes are handled on NixOS, it might look like nothing is happening at first. If you’re not seeing the theme show up:
->  - Double-check the path in /nix/store/...
->  - Make sure /etc/sddm.conf is set correctly
->  - Reboot or restart the display manager
-
-</details>
-<details>
-<summary>
-<h3>AUR package for Arch</h3>
-</summary>
-
-If you run Arch Linux, consider installing one of the following:
+## AUR packages for Arch
+If you run Arch Linux, consider installing one of the AUR packages:
 ```bash
 # stable version
 yay -S sddm-silent-theme
 # git version
 yay -S sddm-silent-theme-git
 ```
-then, replace the current theme and set the environment variables in `/etc/sddm.conf`:
+Then, replace the current theme and set the environment variables in `/etc/sddm.conf`:
 ```bash
 sudoedit /etc/sddm.conf
 
@@ -137,18 +91,57 @@ InputMethod=qtvirtualkeyboard
 [Theme]
 Current=silent
 ```
-
-</details>
-<br/>
-
-Or just run the install script:
-
+Finally, test the theme to make sure everything is working:
 ```bash
-git clone -b main --depth=1 https://github.com/uiriansan/SilentSDDM && cd SilentSDDM && ./install.sh
+cd /usr/share/sddm/themes/silent/
+./test.sh
 ```
-
 > [!IMPORTANT]
-> Make sure to test the theme before rebooting by running `./test.sh`, otherwise you might end up with a broken login screen.
+> Refer to the [snippets page](https://github.com/uiriansan/SilentSDDM/wiki/Snippets) if something goes wrong and [open an issue](https://github.com/uiriansan/SilentSDDM/issues/new/choose) if you don't find the solution there.
+
+
+## NixOS flake
+For NixOS with flakes enabled, first include this flake into your flake inputs:
+```nix
+inputs = {
+   silentSDDM = {
+      url = "github:uiriansan/SilentSDDM";
+      inputs.nixpkgs.follows = "nixpkgs";
+   };
+};
+```
+Then you may configure sddm like so to use the theme:
+```nix
+{
+  pkgs,
+  inputs,
+  ...
+}: let
+   # for a more exhaustive example look at example package in flake.nix
+   sddm-theme = inputs.silentSDDM.packages.${pkgs.system}.default.override {
+      theme = "rei"; # select the config of your choice
+   };
+in  {
+   environment.systemPackages = [sddm-theme];
+   qt.enable = true;
+   services.displayManager.sddm = {
+      package = pkgs.kdePackages.sddm; # use qt6 version of sddm
+      enable = true;
+      theme = sddm-theme.pname;
+      # the following changes will require sddm to be restarted to take
+      # effect correctly. It is recomend to reboot after this
+      extraPackages = sddm-theme.propagatedBuildInputs;
+      settings = {
+        # required for styling the virtual keyboard
+        General = {
+          GreeterEnvironment = "QML2_IMPORT_PATH=${sddm-theme}/share/sddm/themes/${sddm-theme.pname}/components/,QT_IM_MODULE=qtvirtualkeyboard";
+          InputMethod = "qtvirtualkeyboard";
+        };
+      };
+   };
+}
+```
+> For a more exhaustive example look at the example package in [flake.nix](https://github.com/uiriansan/SilentSDDM/blob/main/flake.nix).
 
 ## Manual installation
 
