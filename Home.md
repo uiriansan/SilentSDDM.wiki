@@ -143,6 +143,16 @@ in  {
 ```
 > For a more exhaustive example look at the example package in [flake.nix](https://github.com/uiriansan/SilentSDDM/blob/main/flake.nix).
 
+Make sure to test the theme before rebooting:
+```bash
+./test.sh -d
+# to run the output produced by nix build:
+sddm-greeter-qt6 --test-mode --theme ./result/share/sddm/themes/silent/
+```
+
+> [!IMPORTANT]
+> Refer to the [snippets page](https://github.com/uiriansan/SilentSDDM/wiki/Snippets) if something goes wrong and [open an issue](https://github.com/uiriansan/SilentSDDM/issues/new/choose) if you don't find the solution there.
+
 ## Manual installation
 
 ### 1. Install dependencies:
