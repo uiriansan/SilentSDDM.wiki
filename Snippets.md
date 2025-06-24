@@ -36,7 +36,15 @@ sudoedit /etc/pam.d/sddm
 
 The theme should now hide the password input if you select the user. You can test this by running `./test`.
 
+# Change user face (avatar)
+There is a script included with the theme:
+```bash
+./change_avatar <username> <path_to_image_file>
+```
+This will set the image as the avatar for the user.
+
 # Extract frame from video
+There is a script included with the theme:
 ```bash
 cd backgrounds/
 ./extract_first_frame.sh <background_video>
