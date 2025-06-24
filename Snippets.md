@@ -41,6 +41,17 @@ There is a script included with the theme:
 ```bash
 ./change_avatar <username> <path_to_image_file>
 ```
+
+...or if you run NixOS:
+```nix
+systemd.tmpfiles.rules = let
+  user = "yourUserName";
+  iconPath = ./path/to/icon;
+in [
+  "f+ /var/lib/AccountsService/users/${user}  0600 root root -  [User]\\nIcon=/var/lib/AccountsService/icons/${user}\\n"
+  "L+ /var/lib/AccountsService/icons/${user}  -    -    -    -  ${iconPath}"
+];
+```
 This will set the image as the avatar for the user.
 
 # Extract frame from video
