@@ -34,7 +34,7 @@ sudoedit /etc/pam.d/sddm
     auth        include     system-login
 ```
 
-The theme should now hide the password input if you select the user. You can test this by running `./test`.
+The theme should now hide the password input if you select the user. You can test this by running `./test.sh`.
 
 # Change user face (avatar)
 There is a script included with the theme:
