@@ -76,7 +76,7 @@ sudoedit /etc/sddm.conf
 ```
 
 # Fix theme not updating after changes or SDDM loading fallback theme with errors:
-Try to clear SDDM's cache:
+Try clearing SDDM's cache:
 ```bash
 sudo rm -rf /var/lib/sddm/.cache
 ```
