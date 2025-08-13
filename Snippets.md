@@ -74,3 +74,9 @@ sudoedit /etc/sddm.conf
     # Append `LIBVA_DRIVER_NAME=` and `QT_MULTIMEDIA_PREFERRED_PLUGINS=` to the end of the line:
     GreeterEnvironment=QML2_IMPORT_PATH=/usr/share/sddm/themes/silent/components/,QT_IM_MODULE=qtvirtualkeyboard,LIBVA_DRIVER_NAME=,QT_MULTIMEDIA_PREFERRED_PLUGINS=
 ```
+
+# Fix theme not updating after changes or SDDM loading fallback theme with errors:
+Try to clear SDDM's cache:
+```bash
+sudo rm -rf /var/lib/sddm/.cache
+```
