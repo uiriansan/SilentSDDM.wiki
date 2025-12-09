@@ -592,7 +592,7 @@ File in `backgrounds/`
 
 
 
-</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="15" align="right"><a href="#loginscreenloginareapasswordinput">[LoginScreen.LoginArea.PasswordInput]</a></td><td align="left">
+</td></tr><tr><td colspan="5">&nbsp;</td></tr><tr><th align="right">Category</th><th align="left">Option</th><th>Type</th><th>Default value</th><th align="left">Possible values</th></tr><tr><td rowspan="16" align="right"><a href="#loginscreenloginareapasswordinput">[LoginScreen.LoginArea.PasswordInput]</a></td><td align="left">
 <a href="#passwordinputwidth">width</a>
 </td>
 <td align="center">int</td>
@@ -723,6 +723,15 @@ File in `icons/`
 </td>
 <td align="center">int</td>
 <td align="center">0</td>
+<td align="left">
+
+
+
+</td></tr><tr><td align="left">
+<a href="#passwordinputmaskedcharacter">masked-character</a>
+</td>
+<td align="center">string</td>
+<td align="center">●</td>
 <td align="left">
 
 
@@ -3799,6 +3808,28 @@ File in `icons/`
 <tr>
 <td>Default value</td>
 <td>0</td>
+</tr>
+<tr>
+<td>Possible values</td>
+<td>
+
+
+
+</td>
+</tr>
+</table>
+</details>
+<details name="passwordinputmaskedcharacter">
+<summary><strong>masked-character</strong></summary><br/>
+<p>Customized masked character of the password.</p></br></br>
+<table>
+<tr>
+<td>Type</td></br>
+<td>string</td>
+</tr>
+<tr>
+<td>Default value</td>
+<td>●</td>
 </tr>
 <tr>
 <td>Possible values</td>
