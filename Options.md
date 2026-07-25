@@ -7104,7 +7104,7 @@ File in `icons/`
 ## <a name="userOptions"></a> [User.&lt;username&gt;]
 <details name="useroptionpreferredsession">
 <summary><strong>preferred-session</strong></summary><br/>
-<p>Set the name of the preferred session for this user. The session will be selected automatically when the user is changed. (e.g., `preferred-session = "Hyprland (uwsm-managed)"`)</p></br></br>
+<p>Set the name of the preferred session for this user. The session will be selected automatically when the user is changed.<br/><strong>Example:</strong><br/>`preferred-session = "Hyprland (uwsm-managed)"`</p></br></br>
 <table>
 <tr>
 <td>Type</td></br>
