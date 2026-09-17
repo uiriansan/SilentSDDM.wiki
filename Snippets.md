@@ -80,3 +80,11 @@ Try clearing SDDM's cache:
 ```bash
 sudo rm -rf /var/lib/sddm/.cache
 ```
+
+# Fix virtual keyboard on Wayland:
+Add `QT_WAYLAND_SHELL_INTEGRATION=layer-shell` to the `GreeterEnvironment` in `/etc/sddm.conf`:
+```bash
+sudoedit /etc/sddm.conf
+
+    GreeterEnvironment=...,QT_WAYLAND_SHELL_INTEGRATION=layer-shell
+```
